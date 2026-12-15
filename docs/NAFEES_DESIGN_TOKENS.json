@@ -1,0 +1,344 @@
+{
+  "meta": {"brand": "NAFEES", "tagline": "THE ART OF CONNECTION", "version": "1.1", "status": "Official palette = the implemented Lovable palette (src/styles.css)", "source": "nafees-couple-compass-main.zip", "source_of_truth": "src/styles.css", "supersedes": "Palette in NAFEES_DESIGN_TOKENS.json v1.0 hex comments and in Master Technical Specification section 3.3", "audit": "Static source audit; the app was not built or run"},
+  "conventions": {
+    "canonical_color_format": "oklch (copied verbatim from src/styles.css; never altered)",
+    "derived_values": "derived_hex / derived_rgb are computed from the OKLCH value (CSS Color 4 OKLab to sRGB, per-channel round, clipped to gamut). They are reference values for tools without OKLCH support and are NOT authoritative.",
+    "alpha": "When a token has an alpha channel, derived_hex describes the colour only; alpha is a separate field.",
+    "gamut_clipped": "true marks a colour whose exact value falls outside sRGB",
+    "dark_inheritance": "The .dark block only overrides some tokens. Tokens with source=inherited_from_light keep their light value in dark mode.",
+    "status_labels": {"A": "implemented and verified in source", "B": "identified limitation", "C": "recommendation, not implemented"}
+  },
+  "colors": {
+    "light": {
+      "background": {"oklch": "oklch(0.959 0.011 40)", "derived_hex": "#F8EFEC", "derived_rgb": [248,239,236], "role": "Page background (also behind the app shell via body)"},
+      "foreground": {"oklch": "oklch(0.255 0.06 0)", "derived_hex": "#391522", "derived_rgb": [57,21,34], "role": "Main text"},
+      "card": {"oklch": "oklch(1 0 0)", "derived_hex": "#FFFFFF", "derived_rgb": [255,255,255], "role": "Card surface"},
+      "card-foreground": {"oklch": "oklch(0.255 0.06 0)", "derived_hex": "#391522", "derived_rgb": [57,21,34], "role": "Text on card"},
+      "popover": {"oklch": "oklch(0.985 0.006 30)", "derived_hex": "#FEF9F8", "derived_rgb": [254,249,248], "role": "Popover surface"},
+      "popover-foreground": {"oklch": "oklch(0.255 0.06 0)", "derived_hex": "#391522", "derived_rgb": [57,21,34], "role": "Text on popover"},
+      "primary": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "role": "Burgundy brand primary (light) / light warm primary (dark)"},
+      "primary-foreground": {"oklch": "oklch(0.95 0.015 30)", "derived_hex": "#F8EBE9", "derived_rgb": [248,235,233], "role": "Text on primary"},
+      "secondary": {"oklch": "oklch(0.935 0.025 15)", "derived_hex": "#FAE3E4", "derived_rgb": [250,227,228], "role": "Soft blush surface"},
+      "secondary-foreground": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "role": "Text on secondary"},
+      "muted": {"oklch": "oklch(0.935 0.02 20)", "derived_hex": "#F7E5E4", "derived_rgb": [247,229,228], "role": "Muted surface (shadcn)"},
+      "muted-foreground": {"oklch": "oklch(0.52 0.03 0)", "derived_hex": "#786268", "derived_rgb": [120,98,104], "role": "Secondary text"},
+      "accent": {"oklch": "oklch(0.935 0.025 15)", "derived_hex": "#FAE3E4", "derived_rgb": [250,227,228], "role": "Accent surface (shadcn)"},
+      "accent-foreground": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "role": "Text on accent"},
+      "destructive": {"oklch": "oklch(0.52 0.19 10)", "derived_hex": "#BC1F4F", "derived_rgb": [188,31,79], "role": "Destructive (shadcn); not referenced by the Home Screen"},
+      "destructive-foreground": {"oklch": "oklch(0.98 0 0)", "derived_hex": "#F8F8F8", "derived_rgb": [248,248,248], "role": "Text on destructive; not referenced by the Home Screen"},
+      "border": {"oklch": "oklch(0.89 0.02 10)", "derived_hex": "#E8D6D8", "derived_rgb": [232,214,216], "role": "Borders (global rule applies it to every element)"},
+      "input": {"oklch": "oklch(0.89 0.02 10)", "derived_hex": "#E8D6D8", "derived_rgb": [232,214,216], "role": "Input border (shadcn)"},
+      "ring": {"oklch": "oklch(0.5 0.18 10)", "derived_hex": "#B11F4B", "derived_rgb": [177,31,75], "role": "Focus ring (shadcn)"},
+      "ruby": {"oklch": "oklch(0.5 0.18 10)", "derived_hex": "#B11F4B", "derived_rgb": [177,31,75], "role": "Ruby accent: eyebrows, active nav icon, links, gradients"},
+      "rose": {"oklch": "oklch(0.66 0.12 10)", "derived_hex": "#D07181", "derived_rgb": [208,113,129], "role": "Rose accent"},
+      "plum": {"oklch": "oklch(0.32 0.08 350)", "derived_hex": "#501F38", "derived_rgb": [80,31,56], "role": "Deep plum: sheet backdrop, tonight overlay, desktop ring"},
+      "gold": {"oklch": "oklch(0.77 0.08 65)", "derived_hex": "#D8AA7E", "derived_rgb": [216,170,126], "role": "Champagne accent (restrained highlight)"},
+      "blush": {"oklch": "oklch(0.935 0.025 15)", "derived_hex": "#FAE3E4", "derived_rgb": [250,227,228], "role": "Blush surface: chips, progress track, active nav item"},
+      "ivory": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "role": "Silk ivory: text on the dark tonight card"},
+      "glass": {"oklch": "oklch(1 0 0 / 0.72)", "derived_hex": "#FFFFFF", "derived_rgb": [255,255,255], "alpha": 0.72, "role": "Standard glass fill"},
+      "glass-strong": {"oklch": "oklch(1 0 0 / 0.88)", "derived_hex": "#FFFFFF", "derived_rgb": [255,255,255], "alpha": 0.88, "role": "Strong glass fill"},
+      "glass-edge": {"oklch": "oklch(1 0 0 / 0.75)", "derived_hex": "#FFFFFF", "derived_rgb": [255,255,255], "alpha": 0.75, "role": "Glass edge/border colour"},
+      "stage": {"oklch": "oklch(0.88 0.04 12)", "derived_hex": "#F1CDD0", "derived_rgb": [241,205,208], "role": "Backdrop behind the 402px desktop preview frame"},
+      "chart-1": {"oklch": "oklch(0.5 0.18 10)", "derived_hex": "#B11F4B", "derived_rgb": [177,31,75], "role": "Chart colour 1 (shadcn chart tokens; no chart on Home Screen)"},
+      "chart-2": {"oklch": "oklch(0.66 0.12 10)", "derived_hex": "#D07181", "derived_rgb": [208,113,129], "role": "Chart colour 2"},
+      "chart-3": {"oklch": "oklch(0.77 0.08 65)", "derived_hex": "#D8AA7E", "derived_rgb": [216,170,126], "role": "Chart colour 3"},
+      "chart-4": {"oklch": "oklch(0.32 0.08 350)", "derived_hex": "#501F38", "derived_rgb": [80,31,56], "role": "Chart colour 4"},
+      "chart-5": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "role": "Chart colour 5"},
+      "sidebar": {"oklch": "oklch(0.985 0.006 30)", "derived_hex": "#FEF9F8", "derived_rgb": [254,249,248], "role": "Sidebar surface (shadcn; unused by Home Screen)"},
+      "sidebar-foreground": {"oklch": "oklch(0.255 0.06 0)", "derived_hex": "#391522", "derived_rgb": [57,21,34], "role": "Sidebar text"},
+      "sidebar-primary": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "role": "Sidebar primary"},
+      "sidebar-primary-foreground": {"oklch": "oklch(0.95 0.015 30)", "derived_hex": "#F8EBE9", "derived_rgb": [248,235,233], "role": "Text on sidebar primary"},
+      "sidebar-accent": {"oklch": "oklch(0.935 0.025 15)", "derived_hex": "#FAE3E4", "derived_rgb": [250,227,228], "role": "Sidebar accent"},
+      "sidebar-accent-foreground": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "role": "Text on sidebar accent"},
+      "sidebar-border": {"oklch": "oklch(0.89 0.02 10)", "derived_hex": "#E8D6D8", "derived_rgb": [232,214,216], "role": "Sidebar border"},
+      "sidebar-ring": {"oklch": "oklch(0.5 0.18 10)", "derived_hex": "#B11F4B", "derived_rgb": [177,31,75], "role": "Sidebar focus ring"}
+    },
+    "dark": {
+      "background": {"oklch": "oklch(0.19 0.045 350)", "derived_hex": "#220A17", "derived_rgb": [34,10,23], "source": "override_in_.dark"},
+      "foreground": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "source": "override_in_.dark"},
+      "card": {"oklch": "oklch(0.25 0.06 355)", "derived_hex": "#371423", "derived_rgb": [55,20,35], "source": "override_in_.dark"},
+      "card-foreground": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "source": "override_in_.dark"},
+      "popover": {"oklch": "oklch(0.23 0.055 352)", "derived_hex": "#301020", "derived_rgb": [48,16,32], "source": "override_in_.dark"},
+      "popover-foreground": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "source": "override_in_.dark"},
+      "primary": {"oklch": "oklch(0.86 0.06 20)", "derived_hex": "#F6C2C1", "derived_rgb": [246,194,193], "source": "override_in_.dark"},
+      "primary-foreground": {"oklch": "oklch(0.25 0.08 0)", "derived_hex": "#3E0C20", "derived_rgb": [62,12,32], "source": "override_in_.dark"},
+      "secondary": {"oklch": "oklch(0.28 0.07 0)", "derived_hex": "#431827", "derived_rgb": [67,24,39], "source": "override_in_.dark"},
+      "secondary-foreground": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "source": "override_in_.dark"},
+      "muted": {"oklch": "oklch(0.27 0.05 355)", "derived_hex": "#391B28", "derived_rgb": [57,27,40], "source": "override_in_.dark"},
+      "muted-foreground": {"oklch": "oklch(0.74 0.035 15)", "derived_hex": "#C0A2A4", "derived_rgb": [192,162,164], "source": "override_in_.dark"},
+      "accent": {"oklch": "oklch(0.3 0.08 5)", "derived_hex": "#4D1928", "derived_rgb": [77,25,40], "source": "override_in_.dark"},
+      "accent-foreground": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "source": "override_in_.dark"},
+      "destructive": {"oklch": "oklch(0.52 0.19 10)", "derived_hex": "#BC1F4F", "derived_rgb": [188,31,79], "source": "inherited_from_light"},
+      "destructive-foreground": {"oklch": "oklch(0.98 0 0)", "derived_hex": "#F8F8F8", "derived_rgb": [248,248,248], "source": "inherited_from_light"},
+      "border": {"oklch": "oklch(0.94 0.015 35 / 0.12)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "alpha": 0.12, "source": "override_in_.dark"},
+      "input": {"oklch": "oklch(0.94 0.015 35 / 0.15)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "alpha": 0.15, "source": "override_in_.dark"},
+      "ring": {"oklch": "oklch(0.66 0.12 10)", "derived_hex": "#D07181", "derived_rgb": [208,113,129], "source": "override_in_.dark"},
+      "ruby": {"oklch": "oklch(0.6 0.17 12)", "derived_hex": "#D14A65", "derived_rgb": [209,74,101], "source": "override_in_.dark"},
+      "rose": {"oklch": "oklch(0.72 0.11 10)", "derived_hex": "#E08795", "derived_rgb": [224,135,149], "source": "override_in_.dark"},
+      "plum": {"oklch": "oklch(0.32 0.08 350)", "derived_hex": "#501F38", "derived_rgb": [80,31,56], "source": "inherited_from_light"},
+      "gold": {"oklch": "oklch(0.8 0.08 70)", "derived_hex": "#DFB585", "derived_rgb": [223,181,133], "source": "override_in_.dark"},
+      "blush": {"oklch": "oklch(0.3 0.07 0)", "derived_hex": "#491D2C", "derived_rgb": [73,29,44], "source": "override_in_.dark"},
+      "ivory": {"oklch": "oklch(0.94 0.015 35)", "derived_hex": "#F5E8E4", "derived_rgb": [245,232,228], "source": "inherited_from_light"},
+      "glass": {"oklch": "oklch(0.28 0.06 355 / 0.55)", "derived_hex": "#3F1B2A", "derived_rgb": [63,27,42], "alpha": 0.55, "source": "override_in_.dark"},
+      "glass-strong": {"oklch": "oklch(0.26 0.06 355 / 0.82)", "derived_hex": "#3A1625", "derived_rgb": [58,22,37], "alpha": 0.82, "source": "override_in_.dark"},
+      "glass-edge": {"oklch": "oklch(1 0 0 / 0.12)", "derived_hex": "#FFFFFF", "derived_rgb": [255,255,255], "alpha": 0.12, "source": "override_in_.dark"},
+      "stage": {"oklch": "oklch(0.14 0.035 350)", "derived_hex": "#13040B", "derived_rgb": [19,4,11], "source": "override_in_.dark"},
+      "chart-1": {"oklch": "oklch(0.5 0.18 10)", "derived_hex": "#B11F4B", "derived_rgb": [177,31,75], "source": "inherited_from_light"},
+      "chart-2": {"oklch": "oklch(0.66 0.12 10)", "derived_hex": "#D07181", "derived_rgb": [208,113,129], "source": "inherited_from_light"},
+      "chart-3": {"oklch": "oklch(0.77 0.08 65)", "derived_hex": "#D8AA7E", "derived_rgb": [216,170,126], "source": "inherited_from_light"},
+      "chart-4": {"oklch": "oklch(0.32 0.08 350)", "derived_hex": "#501F38", "derived_rgb": [80,31,56], "source": "inherited_from_light"},
+      "chart-5": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "source": "inherited_from_light"},
+      "sidebar": {"oklch": "oklch(0.985 0.006 30)", "derived_hex": "#FEF9F8", "derived_rgb": [254,249,248], "source": "inherited_from_light"},
+      "sidebar-foreground": {"oklch": "oklch(0.255 0.06 0)", "derived_hex": "#391522", "derived_rgb": [57,21,34], "source": "inherited_from_light"},
+      "sidebar-primary": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "source": "inherited_from_light"},
+      "sidebar-primary-foreground": {"oklch": "oklch(0.95 0.015 30)", "derived_hex": "#F8EBE9", "derived_rgb": [248,235,233], "source": "inherited_from_light"},
+      "sidebar-accent": {"oklch": "oklch(0.935 0.025 15)", "derived_hex": "#FAE3E4", "derived_rgb": [250,227,228], "source": "inherited_from_light"},
+      "sidebar-accent-foreground": {"oklch": "oklch(0.345 0.115 5)", "derived_hex": "#661531", "derived_rgb": [102,21,49], "source": "inherited_from_light"},
+      "sidebar-border": {"oklch": "oklch(0.89 0.02 10)", "derived_hex": "#E8D6D8", "derived_rgb": [232,214,216], "source": "inherited_from_light"},
+      "sidebar-ring": {"oklch": "oklch(0.5 0.18 10)", "derived_hex": "#B11F4B", "derived_rgb": [177,31,75], "source": "inherited_from_light"}
+    },
+    "dark_inherited_from_light": ["destructive","destructive-foreground","plum","ivory","chart-1","chart-2","chart-3","chart-4","chart-5","sidebar","sidebar-foreground","sidebar-primary","sidebar-primary-foreground","sidebar-accent","sidebar-accent-foreground","sidebar-border","sidebar-ring"],
+    "non_authoritative_css_comment_hex": {
+      "note": "Hex comments written next to some light tokens in styles.css. They are approximations and differ slightly from the derived values; do not use them as colour definitions.",
+      "entries": {
+        "background": {"css_comment_hex": "#F7F0EC", "derived_hex": "#F8EFEC"},
+        "foreground": {"css_comment_hex": "#351522", "derived_hex": "#391522"},
+        "primary": {"css_comment_hex": "#68142F", "derived_hex": "#661531"},
+        "secondary": {"css_comment_hex": "#F8E5E5", "derived_hex": "#FAE3E4"},
+        "muted-foreground": {"css_comment_hex": "#78656B", "derived_hex": "#786268"},
+        "border": {"css_comment_hex": "#EBD7D8", "derived_hex": "#E8D6D8"},
+        "ruby": {"css_comment_hex": "#B51F49", "derived_hex": "#B11F4B"},
+        "rose": {"css_comment_hex": "#D76B80", "derived_hex": "#D07181"},
+        "plum": {"css_comment_hex": "#54203F", "derived_hex": "#501F38"},
+        "gold": {"css_comment_hex": "#D9AC78", "derived_hex": "#D8AA7E"},
+        "ivory": {"css_comment_hex": "#F4E8E3", "derived_hex": "#F5E8E4"}
+      }
+    }
+  },
+  "gradients": {
+    "light": {
+      "gradient-ruby": "linear-gradient(135deg, oklch(0.345 0.115 5), oklch(0.5 0.18 10) 60%, oklch(0.62 0.15 12))",
+      "gradient-blush": "linear-gradient(160deg, oklch(0.985 0.008 40), oklch(0.935 0.03 15))",
+      "gradient-page": "radial-gradient(120% 60% at 100% 0%, oklch(0.92 0.04 12 / 0.9), transparent 60%), radial-gradient(90% 50% at 0% 40%, oklch(0.95 0.03 50 / 0.8), transparent 60%), oklch(0.959 0.011 40)",
+      "gradient-hero-fade": "linear-gradient(90deg, oklch(0.959 0.011 40) 25%, oklch(0.959 0.011 40 / 0.6) 50%, transparent 80%)"
+    },
+    "dark": {
+      "gradient-ruby": "linear-gradient(135deg, oklch(0.42 0.14 5), oklch(0.56 0.18 10) 60%, oklch(0.66 0.15 14))",
+      "gradient-blush": "linear-gradient(160deg, oklch(0.27 0.06 355), oklch(0.31 0.08 5))",
+      "gradient-page": "radial-gradient(120% 60% at 100% 0%, oklch(0.36 0.12 8 / 0.6), transparent 60%), radial-gradient(90% 50% at 0% 50%, oklch(0.3 0.08 340 / 0.6), transparent 60%), oklch(0.19 0.045 350)",
+      "gradient-hero-fade": "linear-gradient(90deg, oklch(0.19 0.045 350) 25%, oklch(0.19 0.045 350 / 0.6) 50%, transparent 80%)"
+    }
+  },
+  "shadows": {
+    "light": {
+      "glass-shadow": "0 10px 30px -12px oklch(0.345 0.115 5 / 0.22), 0 2px 6px -2px oklch(0.345 0.115 5 / 0.08)",
+      "glass-inner": "inset 0 1px 0 oklch(1 0 0 / 0.9), inset 0 -1px 0 oklch(0.66 0.12 10 / 0.08)",
+      "shadow-cta": "0 12px 28px -10px oklch(0.5 0.18 10 / 0.55)"
+    },
+    "dark": {
+      "glass-shadow": "0 14px 34px -14px oklch(0 0 0 / 0.6), 0 2px 8px -2px oklch(0 0 0 / 0.3)",
+      "glass-inner": "inset 0 1px 0 oklch(1 0 0 / 0.1), inset 0 -1px 0 oklch(0.6 0.17 12 / 0.15)",
+      "shadow-cta": "0 12px 28px -10px oklch(0.6 0.17 12 / 0.5)"
+    }
+  },
+  "radius": {
+    "css_variable": {"--radius": "1.25rem", "px": 20},
+    "tailwind_mapping_px": {"rounded-sm": 16, "rounded-md": 18, "rounded-lg": 20, "rounded-xl": 24, "rounded-2xl": 28, "rounded-3xl": 32, "rounded-4xl": 36},
+    "tailwind_mapping_source": "@theme inline: --radius-sm..--radius-4xl = calc(var(--radius) +/- N px)",
+    "arbitrary_radii_used_in_home_screen_px": {"discovery_card": 24, "insight_card": 26, "article_card": 26, "progress_card": 26, "cycle_card": 28, "tonight_card": 28, "couple_card": 28, "bottom_navigation": 28, "sheet": 28, "tonight_inner_panel": 22, "nav_item": 22, "header_when_scrolled_bottom": 24, "desktop_preview_frame": 52, "pill_and_circle": "rounded-full"},
+    "note": "rounded-2xl rows in sheets (notification, tonight steps, cups reveal) therefore resolve to 28px, not Tailwind's default 16px."
+  },
+  "tailwind_theme_inline": {
+    "font-display": "\"Cormorant Garamond\", ui-serif, Georgia, serif",
+    "font-sans": "\"Manrope\", ui-sans-serif, system-ui, sans-serif",
+    "radius-sm": "calc(var(--radius) - 4px)", "radius-md": "calc(var(--radius) - 2px)", "radius-lg": "var(--radius)", "radius-xl": "calc(var(--radius) + 4px)", "radius-2xl": "calc(var(--radius) + 8px)", "radius-3xl": "calc(var(--radius) + 12px)", "radius-4xl": "calc(var(--radius) + 16px)",
+    "color-mapping": "Every colour token X maps as --color-X: var(--X) for: background, foreground, card, card-foreground, popover, popover-foreground, primary, primary-foreground, secondary, secondary-foreground, muted, muted-foreground, accent, accent-foreground, destructive, destructive-foreground, border, input, ring, ring-offset-background, ruby, rose, plum, gold, blush, ivory, glass, glass-strong, glass-edge, chart-1..5, sidebar, sidebar-foreground, sidebar-primary, sidebar-primary-foreground, sidebar-accent, sidebar-accent-foreground, sidebar-border, sidebar-ring"
+  },
+  "glass": {
+    "utilities": {
+      "glass": {"background": "var(--glass)", "backdrop-filter": "blur(20px) saturate(160%)", "border": "1px solid var(--glass-edge)", "box-shadow": "var(--glass-shadow), var(--glass-inner)"},
+      "glass-strong": {"background": "var(--glass-strong)", "backdrop-filter": "blur(16px) saturate(140%)", "border": "1px solid var(--glass-edge)", "box-shadow": "var(--glass-shadow), var(--glass-inner)"},
+      "glass-sheen": {"position": "relative", "overflow": "hidden", "::before": {"content": "\"\"", "position": "absolute", "inset": "0", "pointer-events": "none", "background": "radial-gradient(80% 60% at 0% 0%, oklch(1 0 0 / 0.35), transparent 60%), radial-gradient(60% 50% at 100% 100%, oklch(0.66 0.12 10 / 0.16), transparent 70%)", "border-radius": "inherit"}}
+    },
+    "application": {
+      "glass": ["header (when scrolled)", "GlassIconButton", "IN PROGRESS chip", "bottom navigation", "ThemeSelector container", "cups reveal card"],
+      "glass + glass-sheen": ["Today's insight card", "DiscoveryCard", "Couple card"],
+      "glass-strong": ["Continue Learning article container", "Progress card", "GlassButton"],
+      "glass-strong + glass-sheen": ["Sheet panel"],
+      "not_glass_utility": {
+        "tonight_inner_panel": "border border-glass-edge bg-plum/30 backdrop-blur-md (blur-md = Tailwind default 12px) rounded-[22px]",
+        "cycle_card": "bg-blush-gradient + 1px border-border rounded-[28px]",
+        "sheet_rows": "bg-blush/60 rounded-2xl (28px)",
+        "sheet_backdrop": "bg-plum/30 backdrop-blur-[2px]"
+      }
+    }
+  },
+  "typography": {
+    "display": {"family": "Cormorant Garamond", "css_variable": "--font-display", "stack": "\"Cormorant Garamond\", ui-serif, Georgia, serif", "loaded_weights": [400,500,600,700], "loaded_italic_weights": [500,600], "used_weights": [500,600], "usage": "wordmark, hero, section/card/sheet headings, large metrics, spin result text"},
+    "interface": {"family": "Manrope", "css_variable": "--font-sans", "stack": "\"Manrope\", ui-sans-serif, system-ui, sans-serif", "loaded_weights": [400,500,600,700], "used_weights": [400,500,600,700], "usage": "body, buttons, labels, navigation, eyebrows, metadata"},
+    "delivery": {"method": "Google Fonts <link> in src/routes/__root.tsx", "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap", "bundled_locally": false, "glyph_coverage_verified": false, "note": "Uzbek Latin (oʻ, gʻ, ʼ), Cyrillic and English coverage has not been verified in this audit."},
+    "text_styles_home_screen": [
+      {"name": "wordmark", "font": "display", "size_px": 30, "line_height": 1, "weight": 600, "tracking_em": 0.04, "color": "primary"},
+      {"name": "header_tagline", "font": "interface", "size_px": 9, "weight": 600, "tracking_em": 0.34, "color": "muted-foreground"},
+      {"name": "eyebrow", "font": "interface", "size_px": 10.5, "weight": 600, "tracking_em": 0.22, "transform": "uppercase", "color": "ruby"},
+      {"name": "hero_headline", "font": "display", "size_px": 46, "line_height": 0.98, "weight": 600, "color": "primary", "emphasis": "em, weight 500, ruby"},
+      {"name": "hero_body", "font": "interface", "size_px": 13.5, "line_height": "relaxed (1.625)", "color": "muted-foreground"},
+      {"name": "section_heading", "font": "display", "size_px": 28, "line_height": 1.05, "weight": 600, "color": "primary"},
+      {"name": "section_sub", "font": "interface", "size_px": 13, "color": "muted-foreground"},
+      {"name": "insight_heading", "font": "display", "size_px": 25, "line_height": "tight (1.25)", "weight": 600},
+      {"name": "tonight_heading", "font": "display", "size_px": 26, "line_height": "tight (1.25)", "weight": 600, "color": "ivory"},
+      {"name": "couple_heading", "font": "display", "size_px": 27, "line_height": 1.05, "weight": 600},
+      {"name": "cycle_heading", "font": "display", "size_px": 25, "line_height": "tight (1.25)", "weight": 600},
+      {"name": "article_heading", "font": "display", "size_px": 24, "line_height": "tight (1.25)", "weight": 600},
+      {"name": "discovery_title", "font": "display", "size_px": 22, "line_height": "tight (1.25)", "weight": 600},
+      {"name": "stat_value", "font": "display", "size_px": 30, "line_height": 1, "weight": 600},
+      {"name": "sheet_title", "font": "display", "size_px": 24, "weight": 600, "truncate": true},
+      {"name": "body_card", "font": "interface", "size_px": [12,12.5,13], "line_height": "relaxed or snug"},
+      {"name": "metadata", "font": "interface", "size_px": [10,11,12]},
+      {"name": "navigation_label", "font": "interface", "size_px": 11, "weight": 500},
+      {"name": "button_label", "font": "interface", "size_px": 14, "weight": 600},
+      {"name": "footer_tagline", "font": "interface", "size_px": 10, "weight": 600, "tracking_em": 0.34, "color": "muted-foreground"}
+    ]
+  },
+  "spacing_px": {
+    "header_horizontal": 20, "header_top": "max(env(safe-area-inset-top), 16)", "header_bottom": 12, "main_horizontal": 16, "section_vertical_gap": 40, "section_heading_bottom": 16, "discovery_grid_gap": 12, "discovery_card_padding": 14, "feature_card_padding": [16,20],
+    "button_horizontal_padding": {"PrimaryButton": 20, "GlassButton": 16},
+    "icon_button_size": 44, "button_min_height": 44, "bottom_nav_inset_x": 12, "bottom_nav_bottom": "max(env(safe-area-inset-bottom), 12)", "bottom_nav_padding": 6, "bottom_nav_item_min_height": 56, "scroll_bottom_padding": 128, "sheet_inset": 8,
+    "sheet_padding": {"all": 20, "bottom": 24}
+  },
+  "layout": {
+    "shell": {"mobile": "h-[100dvh] w-full", "from_640px": "w-[402px] h-[874px] max-h-[calc(100vh-4rem)] rounded-[52px] ring-8 ring-plum/80 shadow-2xl", "stage_vertical_padding_px": 32, "breakpoint_note": "sm = Tailwind default 640px; not overridden in styles.css"},
+    "reference_viewport_px": [402, 874],
+    "required_width_support_px": [360,375,390,402,430],
+    "required_width_support_note": "From the Master Technical Specification; the layout is fluid but was not rendered at these widths in this audit.",
+    "z_index": {"header": 30, "bottom_navigation": 40, "sheet": 50},
+    "header_scroll_threshold_px": 12,
+    "hero": {"height_px": 460, "top_offset_px": -8, "text_max_width_percent": 78, "image_width_percent": 95, "image_right_offset_percent": -30, "bottom_fade_px": 96},
+    "tonight_card_height_px": 300, "article_cover_height_px": 176, "discovery_art_height_px": 128, "couple_asset_height_px": 160, "cycle_asset_height_px": 112, "progress_bar_height_px": 6,
+    "couple_grid": "grid-cols-[minmax(0,1fr)_120px]", "cycle_grid": "grid-cols-[110px_minmax(0,1fr)]",
+    "stat_ring": {"viewBox": 52, "radius": 22, "stroke": 4, "size_px": 56},
+    "weekly_bars": {"values_percent": [40,70,25,0,85,55,15], "track_height_px": 56, "min_fill_percent": 8},
+    "sheet": {"max_height_percent": 82, "handle_px": [40, 4]}
+  },
+  "motion": {
+    "rise": {"duration_ms": 700, "translate_y_from_px": 14, "translate_y_to_px": 0, "easing": "cubic-bezier(.2,.7,.2,1)", "fill": "both"},
+    "float": {"duration_ms": 6000, "translate_y_peak_px": -6, "easing": "ease-in-out", "iteration": "infinite"},
+    "spin_wheel": {"duration_ms": 2500, "easing": "cubic-bezier(.15,.85,.25,1)", "rotation_deg": "previous + 1440 + random(0-359)", "result_delay_ms": 2600},
+    "cup_reveal": {"duration_ms": 700, "transform": "translateY(-48px) rotate(-6deg) on selected cup; hover translateY(-4px)"},
+    "sheet": {"panel_ms": 500, "panel_easing": "cubic-bezier(.2,.8,.2,1)", "backdrop_ms": 300},
+    "progress_fill_ms": 700,
+    "article_image_hover": "scale-105 over 700ms",
+    "press_scale": {"icon_button": 0.95, "buttons_and_cards": 0.98},
+    "reduced_motion": "prefers-reduced-motion: reduce sets animation-duration and transition-duration to 0.01ms !important and animation-iteration-count to 1",
+    "reduced_motion_gap": "The setTimeout(2600) that reveals the spin result still runs under reduced motion."
+  },
+  "components": {
+    "exported_primitives": {
+      "GlassIconButton": {"source": "src/components/nafees/primitives.tsx", "classes": "glass relative grid h-11 w-11 shrink-0 place-items-center rounded-full text-primary transition active:scale-95", "notes": "44x44 circle, burgundy icon"},
+      "PrimaryButton": {"source": "src/components/nafees/primitives.tsx", "classes": "bg-ruby-gradient shadow-cta inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold text-primary-foreground transition hover:brightness-110 active:scale-[0.98] dark:text-foreground", "notes": "text-sm = 14px; dark theme overrides text colour to --foreground"},
+      "GlassButton": {"source": "src/components/nafees/primitives.tsx", "classes": "glass-strong inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-4 text-sm font-semibold text-primary transition active:scale-[0.98]", "notes": "px-4 = 16px (PrimaryButton is px-5 = 20px)"},
+      "Eyebrow": {"source": "src/components/nafees/primitives.tsx", "classes": "text-[10.5px] font-semibold tracking-[0.22em] text-ruby uppercase", "notes": "default colour ruby; overridable via className"},
+      "SectionHeading": {"source": "src/components/nafees/primitives.tsx", "classes": "wrapper: mb-4 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3; h2: font-display text-[28px] leading-[1.05] font-semibold text-primary; sub: mt-1 text-[13px] text-muted-foreground", "notes": "optional eyebrow (mb-1), sub text and action slot"},
+      "ProgressBar": {"source": "src/components/nafees/primitives.tsx", "classes": "track: h-1.5 w-full overflow-hidden rounded-full bg-blush; fill: bg-ruby-gradient h-full rounded-full transition-all duration-700", "notes": "value is a 0-100 percentage; 6px high"},
+      "Sheet": {"source": "src/components/nafees/primitives.tsx", "classes": "root: absolute inset-0 z-50; backdrop: bg-plum/30 backdrop-blur-[2px] transition-opacity duration-300; panel: glass-strong glass-sheen absolute inset-x-2 bottom-2 max-h-[82%] overflow-y-auto rounded-[28px] p-5 pb-6 transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)] no-scrollbar; closed: translate-y-[110%]", "notes": "role=dialog + aria-label; root gets aria-hidden when closed; no Escape handler, focus trap, inert or aria-modal"}
+    },
+    "exported_from_interactive_tsx": {"SpinDemo": "prototype demo, 6 hard-coded ideas, client-side Math.random", "CupsDemo": "prototype demo, 3 hard-coded outcomes selected by cup index"},
+    "local_components_in_index_tsx": {"DiscoveryCard": "not exported", "ThemeSelector": "not exported; used twice (Appearance section and profile sheet)", "Stat": "not exported; SVG progress ring", "useResolvedTheme": "local hook"},
+    "inline_jsx_in_index_tsx": ["Header","Hero","Today's insight","Tonight's Experience","Continue Learning article","Couple card","Cycle Center card","Weekly progress bars","BottomNavigation","9 Sheet instances"],
+    "shadcn_ui": {"location": "src/components/ui", "style": "new-york", "base_color": "slate", "imported_by_home_screen": false},
+    "icons": "lucide-react ^0.575.0 (outline)"
+  },
+  "home_screen_structure": [
+    {"id": "01", "name": "Header", "content": "NAFEES wordmark + tagline; Notifications and Profile GlassIconButtons; sticky; .glass after 12px scroll"},
+    {"id": "02", "name": "Hero", "content": "hero-silk.jpg, eyebrow, headline, body, PrimaryButton 'Today's experience' (opens tonight sheet)"},
+    {"id": "03", "name": "Today's insight", "content": "glass-sheen card, opens insight sheet"},
+    {"id": "04", "name": "A moment to discover", "content": "Two DiscoveryCards: Daily Spin, Mystery Cups"},
+    {"id": "05", "name": "Tonight's Experience", "content": "300px image card 'A Night of Deep Connection' (≈ 45 min · For couples)"},
+    {"id": "06", "name": "Continue Learning", "content": "Article card 'The Art of Emotional Connection', 6 min read, 42% progress, bookmark toggle"},
+    {"id": "07", "name": "Couple", "content": "'Grow closer, together', 'Partner not connected' chip, Explore Couple"},
+    {"id": "08", "name": "Your wellness (Cycle Center)", "content": "Private label, 'Cycle Center', Open Cycle Center"},
+    {"id": "09", "name": "Your journey", "content": "Two Stat rings (7 articles / 58%, 3 experiences / 30%) + weekly bars"},
+    {"id": "--", "name": "Appearance", "content": "ThemeSelector (Light / Dark / System) + 'LEARN · DISCOVER · CONNECT'"},
+    {"id": "10", "name": "Bottom navigation", "content": "Home, Discover, Learn, Couple, Profile"},
+    {"id": "sheets", "name": "Sheets (9)", "content": "notifications, profile, spin, cups, insight, tonight, article, couple, cycle"}
+  ],
+  "assets": [
+    {"file": "hero-silk.jpg", "width": 1024, "height": 1280, "format": "JPEG", "bytes": 150818, "alpha": false, "content": "Abstract burgundy and blush silk entwined with a champagne-gold ribbon around a ruby glass sphere", "used_in": "Hero (absolute, top-0, right -30%, h-full, w-95%, object-cover, dark:opacity-80; not lazy-loaded)"},
+    {"file": "tonight-silk.jpg", "width": 1280, "height": 768, "format": "JPEG", "bytes": 91172, "alpha": false, "content": "Red rose petals on burgundy/blush satin with blurred candlelight", "used_in": "Tonight's Experience card (h-[300px], object-cover, lazy) and tonight sheet (h-36)"},
+    {"file": "article-hands.jpg", "width": 1024, "height": 768, "format": "JPEG", "bytes": 86856, "alpha": false, "content": "Two hands intertwined on dusty-rose satin", "used_in": "Continue Learning cover (h-44, object-cover, lazy) and article sheet (h-40)"},
+    {"file": "spin-wheel.png", "width": 816, "height": 816, "format": "PNG RGBA", "bytes": 866409, "alpha": true, "content": "3D ruby-glass wheel in a champagne-gold frame with a heart gem hub, on a stand", "used_in": "Daily Spin card (animate-float, h-32, object-contain, lazy) and SpinDemo (h-60 w-60, rotated)"},
+    {"file": "mystery-cups.png", "width": 1024, "height": 640, "format": "PNG RGBA", "bytes": 652987, "alpha": true, "content": "Three ruby-glass cups with gold rims; the middle cup carries a gold heart", "used_in": "Mystery Cups card (scale-125, object-contain, lazy); CupsDemo uses it as a 3-column sprite (background-size 300% auto, positions 0% / 50% / 100% at 55%)"},
+    {"file": "couple-forms.png", "width": 816, "height": 816, "format": "PNG RGBA", "bytes": 964397, "alpha": true, "content": "Two abstract glass figures, one ruby and one rose-quartz, leaning toward each other", "used_in": "Couple card (animate-float, h-40, object-contain, lazy) and couple sheet (h-40 w-40)"},
+    {"file": "cycle-calendar.png", "width": 816, "height": 816, "format": "PNG RGBA", "bytes": 681991, "alpha": true, "content": "Minimal frosted-acrylic desk calendar with rose-gold rings and blush dots", "used_in": "Cycle Center card (h-28, object-contain, lazy) and cycle sheet (h-36 w-36)"}
+  ],
+  "theme_implementation": {
+    "type": "Theme = light | dark | system",
+    "default": "light",
+    "state": "React useState in Index (not persisted; no localStorage/sessionStorage in src)",
+    "system_detection": "window.matchMedia('(prefers-color-scheme: dark)') listener in useResolvedTheme",
+    "dark_class_target": "wrapper <div> inside Index (cn(resolved === 'dark' && 'dark')), not <html> or <body>",
+    "dark_variant": "@custom-variant dark (&:is(.dark *)) (matches descendants of .dark)",
+    "consequences": ["body background resolves --background from :root (light) even in dark mode", "portals rendered into body and the 404/error components do not receive dark tokens"]
+  },
+  "accessibility": {
+    "measurement": "WCAG 2.x contrast ratios computed from derived sRGB values of opaque colours; translucent glass, gradients over photographs and image-backed text were not measured.",
+    "contrast": [
+      {"theme": "light", "foreground": "foreground", "background": "background", "ratio": 14.22},
+      {"theme": "light", "foreground": "primary", "background": "background", "ratio": 10.81},
+      {"theme": "light", "foreground": "muted-foreground", "background": "background", "ratio": 4.95},
+      {"theme": "light", "foreground": "ruby", "background": "background", "ratio": 5.86},
+      {"theme": "light", "foreground": "rose", "background": "background", "ratio": 2.92},
+      {"theme": "light", "foreground": "gold", "background": "background", "ratio": 1.86},
+      {"theme": "light", "foreground": "ruby", "background": "secondary (blush)", "ratio": 5.42},
+      {"theme": "light", "foreground": "muted-foreground", "background": "secondary (blush)", "ratio": 4.58},
+      {"theme": "dark", "foreground": "muted-foreground", "background": "background", "ratio": 7.96},
+      {"theme": "dark", "foreground": "primary", "background": "background", "ratio": 11.93},
+      {"theme": "dark", "foreground": "ruby", "background": "background", "ratio": 4.34},
+      {"theme": "dark", "foreground": "ruby", "background": "card", "ratio": 3.79},
+      {"theme": "light", "foreground": "primary-foreground (PrimaryButton text)", "background": "gradient-ruby stop 1", "ratio": 10.52},
+      {"theme": "light", "foreground": "primary-foreground (PrimaryButton text)", "background": "gradient-ruby stop 2", "ratio": 5.7},
+      {"theme": "light", "foreground": "primary-foreground (PrimaryButton text)", "background": "gradient-ruby stop 3", "ratio": 3.36},
+      {"theme": "dark", "foreground": "foreground (PrimaryButton text via dark:text-foreground)", "background": "gradient-ruby stop 1", "ratio": 7.66},
+      {"theme": "dark", "foreground": "foreground (PrimaryButton text via dark:text-foreground)", "background": "gradient-ruby stop 2", "ratio": 4.28},
+      {"theme": "dark", "foreground": "foreground (PrimaryButton text via dark:text-foreground)", "background": "gradient-ruby stop 3", "ratio": 2.8}
+    ],
+    "gaps": [
+      "Sheet: no Escape handling, focus trap or inert; root uses aria-hidden while its buttons remain focusable; role=dialog without aria-modal",
+      "Eyebrow (10.5px, ruby) in dark mode: 4.34:1 on background and 3.79:1 on card, below 4.5:1",
+      "PrimaryButton text over the light end of gradient-ruby is below 4.5:1 (see contrast rows)",
+      "rose and gold are below 3:1 on the light background and must not carry text there",
+      "Header tagline is 9px and footer tagline 10px",
+      "Spin result timer ignores prefers-reduced-motion",
+      "Not measured: hero text over hero-fade and photograph, tonight card text over plum overlay and photograph"
+    ]
+  },
+  "limitations_B": [
+    "Theme not persisted (React state only)",
+    "Dark mode applied to a wrapper element, not the HTML root",
+    "No localization; hard-coded English; <html lang=\"en\">",
+    "primitives.tsx exports seven primitives only",
+    "DiscoveryCard, ThemeSelector, Stat are local to index.tsx",
+    "BottomNavigation is inline JSX, not a component",
+    "Sheet accessibility gaps (Escape, focus trap, inert, dialog semantics)",
+    "Some text colour combinations fail WCAG contrast",
+    "Google Fonts loaded remotely; no local bundling; glyph coverage unverified",
+    "TanStack Start/Nitro scaffolding present while the product is a frontend prototype",
+    "No verified production backend or database integration",
+    "Cycle Center privacy and discreet mode not implemented; the sheet copy about data staying on the device is UI text only",
+    "Only the / route exists; navigation changes active state or opens sheets",
+    "Demo content is hard-coded (profile 'Layla', notifications, progress numbers)",
+    "Spin result uses client-side Math.random; Spec requires server-approved content"
+  ],
+  "recommendations_C_not_implemented": [
+    "Persist theme choice and apply the dark class to the HTML root",
+    "Introduce i18n for uz / ru / en before building further screens",
+    "Extract DiscoveryCard, ThemeSelector, Stat and BottomNavigation into the shared primitives layer",
+    "Rebuild Sheet on an accessible dialog foundation (Escape, focus management, inert, aria-modal); Radix Dialog and vaul are already dependencies",
+    "Resolve contrast gaps without altering canonical tokens (e.g. avoid ruby small text on dark cards, restrict rose/gold to non-text use on light)",
+    "Self-host approved font files and verify Uzbek Latin / Cyrillic glyph coverage and licensing",
+    "Define a discreet mode and Cycle Center privacy behaviour before implementation",
+    "Honour prefers-reduced-motion for timed reveals",
+    "Document loading, empty, error and disabled states for each primitive"
+  ],
+  "origin": {"tooling": "Lovable (README, AGENTS.md, .lovable/project.json, @lovable.dev/vite-tanstack-config)", "readme_instruction": "Implement exactly the screenshot and nothing else", "live_app": "https://nafees-couple-compass.lovable.app"}
+}
