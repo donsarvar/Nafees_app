@@ -1,9 +1,9 @@
 # NAFEES — UX va User Flow v0.1
-Sana: 2026-12-15. Holat: egasining ko‘rib chiqishi uchun taklif; implementatsiyaga tasdiq emas.
+Sana: 2026-12-15. Holat: navigatsiya ma’qullangan; UX joylashtirish agentga topshirilgan; batafsil oqimlar ko‘rib chiqiladigan taklif. Implementatsiya va yangi release scope’ga tasdiq emas.
 Asos: Master Technical Specification v1.1, Master Design System v1.1, SOURCE_REVIEW.md va egasining shaxsiy o‘yinlar/kundalik tavsiyalar haqidagi talabi.
 
 ## 1. Asosiy qaror
-Foydalanuvchi ilovani besh maqsad bilan ochadi: bugungi foyda, tajriba topish, bilim olish, birga rejalash, shaxsiy boshqaruv. Kitob nomlari navigatsiya bo‘lmaydi. Quyidagi besh yo‘nalish mavjud arxitekturaga mos; UZ yozuvlar esa taklif:
+Foydalanuvchi ilovani besh maqsad bilan ochadi: bugungi foyda, tajriba topish, bilim olish, birga rejalash, shaxsiy boshqaruv. Kitob nomlari navigatsiya bo‘lmaydi. Quyidagi besh yo‘nalish mavjud arxitekturaga mos; UZ panel yozuvlari 2026-12-15 kuni egasining “aha” javobi bilan ma’qullangan deb qayd qilindi:
 | Pastki panel | Mavjud nom / route | Ichidagi asosiy vazifa | Nega alohida |
 |---|---|---|---|
 | Bosh sahifa | Home / /home | Bugungi bitta foydali fikr va keyingi amal | Qisqa kundalik kirish |
@@ -11,6 +11,8 @@ Foydalanuvchi ilovani besh maqsad bilan ochadi: bugungi foyda, tajriba topish, b
 | Bilim | Learn / /learn | Qisqa, sodda va tekshirilgan ta’lim | Tushunish va o‘rganish |
 | Juftlik | Couple / /couple | Sherik bilan ulanish va o‘z o‘yinini tuzish | Ikki kishilik kelishuv va umumiy reja |
 | Profil | Profile / /profile | Shaxsiy sozlamalar, saqlanganlar, obuna | Ma’lumot va hisob nazorati |
+
+2026-12-15: egasi “ux taraflama eng mos joyiga” deb joylashtirishni agentga topshirdi. Quyidagi joylashuv shu topshiriq asosidagi UX qarori; funksiyalarni birinchi relizga kiritish tasdig‘i emas.
 
 Cycle Center → Home va Profil orqali alohida ekran. Pozalar → Kashf et ichida katalog. O‘yin yaratish → Juftlik ichida; Kashf etdagi yorliq ham o‘sha konstruktorni ochadi. Bir funksiyaga kirishlar ko‘p bo‘lishi mumkin, lekin uning bitta asosiy egasi va bitta yozuvi bor.
 
@@ -168,12 +170,12 @@ Bular ekran turlari; empty/error/loading va tarjimalar alohida sahifa sifatida s
 ## 11. Tasdiqlanadigan scope va keyingi ish
 | Qaror | Tavsiya | Amaldagi spec bilan munosabat |
 |---|---|---|
-| Navigatsiya | Besh tab; yuqoridagi UZ nomlar | Tuzilma mos; yozuvlar taklif |
+| Navigatsiya | Besh tab; yuqoridagi UZ nomlar | 2026-12-15: navigatsiya ma’qullandi; release ko‘lami bundan alohida |
 | O‘yin konstruktori | Tasdiqlangan kartalardan private o‘yin yig‘ish | Eganing yangi maqsadi; P0 ga kiritish alohida scope qarori |
 | Pozalar | Kashf et ichida, ixtiyoriy kundalik yorliq | Yangi katalog/tavsiya ko‘lami; kontent va vizual ko‘rigi zarur |
 | Couple Cards / Challenges / oqshom konstruktori | Cards keyingi eng mantiqli kengayish; ko‘p kunlik va murakkab konstruktorni keyin | Hozir P1; avtomatik P0 emas |
 | Bir telefonda foydalanish | Avval ikki hisobli rozilik oqimini aniq qilish | Bir telefon rejimi va uning tasdiqlash ma’nosi hali qaror qilinmagan |
 | Erkin matn/AI | Keyin alohida loyihalash | AI MVP’dan tashqarida |
 
-Keyingi bosqich: egasi ushbu navigatsiya va asosiy oqimlarni ko‘rib chiqadi → qarorlar PROJECT_STATE.md va Master Spec’da qayd qilinadi → har guruhning past aniqlikdagi wireframe’i va tugmalar spetsifikatsiyasi → UI → implementatsiya → tegishli tekshiruv.
+Ekranlar tartibi va amallar docs/UX_SCREEN_SPECIFICATIONS.md da batafsillashtirilgan. Keyingi bosqich: matnli spetsifikatsiya → past aniqlikdagi wireframe → ko‘rib chiqish → UI. Yangi funksiyalarning release ustuvorligi implementatsiyadan oldin Master Spec’da alohida kelishiladi. Hozirgi nav/joylashuv ma’qullanishi butun oqim yoki kodlash tasdig‘i emas.
 Hozirgi hujjat uchun acceptance: har asosiy vazifa aniq kirish/chiqish joyiga ega; faqat faoliyat preview’i sessiya boshlamaydi; qoralama default private; takroriy funksiyalar bitta yozuvga bog‘lanadi; barcha taklif va xatolik holatlari ko‘rsatiladi; ko‘lamdagi yangi funksiyalar taklif sifatida aniq belgilangan.

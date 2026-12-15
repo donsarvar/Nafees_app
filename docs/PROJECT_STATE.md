@@ -2,19 +2,18 @@
 Updated: 2026-12-15 (Asia/Tashkent).
 Repository: donsarvar/Nafees_app. Product owner: Sarvarbek.
 
-## Shu suhbatning yakuniy checkpoint'i
-- Hozirgi bosqich: **kitob matnlari tahlili bajarilgan, UX v0.1 taklifi tayyor, egasining ko‘rib chiqishi kutilmoqda**.
-- Egasining oxirgi so‘rovi: ishni yangi chatda shu nuqtadan davom ettirish uchun xulosa va holatni saqlash. Bu so‘rov UX yoki yangi MVP funksiyalari tasdiqlandi degani emas.
-- Taklif qilingan pastki panel: **Bosh sahifa → Kashf et → Bilim → Juftlik → Profil**. Cycle alohida; Pozalar Kashf et ichida; o‘yin yaratish Juftlik ichida.
-- O‘yin oqimi: maqsad/vaqt/chegaralar → tasdiqlangan kartalarni tanlash → preview → private qoralama yoki sherikka taklif → mustaqil rozilik/tayyorlik → sessiya → ixtiyoriy yakuniy fikr. Pauza, o‘tkazish va yakunlash bor.
-- Keyingi agent UX taklifini qisqa tushuntirib, egasining tuzatishlarini oladi; keyin kelishilgan ekranlar uchun wireframe tayyorlaydi. Kitob tahlili va umumiy arxitekturani boshidan boshlamang. Yetishmayotgan vizual/tibbiy ko‘rikni bajarilgan deb ko‘rsatmang.
-- UI va feature kodi ushbu rejalashtirish ishida o‘zgartirilmadi. Flutter build/test bajarilmadi.
-- GitHub’dagi ushbu fayl va AGENTS.md saqlanishi qayta o‘qib tekshiriladi. Mahalliy checkout avtomatik yangilangan deb faraz qilmang.
+## Joriy checkpoint
+- Hozirgi bosqich: **navigatsiya ma’qullandi; funksiyalarning UX joylashuvi belgilandi; ekranlar spetsifikatsiyasi v0.1 tayyor**.
+- 2026-12-15: egasi besh tabli navigatsiya taqdimotiga “aha” deb javob berdi. Bu javob navigatsiyani ma’qullash sifatida qayd qilindi; butun UX, implementatsiya yoki yangi funksiyalarni P0 ga kiritish tasdig‘i sifatida olinmadi.
+- Reliz haqidagi aniqlashtirishga egasi “ux taraflama eng mos joyiga” dedi. Bu UX joylashuvini agent hal qilishi uchun yo‘nalish; birinchi/keyingi reliz tanlovi emas. Agent qarori: Pozalar — Kashf et; O‘yin yaratish va Mening o‘yinlarim — Juftlik; Home’da kontekstga mos qisqa kirishlar.
+- Panel: **Bosh sahifa → Kashf et → Bilim → Juftlik → Profil**. Cycle Home va Profil orqali alohida ochiladi.
+- docs/UX_SCREEN_SPECIFICATIONS.md yangi hujjati besh hub uchun bloklar tartibi, asosiy/ikkilamchi amallar, kirish/qaytish va bo‘sh/xato holatlarini aniqlaydi. Bu matnli ekran spetsifikatsiyasi; chizilgan wireframe yoki tasdiqlangan yakuniy UI emas.
+- O‘yin konstruktori va pozalar katalogining UX joylashuvi release scope’ni avtomatik o‘zgartirmaydi. Master Spec §23 dagi P0/P1 ustuvorliklari saqlanadi.
+- UI/feature kodi o‘zgartirilmadi; Flutter build/test bajarilmadi. Tekshiruv: GitHub’dagi AGENTS, Master Spec, arxitektura, UX va branch farqlari ko‘rib chiqildi; hujjatlar o‘zaro mosligi tekshirildi.
+- Mahalliy main va origin/main 88f89b5 da; tekshirilgan GitHub main 470f030 da va 8 commit oldinda edi. Lokal ishchi daraxt toza. Hujjatlar connector orqali yangilanadi; mahalliy checkout sinxronlangan deb aytmang.
 
 ## Yangi chatni boshlash
-Yangi chatda ushbu topshiriq yetarli:
-
-> donsarvar/Nafees_app loyihasini davom ettiramiz. GitHub main branchdagi AGENTS.md, docs/PROJECT_STATE.md va docs/UX_USER_FLOWS.md ni o‘qi. Biz UX v0.1 ko‘rib chiqish bosqichida to‘xtaganmiz; avval tayyor taklifni davom ettir, tasdiqlanmagan qarorlarni tasdiqlangan deb olma. Mahalliy checkout eski bo‘lsa GitHub connectoridan joriy hujjatlarni o‘qi.
+> donsarvar/Nafees_app GitHub main’dagi AGENTS.md, docs/PROJECT_STATE.md, docs/UX_USER_FLOWS.md va docs/UX_SCREEN_SPECIFICATIONS.md ni o‘qi. Navigatsiya ma’qullangan, UX joylashuvi belgilangan. Navbatdagi ish — ekran spetsifikatsiyasidan past aniqlikdagi wireframe tayyorlash va ko‘rib chiqish. Tasdiqlanmagan release scope yoki yakuniy UI’ni tasdiqlangan deb olma.
 
 Asosiy qayd: https://github.com/donsarvar/Nafees_app/blob/main/docs/PROJECT_STATE.md
 
@@ -24,6 +23,7 @@ Asosiy qayd: https://github.com/donsarvar/Nafees_app/blob/main/docs/PROJECT_STAT
 - Egasi kundalik foyda, er-xotin o‘ziga mos tuzadigan shaxsiy o‘yinlar, ixtiyoriy pozalar tavsiyasi va sodda tildagi ta’limni istaydi.
 - Egasi kitoblarni o‘rganish → navigatsiya va ekran/tugma/user flow → ko‘rib chiqish → UI/kod ketma-ketligini belgiladi va shu tahlil ishini boshlashga ruxsat berdi.
 - Egasi tahlil va arxitekturani repoda saqlab, yangi chatlar bir asosda ishlashini xohlaydi.
+- 2026-12-15: Bosh sahifa / Kashf et / Bilim / Juftlik / Profil navigatsiyasi ma’qullandi. UX joylashtirish agentga topshirildi; release ko‘lami hali alohida ochiq.
 
 ## Bajarilgan ish
 - 10 PDFning jami 259 sahifasidagi ajratilgan matn ko‘rib chiqildi; SOURCE_REVIEW.md da sahifa oralig‘i, takror nashrlar, mavzular va qamrov cheklovlari bor.
@@ -36,7 +36,6 @@ Asosiy qayd: https://github.com/donsarvar/Nafees_app/blob/main/docs/PROJECT_STAT
 Flutter foundation, Home UI, besh tab routing, light/dark/system, til preferences, umumiy komponentlar va dastlabki boshqa ekranlar bor. Discover demo; Learn, Couple, Cycle, Profile to‘liq mahsulot oqimi emas. Auth, production backend, haqiqiy couple consent, o‘yin konstruktori, pozalar katalogi va obuna funksional MVP sifatida tasdiqlanmagan. Test fayli bor; bu UX hujjatlari ishida Flutter build/test ishga tushirilmadi.
 
 ## Tasdiqlanmagan qarorlar
-- UZ panel yozuvlari: Bosh sahifa / Kashf et / Bilim / Juftlik / Profil.
 - Shablon kartalardan private o‘yin konstruktori va pozalar katalogining birinchi release ko‘lami.
 - Couple Cards, Challenges va oqshom konstruktori P1 bo‘lib qoladi; P0 ga ko‘tarish egasi bilan alohida kelishiladi.
 - Bir telefon rejimi, erkin matnli kartalar va foydalanuvchi kontentining saqlash/sharing qoidalari.
@@ -48,4 +47,4 @@ Ajratilgan matnni o‘qish barcha rasm/diagrammalarni ko‘rish degani emas; to�
 Hujjatlar GitHub connectori orqali saqlanmoqda; mahalliy checkout avvalgi commitda qolishi mumkin. Kodlashdan avval local/remote HEADni solishtirish kerak. Bu sessiyada terminal tarmoq/yozish cheklovlari avval kuzatilgan; userga qayta-qayta papka almashtirishni buyurish o‘rniga holatni asbob bilan tekshirish kerak.
 
 ## Keyingi aniq qadam
-Egasi UX_USER_FLOWS.md dagi navigatsiya va asosiy scope taklifini ko‘rib chiqadi. Qarorlarini bu faylga yozish, tegishli Master Spec bo‘limlari bilan moslashtirish, keyin past aniqlikdagi wireframe va ekran spetsifikatsiyasi. Hozircha UI/kod o‘zgartirilmasin. Review so‘ralishi oldidan konkret taklif tayyor — yana umumiy reja tuzishni boshlamang.
+docs/UX_SCREEN_SPECIFICATIONS.md asosida avval Home, Kashf et va Juftlik uchun past aniqlikdagi wireframe tayyorlash; yangi funksiyalarni UX’da ko‘rsatish release tasdig‘i emasligini saqlash. So‘ng Bilim va Profil, keyin tafsilotlar va sessiya ekranlari. Egasi joylashtirishni agentga topshirgan — shu savolni yana qaytarmang. Scope’ni implementatsiyadan oldin Master Spec bilan kelishish zarur; hozir UX ishini davom ettirish mumkin. Kitob tahlili va arxitekturani boshidan boshlamang.
