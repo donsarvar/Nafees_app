@@ -2,6 +2,22 @@
 Updated: 2026-12-15 (Asia/Tashkent).
 Repository: donsarvar/Nafees_app. Product owner: Sarvarbek.
 
+## Shu suhbatning yakuniy checkpoint'i
+- Hozirgi bosqich: **kitob matnlari tahlili bajarilgan, UX v0.1 taklifi tayyor, egasining ko‘rib chiqishi kutilmoqda**.
+- Egasining oxirgi so‘rovi: ishni yangi chatda shu nuqtadan davom ettirish uchun xulosa va holatni saqlash. Bu so‘rov UX yoki yangi MVP funksiyalari tasdiqlandi degani emas.
+- Taklif qilingan pastki panel: **Bosh sahifa → Kashf et → Bilim → Juftlik → Profil**. Cycle alohida; Pozalar Kashf et ichida; o‘yin yaratish Juftlik ichida.
+- O‘yin oqimi: maqsad/vaqt/chegaralar → tasdiqlangan kartalarni tanlash → preview → private qoralama yoki sherikka taklif → mustaqil rozilik/tayyorlik → sessiya → ixtiyoriy yakuniy fikr. Pauza, o‘tkazish va yakunlash bor.
+- Keyingi agent UX taklifini qisqa tushuntirib, egasining tuzatishlarini oladi; keyin kelishilgan ekranlar uchun wireframe tayyorlaydi. Kitob tahlili va umumiy arxitekturani boshidan boshlamang. Yetishmayotgan vizual/tibbiy ko‘rikni bajarilgan deb ko‘rsatmang.
+- UI va feature kodi ushbu rejalashtirish ishida o‘zgartirilmadi. Flutter build/test bajarilmadi.
+- GitHub’dagi ushbu fayl va AGENTS.md saqlanishi qayta o‘qib tekshiriladi. Mahalliy checkout avtomatik yangilangan deb faraz qilmang.
+
+## Yangi chatni boshlash
+Yangi chatda ushbu topshiriq yetarli:
+
+> donsarvar/Nafees_app loyihasini davom ettiramiz. GitHub main branchdagi AGENTS.md, docs/PROJECT_STATE.md va docs/UX_USER_FLOWS.md ni o‘qi. Biz UX v0.1 ko‘rib chiqish bosqichida to‘xtaganmiz; avval tayyor taklifni davom ettir, tasdiqlanmagan qarorlarni tasdiqlangan deb olma. Mahalliy checkout eski bo‘lsa GitHub connectoridan joriy hujjatlarni o‘qi.
+
+Asosiy qayd: https://github.com/donsarvar/Nafees_app/blob/main/docs/PROJECT_STATE.md
+
 ## Tasdiqlangan yo‘nalish
 - 18+ premium relationship/intimacy wellness; birinchi bozor O‘zbekiston; UZ/RU/EN.
 - Flutter ilova, mavjud Master Spec v1.1 va Master Design System v1.1 asos.
