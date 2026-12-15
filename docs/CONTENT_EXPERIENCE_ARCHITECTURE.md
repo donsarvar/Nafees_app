@@ -45,22 +45,13 @@ Stable ID; type and category; source IDs and page references; rights status; loc
 - Do not prescribe a daily position for everybody. Suggestions must be optional, filterable for comfort and limitations, and never claim guaranteed pleasure or medical benefit.
 - Light and Dark follow the existing separately tuned design tokens; glass is selective. Use restrained, non-explicit visuals.
 
-## Source intake — first pass
+## Source review and UX checkpoint — 2026-12-15
 
-These are attachment observations, not full editorial reviews. The existing repository's `docs/editorial/` contains drafts from SRC-001..SRC-003; do not count those drafts as medically approved or published.
+The first-pass intake has been superseded by [SOURCE_REVIEW.md](editorial/SOURCE_REVIEW.md). Extracted text across all 10 supplied PDFs (259 physical pages, including overlapping editions) has now been reviewed for product themes. Full visual inspection of all illustrations has not been completed; medical and rights review are still outstanding. SRC-003 is now readable. SRC-007 overlaps the opening of SRC-006; SRC-009/010 largely share the same material.
 
-| Intake ID | Attached source | Observed shape | Next action |
-|---|---|---|---|
-| SRC-001 | 27қадам.pdf | 10-page stepwise intimacy guide; includes guarantees and pressure language | Compare with existing drafts, retain only consensual, evidence-checked ideas |
-| SRC-002 | Кортизол.pdf | 2-page stress routine with strong medical claims and potentially unsafe exercises | Recheck all claims and safety before any reuse |
-| SRC-003 | Релиз.pdf | Existing editorial notes refer to a 22-page introductory guide; this attachment was unavailable on first read | Reopen and reconcile with existing source notes |
-| SRC-004 | 110Поза_@champion_men.pdf | 77-page illustrated position catalog, five groups | Audit rights, duplicates, comfort and non-graphic representation; do not import images |
-| SRC-005 | Илккеча.pdf | 5-page first-night guide with gendered/medical assertions | Independent medical and consent review; avoid universal scripts |
-| SRC-006 | Чемпион ҳикояси-2.pdf | 57-page erotic narrative | Narrative is not evidence; extract only broad, non-explicit relationship themes if useful |
-| SRC-007 | ЧемпионҲикояси-1.pdf | 18-page narrative with same opening as SRC-006 | Compare for overlap before counting as a separate source |
-| SRC-008 | cosmostech3.pdf | 11-page technique guide promising outcomes | Review claims, comfort and consent; no guaranteed outcomes |
-| SRC-009 | Msecrets.pdf | 29-page men's sexual education guide | Audit for useful education, evidence, stereotypes and duplicate content |
-| SRC-010 | MsecretsЧемпион.pdf | 28-page guide sharing the opening with SRC-009 | Compare versions before extraction |
+The concrete navigation, screen/button inventory and user flows are in [UX_USER_FLOWS.md](UX_USER_FLOWS.md). It is a reviewable v0.1 proposal, not an approved change to MVP priorities. Proposed UZ tab names are Bosh sahifa, Kashf et, Bilim, Juftlik, Profil. Positions live within Discover; the private game composer belongs to Couple with shortcuts elsewhere.
+
+For continuity across chats, read root AGENTS.md and [PROJECT_STATE.md](PROJECT_STATE.md). The next step is the owner's UX/scope review, followed by wireframes; do not implement proposed features ahead of that review.
 
 ## Open product decisions
 
