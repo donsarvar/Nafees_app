@@ -9,8 +9,12 @@ Repository: donsarvar/Nafees_app. Product owner: Sarvarbek.
 - Panel: **Bosh sahifa → Kashf et → Bilim → Juftlik → Profil**. Cycle Home va Profil orqali alohida ochiladi.
 - docs/UX_SCREEN_SPECIFICATIONS.md yangi hujjati besh hub uchun bloklar tartibi, asosiy/ikkilamchi amallar, kirish/qaytish va bo‘sh/xato holatlarini aniqlaydi. Bu matnli ekran spetsifikatsiyasi; chizilgan wireframe yoki tasdiqlangan yakuniy UI emas.
 - O‘yin konstruktori va pozalar katalogining UX joylashuvi release scope’ni avtomatik o‘zgartirmaydi. Master Spec §23 dagi P0/P1 ustuvorliklari saqlanadi.
-- UI/feature kodi o‘zgartirilmadi; Flutter build/test bajarilmadi. Tekshiruv: GitHub’dagi AGENTS, Master Spec, arxitektura, UX va branch farqlari ko‘rib chiqildi; hujjatlar o‘zaro mosligi tekshirildi.
-- Mahalliy main va origin/main 88f89b5 da; tekshirilgan GitHub main 470f030 da va 8 commit oldinda edi. Lokal ishchi daraxt toza. Hujjatlar connector orqali yangilanadi; mahalliy checkout sinxronlangan deb aytmang.
+- UX takliflari feature kodi sifatida implementatsiya qilinmadi. Dastlabki ishga tushirish Dart mosligi sabab to‘xtagan: mahalliy Flutter 3.47.4 / Dart 3.13.3, loyiha talabi Dart ^3.14.0.
+- 2026-12-15 taxminan 22:44 (Asia/Tashkent): egasi terminalda Flutter upgrade va pub get/run buyruqlarini bajardi. SDK metadata orqali Flutter 3.50.3 / Dart 3.14.3, .dart_tool/package_config.json va build/ios/iphonesimulator/Runner.app mavjudligi tekshirildi.
+- iPhone 17 / iOS 26.5 Simulator’da NAFEES Home UZ interfeysi haqiqatan ochilgani AX daraxti va jonli screenshot bilan ko‘rib tasdiqlandi. Bu Home launch/render tekshiruvi; barcha tablar, auth, backend yoki yangi UX funksiyalari ishlaydi degan tasdiq emas. flutter analyze / flutter test bu sessiyada bajarilmadi.
+- Tekshiruv: GitHub yo‘riqnomalari va UX hujjatlari, SDK metadata, mahalliy build mavjudligi hamda simulator Home ko‘rinishi. Yuklangan skrinshotlar o‘qilmadi; ko‘rilgan tasvir — Simulator oynasidan olingan jonli screenshot.
+- Egasi bajargan build’dan keyingi mahalliy o‘zgarishlar: ios/Flutter/Debug.xcconfig, ios/Flutter/Release.xcconfig, ios/Runner.xcodeproj/project.pbxproj, ios/Runner.xcworkspace/contents.xcworkspacedata, lib/l10n/app_localizations.dart, pubspec.lock; yangi ios/Podfile va ios/Podfile.lock. Ular ushbu checkpoint commit’iga qo‘shilmadi va qaytarilmadi; keyingi kodlashdan oldin diff’ini ko‘rib chiqing.
+- Mahalliy main va origin/main 88f89b5 da; tekshirilgan GitHub main 470f030 da va 8 commit oldinda edi. UX checkpoint tekshiruvida lokal ishchi daraxt toza edi; simulator build’dan keyin yuqoridagi generated/native konfiguratsiya o‘zgarishlari bor. Hujjatlar connector orqali yangilanadi; mahalliy checkout sinxronlangan deb aytmang.
 
 ## Yangi chatni boshlash
 > donsarvar/Nafees_app GitHub main’dagi AGENTS.md, docs/PROJECT_STATE.md, docs/UX_USER_FLOWS.md va docs/UX_SCREEN_SPECIFICATIONS.md ni o‘qi. Navigatsiya ma’qullangan, UX joylashuvi belgilangan. Navbatdagi ish — ekran spetsifikatsiyasidan past aniqlikdagi wireframe tayyorlash va ko‘rib chiqish. Tasdiqlanmagan release scope yoki yakuniy UI’ni tasdiqlangan deb olma.
@@ -33,7 +37,7 @@ Asosiy qayd: https://github.com/donsarvar/Nafees_app/blob/main/docs/PROJECT_STAT
 - Root AGENTS.md yangi agentlar o‘qishi kerak bo‘lgan fayllarni ko‘rsatadi.
 
 ## Haqiqiy kod holati
-Flutter foundation, Home UI, besh tab routing, light/dark/system, til preferences, umumiy komponentlar va dastlabki boshqa ekranlar bor. Discover demo; Learn, Couple, Cycle, Profile to‘liq mahsulot oqimi emas. Auth, production backend, haqiqiy couple consent, o‘yin konstruktori, pozalar katalogi va obuna funksional MVP sifatida tasdiqlanmagan. Test fayli bor; bu UX hujjatlari ishida Flutter build/test ishga tushirilmadi.
+Flutter foundation, Home UI, besh tab routing, light/dark/system, til preferences, umumiy komponentlar va dastlabki boshqa ekranlar bor. Discover demo; Learn, Couple, Cycle, Profile to‘liq mahsulot oqimi emas. Auth, production backend, haqiqiy couple consent, o‘yin konstruktori, pozalar katalogi va obuna funksional MVP sifatida tasdiqlanmagan. Test fayli bor. 2026-12-15 kuni egasi SDK’ni yangilagach iOS simulator build va Home ishga tushishi kuzatildi; avtomatlashtirilgan testlar bajarilmadi.
 
 ## Tasdiqlanmagan qarorlar
 - Shablon kartalardan private o‘yin konstruktori va pozalar katalogining birinchi release ko‘lami.
