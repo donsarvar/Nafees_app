@@ -1,6 +1,12 @@
-# NAFEES — Antigravity handoff
+# NAFEES — Project handoff
 
 Premium mobile app (iOS + Android, Flutter) for adults 18+: intimacy education, couple relationships, cycle tracking, gamification. Tagline: THE ART OF CONNECTION. Philosophy: Learn. Discover. Connect.
+
+## Current checkpoint (2026-12-15)
+
+Read [PROJECT_STATE.md](PROJECT_STATE.md) and root [AGENTS.md](../AGENTS.md) first. The owner has authorized source study and UX planning before further UI/code. The concrete proposal is [UX_USER_FLOWS.md](UX_USER_FLOWS.md); source coverage is [SOURCE_REVIEW.md](editorial/SOURCE_REVIEW.md). [CONTENT_EXPERIENCE_ARCHITECTURE.md](CONTENT_EXPERIENCE_ARCHITECTURE.md) records the content pipeline. These proposals are awaiting product review; committed documents do not themselves approve new MVP scope.
+
+The earlier audit below describes the React prototype. In the current Flutter repository fonts are bundled and Riverpod is already used. The referenced source ZIP is a historical reference and was absent from the inspected checkout. Do not assume that audit gaps exactly describe current Flutter code.
 
 ## Contents
 
@@ -32,7 +38,7 @@ Premium mobile app (iOS + Android, Flutter) for adults 18+: intimacy education, 
 
 ## Suggested stack (spec section 14)
 
-Flutter + Dart, feature-based structure, Riverpod or BLoC (undecided), GoRouter, Dio, secure storage, Lottie or Rive. Backend: NestJS, PostgreSQL, Redis. Open decisions are listed in spec section 29.
+Flutter + Dart, feature-based structure, Riverpod (already implemented), GoRouter, Dio, secure storage, Lottie or Rive. Backend: NestJS, PostgreSQL, Redis. Open decisions are listed in spec section 29.
 
 ## Working rules for the agent
 
