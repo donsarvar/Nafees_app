@@ -1,0 +1,1670 @@
+{
+  "schema_version": "1.0.0",
+  "module": "learn",
+  "last_updated": "2026-12-15",
+  "categories_catalog": [
+    {
+      "id": "preparation",
+      "uz": "Tayyorgarlik",
+      "ru": "Подготовка",
+      "en": "Preparation"
+    },
+    {
+      "id": "foreplay",
+      "uz": "Oldindan erkalash",
+      "ru": "Прелюдия",
+      "en": "Foreplay"
+    },
+    {
+      "id": "positions",
+      "uz": "Pozitsiyalar",
+      "ru": "Позиции",
+      "en": "Positions"
+    },
+    {
+      "id": "orgasm_physiology",
+      "uz": "Orgazm va fiziologiya",
+      "ru": "Оргазм и физиология",
+      "en": "Orgasm & Physiology"
+    },
+    {
+      "id": "anatomy",
+      "uz": "Anatomiya",
+      "ru": "Анатомия",
+      "en": "Anatomy"
+    },
+    {
+      "id": "sexual_health",
+      "uz": "Jinsiy salomatlik",
+      "ru": "Сексуальное здоровье",
+      "en": "Sexual Health"
+    },
+    {
+      "id": "intimacy_communication",
+      "uz": "Yaqinlik va muloqot",
+      "ru": "Близость и общение",
+      "en": "Intimacy & Communication"
+    },
+    {
+      "id": "myths_facts",
+      "uz": "Miflar va haqiqatlar",
+      "ru": "Мифы и факты",
+      "en": "Myths & Facts"
+    }
+  ],
+  "articles": [
+    {
+      "article_id": "LRN-FOREPLAY-001",
+      "source_ids": [
+        "SRC-001",
+        "SRC-003"
+      ],
+      "category_id": "foreplay",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 2,
+      "reading_time_minutes": 9,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Abstract editorial composition: soft blush and burgundy silk folds curving in gentle waves with a warm champagne-gold light ribbon; minimalist, non-explicit luxury mood.",
+      "diagram_briefs": [
+        "Wave-like arousal curve diagram comparing abrupt linear transition vs. gradual 5-stage sensory warm-up (abstract editorial line chart in ruby and gold tokens)."
+      ],
+      "related_article_ids": [
+        "LRN-ANATOMY-001",
+        "LRN-PHYSIO-001",
+        "LRN-POS-001",
+        "LRN-MYTHS-001"
+      ],
+      "references": [
+        "Masters, W. H., & Johnson, V. E. (1970). Human Sexual Inadequacy — Sensate Focus framework.",
+        "Basson, R. (2000). The Female Sexual Response: A Different Model. Journal of Sex & Marital Therapy, 26(1), 51–65.",
+        "Nagoski, E. (2015). Come As You Are: The Surprising New Science That Will Transform Your Sex Life.",
+        "Synthesized full 5-stage progressive sensory sequence and arousal inertia concepts from editorial archives SRC-001 and SRC-003."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Shoshmaslik san’ati: bosqichma-bosqich uyg‘onishning to‘liq 5 bosqichli amaliyoti",
+          "subtitle": "Nega hissiy va jismoniy tayyorgarlik chuqur yaqinlikning eng muhim poydevori hisoblanadi va u amalda qanday bosqichlarda kechadi?",
+          "short_description": "Kiyim ustidan boshlanadigan bo‘sadan tortib, to‘lqinli erogen uyg‘otish tayminglari va sherik reaksiyasini o‘qishgacha bo‘lgan to‘liq amaliy qo‘llanma.",
+          "table_of_contents": [
+            "Uyg‘onish inersiyasi: nega tana va ong vaqt talab qiladi?",
+            "1-bosqich: Kiyim ustidan sokin muqaddima (5 daqiqa)",
+            "2-bosqich: Yuqori tana va orqa bo‘yin-bel to‘lqinlari (8–10 daqiqa)",
+            "3-bosqich: Quloq, qorin, son va tizza orqasi sezgirligini tekshirish (8–10 daqiqa)",
+            "4-bosqich: Ko‘krak sohasi va sonning ichki yuzasi — kutish cho‘qqisi (8–12 daqiqa)",
+            "5-bosqich: Sevimli to‘lqinlarga qaytish va o‘zaro rozilik"
+          ],
+          "sections": [
+            {
+              "heading": "Uyg‘onish inersiyasi: nega tana va ong vaqt talab qiladi?",
+              "body": "Insonning — ayniqsa ayol organizmining — intim uyg‘onishi bir lahzada yonadigan chiroqqa emas, balki asta-sekin harakatga kelib, so‘ng yuqori quvvat bilan davom etadigan poyezd inersiyasiga o‘xshaydi. Rozmari Bassonning siklik javob modeli ko‘rsatishicha, boshlang‘ich bosqichda ruhiy xotirjamlik va shoshilmas e’tibor eng ko‘p vaqt talab qiladi: asab tizimi parasimpatik bo‘shashishga o‘tishi, kichik tosda qon aylanishi kuchayishi, tabiiy namlanish ajralishi va klitor sezuvchanligi ortishi uchun o‘rtacha 20–35 daqiqa sifatli oldindan erkalash zarur."
+            },
+            {
+              "heading": "1-bosqich: Kiyim ustidan sokin muqaddima (5 daqiqa)",
+              "body": "Darhol yotoqqa yotishga va kiyimlarni yechishga shoshilmang. Tik turgan yoki yonma-yon o‘tirgan holda, avval qo‘llarni ishlatmasdan faqat lablar ishtirokidagi sokin va mayin bo‘sadan boshlang. So‘ngra 5 daqiqa davomida bo‘sani qo‘llar, bilaklar, yelkalar va bo‘yinni ohista silash bilan uyg‘unlashtiring — bu bosqichda ko‘krak, dumba va intim a’zolarga teginilmaydi hamda kiyim yechilmaydi. Bunday «maqsadsiz iliqlik» natija bosimini darhol eritadi."
+            },
+            {
+              "heading": "2-bosqich: Yuqori tana va orqa bo‘yin-bel to‘lqinlari (8–10 daqiqa)",
+              "body": "Yotoqqa ohista o‘tgach, faqat ustki kiyimni yechib (ichki kiyimlar qolgan holda) har biri 1–2 daqiqalik uchta mayin to‘lqinni qo‘llang:\n• 1-to‘lqin: lablar → bo‘yin → yana lablar (1–2 daqiqa);\n• 2-to‘lqin: lablar → bo‘yin → bo‘yinning pastki qismi va yelkalar (1–2 daqiqa);\n• 3-to‘lqin: lablar → bo‘yin → yelkalar → o‘mrov va ko‘krakning yuqori (dekolte) chizig‘i (1–2 daqiqa).\nShundan so‘ng sherik qulay tarzda qorni bilan yotadi va bo‘yinning orqa qismidan to beligacha bo‘lgan umurtqa yon chiziqlari 2–3 daqiqa davomida yengil o‘pish hamda silash bilan bo‘shashtiriladi."
+            },
+            {
+              "heading": "3-bosqich: Quloq, qorin, son va tizza orqasi sezgirligini tekshirish (8–10 daqiqa)",
+              "body": "Tashqi kiyimlar yechilib, ichki kiyimda qolgach, erkalash doirasi kengayadi:\n• Quloq sinovi: bo‘yin bo‘ylab bo‘sa olarkan, quloq yumshog‘iga juda mayin teginib ko‘ring — agar sherikka yoqsa davom eting, qitiq yoki noqulaylik uyg‘otsa darhol keyingi zonaga o‘ting;\n• Old va orqa to‘lqinlar: lablar → bo‘yin → dekolte → qorin sohasi (1–2 daqiqa), so‘ngra orqa bo‘yin → belning o‘rta va pastki qismi → sonlar (3–4 daqiqa);\n• Tizza orqasi chuqurchasi (2–3 daqiqa): tizzaning orqa tomonidagi yupqa terini o‘ta ohista silab, sherik reaksiyasini kuzating — ijobiy javob bo‘lsa, bu nuqtani eslab qoling, javob bo‘lmasa qaytmang."
+            },
+            {
+              "heading": "4-bosqich: Ko‘krak sohasi va sonning ichki yuzasi — kutish cho‘qqisi (8–12 daqiqa)",
+              "body": "Umumiy tana sezgirligi uyg‘ongachgina ko‘krak sohasiga to‘liq e’tibor qaratiladi (5 daqiqa va undan ko‘proq): tashqi qismdan markazga — so‘rg‘ich va areola sohasiga tomon juda mayin silash hamda bo‘salar qo‘llanadi. So‘ngra lablar → ko‘krak → qorinning pastki qismi → tizzadan yuqoriga sonning ichki yuzasi bo‘ylab (3–4 daqiqa) harakatlanib, intim sohaga bevosita tegmasdan yaqinlashiladi. Agar sherik shu bosqichda o‘zi keyingi yaqinlikka o‘tishni istasa, uning xohishini hurmat qilib, tempni birgalikda belgilang."
+            },
+            {
+              "heading": "5-bosqich: Sevimli to‘lqinlarga qaytish va o‘zaro rozilik",
+              "body": "Ichki kiyimlar to‘liq yechilgach, bevosita yaqinlashuvdan oldin yoki jarayon davomida sherik eng ko‘p zavqlangan to‘lqinlarga (masalan: lablar + ko‘krak + qorin pastki qismi + sonning ichki yuzasi) qayta-qayta murojaat qilish uyg‘onish to‘lqinlarini yangilab turadi. Unutmang: bu tayminglar qotib qolgan majburiyat emas — oyda bir necha marta to‘liq 45–60 daqiqalik shoshilmas oqshom o‘tkazish juftlikka bir-birining individual «sezgirlik xaritasi»ni chuqur o‘rganib olish imkonini beradi."
+            }
+          ],
+          "medical_safety_note": "Ushbu maqola faqat ilmiy-ma’rifiy maqsadda tayyorlangan bo‘lib, tibbiy tashxis yoki davolash tavsiyasi hisoblanmaydi. Har bir qadam ikki tomonlama rozilik asosida bajariladi. Agar yetarli tayyorgarlikka qaramay doimiy quruqlik, og‘riq yoki xavotir kuzatilsa, ginekolog, urolog yoki seksolog mutaxassisga murojaat qiling."
+        },
+        "ru": {
+          "title": "Искусство не спешить: полная 5-этапная практика постепенного пробуждения",
+          "subtitle": "Почему эмоциональная и физическая настройка служит фундаментом глубокой близости и как выстроить её шаг за шагом.",
+          "short_description": "Подробное практическое руководство: от первых минут поцелуя в одежде до тайминга волнообразных прикосновений и считывания телесного отклика партнёра.",
+          "table_of_contents": [
+            "Инерция возбуждения: почему телу и сознанию нужно время?",
+            "Этап 1: Спокойное вступление в одежде (5 минут)",
+            "Этап 2: Волны верхней части тела, шеи и спины (8–10 минут)",
+            "Этап 3: Исследование ушей, живота, бёдер и подколенной зоны (8–10 минут)",
+            "Этап 4: Область груди и внутренняя поверхность бёдер — пик предвкушения (8–12 минут)",
+            "Этап 5: Возвращение к любимым волнам и обоюдное согласие"
+          ],
+          "sections": [
+            {
+              "heading": "Инерция возбуждения: почему телу и сознанию нужно время?",
+              "body": "Интимное пробуждение — особенно женское — напоминает движение поезда: на старте требуется больше тепла, спокойствия и времени, зато после мягкого разгона отклик становится глубоким и устойчивым. Согласно циклической модели Розмари Бассон, для переключения в парасимпатическое расслабление, притока крови к органам малого таза, естественного увлажнения и повышения чувствительности клитора в среднем необходимы 20–35 минут неспешной прелюдии."
+            },
+            {
+              "heading": "Этап 1: Спокойное вступление в одежде (5 минут)",
+              "body": "Не спешите сразу ложиться в постель и снимать одежду. Стоя или сидя рядом, начните с мягкого поцелуя только губами без участия рук, затем в течение 5 минут сочетайте поцелуи с бережными поглаживаниями кистей, плеч и шеи, не касаясь груди, ягодиц и интимных зон. Такое тёплое начало без требований снимает тревогу ожидания."
+            },
+            {
+              "heading": "Этап 2: Волны верхней части тела, шеи и спины (8–10 минут)",
+              "body": "Плавно переместившись в постель и сняв только верхнюю одежду (оставаясь в белье), проведите три мягкие волны по 1–2 минуты:\n• Волна 1: губы → шея → возвращение к губам (1–2 мин);\n• Волна 2: губы → шея → основание шеи и плечи (1–2 мин);\n• Волна 3: губы → шея → плечи → линия ключиц и верхняя зона декольте (1–2 мин).\nЗатем предложите партнёру лечь на живот и уделите 2–3 минуты нежным поцелуям и поглаживаниям от задней поверхности шеи вдоль спины до поясницы."
+            },
+            {
+              "heading": "Этап 3: Исследование ушей, живота, бёдер и подколенной зоны (8–10 минут)",
+              "body": "Оставшись в белье, постепенно расширяйте карту внимания:\n• Деликатный тест области ушей: мягко коснитесь губами мочки уха и наблюдайте — если партнёру приятно, продолжайте, если возникает щекотка или напряжение, сразу переходите дальше;\n• Волны спереди и сзади: губы → шея → декольте → живот (1–2 мин), затем задняя часть шеи → середина спины и поясница → бёдра (3–4 мин);\n• Подколенная зона (2–3 мин): предельно мягко погладьте обратную сторону колен и оцените отклик — при положительной реакции запомните эту зону, при нейтральной не возвращайтесь к ней."
+            },
+            {
+              "heading": "Этап 4: Область груди и внутренняя поверхность бёдер — пик предвкушения (8–12 минут)",
+              "body": "Когда кожа всего тела уже согрета и чувствительна, уделите 5 и более минут бережным поглаживаниям и поцелуям груди — от периферии к наиболее чувствительной зоне ареолы и соска. Далее проведите волну поцелуев: губы → грудь → низ живота → от колен вверх по внутренней стороне бёдер (3–4 мин), останавливаясь у края интимной зоны без прямого прикосновения. Если партнёр сам выражает желание перейти дальше раньше — уважайте его выбор и двигайтесь в общем темпе."
+            },
+            {
+              "heading": "Этап 5: Возвращение к любимым волнам и обоюдное согласие",
+              "body": "Перед непосредственным сближением или в паузах возвращение к самым приятным для партнёра маршрутам (губы + грудь + низ живота + внутренняя сторона бёдер) позволяет мягко усиливать и продлевать волны удовольствия. Такой подробный 45–60-минутный сценарий не обязан быть ежедневным правилом, но регулярная неспешная практика помогает паре глубоко изучить индивидуальную карту чувствительности друг друга."
+            }
+          ],
+          "medical_safety_note": "Материал носит исключительно образовательный характер и не заменяет консультацию врача. Все этапы выполняются только по обоюдному согласию. При сохранении сухости, боли или тревоги рекомендуется обратиться к гинекологу, урологу или врачу-сексологу."
+        },
+        "en": {
+          "title": "The Art of Unhurried Closeness: A Complete 5-Stage Progressive Foreplay Guide",
+          "subtitle": "Why arousal builds like gentle momentum — and how to guide a full-body sensory warm-up with timings and care.",
+          "short_description": "A complete step-by-step framework from clothed kissing to timed sensory waves across the neck, back, behind the knees, chest, and inner thighs.",
+          "table_of_contents": [
+            "Arousal Momentum: Why the Mind and Body Need Time",
+            "Stage 1: Clothed Presence & Unhurried Kissing (5 Minutes)",
+            "Stage 2: Upper-Body & Spine Sensory Waves (8–10 Minutes)",
+            "Stage 3: Ears, Abdomen, Lower Back & Behind-the-Knee Check-Ins (8–10 Minutes)",
+            "Stage 4: Chest & Inner-Thigh Anticipation Peak (8–12 Minutes)",
+            "Stage 5: Looping Favorite Waves with Mutual Consent"
+          ],
+          "sections": [
+            {
+              "heading": "Arousal Momentum: Why the Mind and Body Need Time",
+              "body": "Female arousal in particular often behaves like a train gathering momentum: it takes steady warmth and patience at the beginning, yet once fully engaged it becomes deeply responsive. Consistent with Rosemary Basson's circular response model, allowing 20 to 35 minutes of unhurried foreplay lets the nervous system settle into parasympathetic calm while supporting pelvic blood flow, natural lubrication, and clitoral sensitivity."
+            },
+            {
+              "heading": "Stage 1: Clothed Presence & Unhurried Kissing (5 Minutes)",
+              "body": "Resist rushing straight to the bed or undressing. Standing or sitting comfortably clothed, begin with a slow kiss involving only the lips — no hands at first. Over 5 calm minutes, weave in light touch along hands, wrists, shoulders, and the neck while keeping the chest, hips, and intimate zones untouched so performance pressure melts away."
+            },
+            {
+              "heading": "Stage 2: Upper-Body & Spine Sensory Waves (8–10 Minutes)",
+              "body": "Moving gently to the bed and removing only outer tops, move through three 1–2 minute waves:\n• Wave 1: lips → neck → back to lips (1–2 min);\n• Wave 2: lips → neck → base of neck and shoulders (1–2 min);\n• Wave 3: lips → neck → shoulders → collarbones and upper décolleté (1–2 min).\nNext, invite your partner to rest comfortably on their stomach and spend 2–3 minutes kissing and stroking softly from the nape of the neck down to the waist."
+            },
+            {
+              "heading": "Stage 3: Ears, Abdomen, Lower Back & Behind-the-Knee Check-Ins (8–10 Minutes)",
+              "body": "In underclothes, widen sensory exploration while reading every cue:\n• Ear check-in: lightly kiss near the earlobe — continue only if pleasurable, and move on immediately if ticklish;\n• Front and back waves: lips → neck → décolleté → abdomen (1–2 min), then nape → mid and lower back → outer thighs (3–4 min);\n• Back of the knees (2–3 min): stroke the delicate hollow behind the knees feather-lightly; remember the spot if welcomed, or skip permanently if neutral."
+            },
+            {
+              "heading": "Stage 4: Chest & Inner-Thigh Anticipation Peak (8–12 Minutes)",
+              "body": "Once whole-body warmth is high, devote 5 or more unhurried minutes to gentle stroking and kissing across the breasts — moving gradually from the outer contour toward the sensitive areola and nipple. Follow with a 3–4 minute wave from lips → chest → lower abdomen → inner thighs from knee upward without direct genital contact, honoring your partner's voice if they ask to progress sooner or linger longer."
+            },
+            {
+              "heading": "Stage 5: Looping Favorite Waves with Mutual Consent",
+              "body": "Revisiting your partner's favorite wave combinations (lips, chest, lower abdomen, and inner thighs) before or between deeper closeness refreshes arousal naturally. Couples do not need a 50-minute session every single time — practicing unhurried sessions periodically helps both partners learn each other's personal map of responsiveness."
+            }
+          ],
+          "medical_safety_note": "This article is for educational purposes only and does not constitute medical diagnosis or treatment. Every stage relies on ongoing mutual consent. Consult a qualified gynecologist, urologist, or sexual health specialist for persistent dryness, pain, or distress."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-ANATOMY-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "category_id": "anatomy",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 7,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Minimalist abstract line-art silhouette rendered in champagne gold and soft rose gradients over warm ivory background, highlighting subtle sensory warmth points without explicit anatomical imagery.",
+      "diagram_briefs": [
+        "Abstract tasteful body-zone sensitivity map showing secondary erogenous areas (neck, ears, collarbone, spine/lower back, inner thighs, back of knees).",
+        "Clean medical-educational terminology diagram distinguishing external anatomy (vulva, clitoris) from internal anatomy (vagina) using neutral scientific labels."
+      ],
+      "related_article_ids": [
+        "LRN-FOREPLAY-001",
+        "LRN-PHYSIO-001"
+      ],
+      "references": [
+        "Turnbull, O. H., Lovett, V. E., Chaldecott, J., & Lucas, M. D. (2014). Reports of intimate touch: Erogenous zones and somatosensory cortical organization. Cortex, 53, 146–154.",
+        "O'Connell, H. E., Sanjeevan, K. V., & Hutson, J. M. (2005). Anatomy of the clitoris. The Journal of Urology, 174(4), 1189–1195.",
+        "Synthesized sensory zone observations from editorial archive SRC-001 (standardized with anatomical accuracy)."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Sezgirlik xaritasi: ko‘pincha e’tibordan chetda qoladigan erogen zonalar",
+          "subtitle": "Teri retseptorlari, nozik nuqtalar va intim anatomiyani to‘g‘ri tushunish bo‘yicha ilmiy qo‘llanma.",
+          "short_description": "Bo‘yin, o‘mrov, bel va tizza orqasidan tortib, tashqi hamda ichki intim anatomiya farqlarigacha — o‘z tanangiz va sherigingiz sezgirligini kashf eting.",
+          "table_of_contents": [
+            "Butun tana — sezgi a’zosi sifatida",
+            "Kam e’tibor beriladigan 5 nozik zona",
+            "Anatomik aniqlik: vulva, klitor va qin farqi",
+            "Individual chegara: zavq va qitiq o‘rtasidagi farq"
+          ],
+          "sections": [
+            {
+              "heading": "Butun tana — sezgi a’zosi sifatida",
+              "body": "Neyrofiziologiya nuqtai nazaridan eng katta sezgi a’zosi — bu teri va markaziy asab tizimidir. Teri ostidagi mexanoretseptorlar (xususan, sekin va muloyim silashga javob beruvchi C-taktil tolalar) miyaning zavq va xotirjamlik markazlariga bevosita signal yuboradi. Shu sababli ikkilamchi erogen zonalarga e’tibor qaratish umumiy uyg‘onish darajasini sezilarli kuchaytiradi."
+            },
+            {
+              "heading": "Kam e’tibor beriladigan 5 nozik zona",
+              "body": "1) Bo‘yin va o‘mrov (dekolte) sohasi: yupqa teri va yuzaki nerv tolalari tufayli iliq nafas hamda yengil bo‘salarga juda ta’sirchan.\n2) Quloq suprasi va quloq orqasi: ko‘p sonli nerv oxirlariga ega, biroq o‘ta ehtiyotkor va sekin yondashuvni talab qiladi.\n3) Bo‘yinning orqa qismi va umurtqa bo‘ylab bel sohasi: kun davomida taranglashadigan mushaklar joylashgan bo‘lib, bu yerdagi mayin silash ham bo‘shashtiruvchi, ham uyg‘otuvchi ta’sir ko‘rsatadi.\n4) Qorinning pastki qismi va sonning ichki yuzasi: kichik tos qon aylanishiga yaqin bo‘lgani sababli bevosita yaqinlikdan oldin kutish va sezgirlikni oshiradi.\n5) Tizza orqasi chuqurchasi (popliteal soha): terisi juda yupqa va nerv oxirlariga boy bo‘lgan, ammo ko‘pincha unutiladigan nozik nuqtadir."
+            },
+            {
+              "heading": "Anatomik aniqlik: vulva, klitor va qin farqi",
+              "body": "Ommabop manbalarda ko‘pincha barcha ayol jinsiy a’zolari bitta so‘z bilan («vagina» yoki «farj») atalishi chalkashlik uyg‘otadi. Tibbiy jihatdan tashqi jinsiy a’zolar majmuasi «vulva» deb ataladi — unga jinsiy lablar va yuqori sezgirlikka ega asosiy a’zo bo‘lgan «klitor» kiradi. «Qin» (vagina) esa ichki mushakli kanal bo‘lib, uning devorlarida taktil nerv oxirlari tashqi sohaga (ayniqsa klitor boshchasiga) nisbatan ancha kam joylashgan. Ushbu farqni bilish ayol fiziologiyasi va zavq mexanizmini to‘g‘ri tushunishga yordam beradi."
+            },
+            {
+              "heading": "Individual chegara: zavq va qitiq o‘rtasidagi farq",
+              "body": "Neyrobiologik tadqiqotlar shuni tasdiqlaydiki, erogen zonalar xaritasi barcha insonlarda bir xil emas. Bir kishiga quloq yoki tizza orqasiga teginish kuchli zavq bersa, boshqa kishida qitiq yoki yoqimsiz sezgi chaqirishi tabiiy hol. Eng yaxshi usul — teginish kuchini asta-sekin sinab ko‘rish va sherikning ochiq fikriga tayanishdir."
+            }
+          ],
+          "medical_safety_note": "Maqola anatomik savodxonlikni oshirish uchun mo‘ljallangan va tibbiy ko‘rik o‘rnini bosmaydi. Teri sohalarida yoki jinsiy a’zolarda og‘riq, achishish yoxud noaniq o‘zgarishlar bo‘lsa, shifokorga murojaat qiling."
+        },
+        "ru": {
+          "title": "Карта чувствительности: эрогенные зоны, о которых часто забывают",
+          "subtitle": "Научный взгляд на рецепторы кожи, тонкие точки отклика и точное понимание интимной анатомии.",
+          "short_description": "От шеи, ключиц, поясницы и подколенной зоны до грамотного различия внешней и внутренней анатомии — исследуйте индивидуальную карту чувствительности.",
+          "table_of_contents": [
+            "Всё тело как орган чувств",
+            "5 деликатных зон, которые редко получают должное внимание",
+            "Анатомическая точность: вульва, клитор и влагалище",
+            "Индивидуальные границы: между удовольствием и щекоткой"
+          ],
+          "sections": [
+            {
+              "heading": "Всё тело как орган чувств",
+              "body": "С точки зрения нейрофизиологии главные органы чувственности — это кожа и головной мозг. Механорецепторы кожи (в частности, С-тактильные волокна, реагирующие на медленные мягкие поглаживания) напрямую передают сигналы в центры удовольствия и спокойствия. Поэтому внимание к вторичным эрогенным зонам заметно обогащает общий отклик тела."
+            },
+            {
+              "heading": "5 деликатных зон, которые редко получают должное внимание",
+              "body": "1) Шея, ключицы и верхняя зона декольте: тонкая кожа и близко расположенные нервные окончания делают эту область особенно восприимчивой к тёплому дыханию и мягким поцелуям.\n2) Ушная раковина и область за ухом: богаты нервными рецепторами, но требуют максимальной деликатности.\n3) Задняя поверхность шеи и линия вдоль позвоночника к пояснице: мягкие прикосновения здесь одновременно снимают мышечное напряжение и усиливают чувственность.\n4) Низ живота и внутренняя поверхность бёдер: близость к кровотоку малого таза усиливает предвкушение и телесный отклик.\n5) Подколенная ямка (обратная сторона колен): участок с очень нежной кожей и высокой плотностью рецепторов, о котором многие забывают."
+            },
+            {
+              "heading": "Анатомическая точность: вульва, клитор и влагалище",
+              "body": "В повседневной речи наружные и внутренние женские органы нередко ошибочно называют одним словом «вагина». С медицинской точки зрения наружная область называется «вульвой» — она включает половые губы и головку клитора, обладающую самой высокой концентрацией чувствительных нервных окончаний. «Влагалище» (вагина) — это внутренний мышечный канал, более чувствительный к глубокому давлению и растяжению, чем к лёгкому прикосновению. Понимание этой разницы помогает паре лучше чувствовать физиологию друг друга."
+            },
+            {
+              "heading": "Индивидуальные границы: между удовольствием и щекоткой",
+              "body": "Исследования соматосенсорной коры мозга подтверждают, что карта эрогенных зон уникальна для каждого человека. Прикосновение к уху или подколенной зоне может вызывать восторг у одного человека и щекотку у другого. Бережное наблюдение и короткая обратная связь позволяют составить собственную карту комфорта в паре."
+            }
+          ],
+          "medical_safety_note": "Статья предназначена для повышения анатомической грамотности и не является медицинской консультацией. При появлении боли, раздражения или неприятных симптомов обратитесь к профильному врачу."
+        },
+        "en": {
+          "title": "Mapping Sensitivity: Often-Overlooked Erogenous Zones",
+          "subtitle": "A scientific guide to skin receptors, subtle touch points, and accurate intimate anatomy.",
+          "short_description": "From the nape of the neck, collarbones, lower back, and back of the knees to clear anatomical distinctions — discover how personal sensitivity maps work.",
+          "table_of_contents": [
+            "The Whole Body as a Sensory Organ",
+            "5 Subtle Zones Often Overlooked",
+            "Anatomical Clarity: Vulva, Clitoris, and Vagina",
+            "Individual Variability: Pleasure vs. Ticklishness"
+          ],
+          "sections": [
+            {
+              "heading": "The Whole Body as a Sensory Organ",
+              "body": "From a neurophysiological perspective, the skin and brain are the body's largest intimacy organs. Specialized C-tactile nerve fibers in the skin respond specifically to slow, warm, gentle stroking, sending calming and pleasurable signals directly to the brain's emotional centers."
+            },
+            {
+              "heading": "5 Subtle Zones Often Overlooked",
+              "body": "1) Neck, collarbones, and upper décolleté: thin skin and superficial nerve endings make this area highly responsive to warm breath and light kisses.\n2) Ears and behind the earlobes: rich in sensory receptors, best approached slowly and gently.\n3) Nape of the neck down the spine and lower back: soothing touch here releases muscular tension while deepening sensory awareness.\n4) Lower abdomen and inner thighs: close to pelvic blood flow, gentle attention here builds warm anticipation.\n5) Back of the knees (popliteal area): an unexpectedly delicate zone with thin skin and dense tactile nerve endings."
+            },
+            {
+              "heading": "Anatomical Clarity: Vulva, Clitoris, and Vagina",
+              "body": "Popular writing often blurs external and internal female anatomy under a single term. Medically, the external structures are the vulva — including the labia and the glans of the clitoris, which holds the highest density of pleasure-sensing nerve endings. The vagina is the internal muscular canal, which contains far fewer light-touch receptors and responds primarily to stretch and deep pressure. Knowing this distinction supports realistic expectations and more attentive intimacy."
+            },
+            {
+              "heading": "Individual Variability: Pleasure vs. Ticklishness",
+              "body": "Neuroimaging studies confirm that sensitivity maps vary widely from person to person. A touch behind the knee or near the ear can feel deeply pleasurable to one partner and ticklish to another. Curious exploration paired with honest feedback lets each couple discover their own map."
+            }
+          ],
+          "medical_safety_note": "This content is for educational awareness only and does not replace professional medical advice. Consult a healthcare provider if you experience localized pain, irritation, or discomfort."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-PHYSIO-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "category_id": "orgasm_physiology",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 6,
+      "is_premium": true,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Two intertwined translucent glass ribbons in ruby and rose-quartz tones resting on warm satin light, symbolizing physical comfort, harmony, and emotional aftercare.",
+      "diagram_briefs": [
+        "Four-phase physiological comfort and bonding arc: Warm-Up -> Natural Accommodation -> Peak Connection -> Oxytocin Aftercare (abstract editorial diagram)."
+      ],
+      "related_article_ids": [
+        "LRN-FOREPLAY-001",
+        "LRN-ANATOMY-001",
+        "LRN-MYTHS-001"
+      ],
+      "references": [
+        "Levin, R. J. (2002). The physiology of sexual arousal in the human female: a recreational and procreative synthesis. Archives of Sexual Behavior, 31(5), 405–411.",
+        "Muise, A., Giang, E., & Impett, E. A. (2014). Post sex affectionate exchanges promote sexual and relationship satisfaction. Archives of Sexual Behavior, 43(7), 1391–1402.",
+        "Synthesized gradual comfort and post-intimacy bonding concepts from editorial archive SRC-001 (clinically reframed)."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Qulaylik va bog‘lanish fiziologiyasi: tabiiy moslashuv hamda yaqinlikdan keyingi g‘amxo‘rlik",
+          "subtitle": "Og‘riqsiz, qulay yaqinlik mexanizmi va «Aftercare» bosqichining emotsional ahamiyati.",
+          "short_description": "Qinning tabiiy moslashuvi, sekin sur’atning jarohat va diskomfortdan himoya qilishdagi o‘rni hamda yaqinlikdan keyingi iliq muloqot haqida ilmiy tahlil.",
+          "table_of_contents": [
+            "Uyg‘onish paytida tanada qanday o‘zgarishlar yuz beradi?",
+            "Bosqichma-bosqich moslashuv va og‘riqsiz qulaylik",
+            "Aftercare: nega yaqinlikdan keyingi daqiqalar hal qiluvchi ahamiyatga ega?",
+            "Qachon qo‘shimcha namlantiruvchi vosita yoki shifokor maslahati kerak?"
+          ],
+          "sections": [
+            {
+              "heading": "Uyg‘onish paytida tanada qanday o‘zgarishlar yuz beradi?",
+              "body": "Yetarli davom etgan hissiy va jismoniy uyg‘onish vaqtida ayol organizmida muhim himoya va qulaylik jarayoni — vazokongestiya hamda «vaginal moslashuv» (vaginal tenting) sodir bo‘ladi. Qon oqimi kuchayishi natijasida tabiiy namlanish (lubrikatsiya) ajraladi, qinning ichki qismi elastik ravishda kengayadi va tos tubi mushaklari bo‘shashadi. Bu jarayon shoshilmasdan kechgandagina yaqinlik har ikki tomon uchun yoqimli va xavfsiz bo‘ladi."
+            },
+            {
+              "heading": "Bosqichma-bosqich moslashuv va og‘riqsiz qulaylik",
+              "body": "Yaqinlikning bevosita birlashuv bosqichida keskin harakatlardan tiyilish — fiziologik jihatdan juda asosli yondashuvdir. Sekin, kichik amplituda bilan boshlash, tana moslashishi uchun qisqa to‘xtashlar qilish va sherikning qulayligini so‘rab borish shilliq qavatni mikrojarohatlardan himoya qiladi. Shoshilmaslik tos mushaklarining ixtiyorsiz qisqarib qolishining oldini oladi hamda sezuvchanlikni oshiradi."
+            },
+            {
+              "heading": "Aftercare: nega yaqinlikdan keyingi daqiqalar hal qiluvchi ahamiyatga ega?",
+              "body": "Zamonaviy munosabatlar psixologiyasida yaqinlik tugagandan keyingi 10–15 daqiqa «Aftercare» (yaqinlikdan keyingi g‘amxo‘rlik) deb ataladi. Bu vaqtda organizmda bog‘lanish va ishonch gormoni — oksitotsin hamda tinchlantiruvchi prolaktin darajasi yuqori bo‘ladi. Sokin quchoqlashish, sochlarni silash, iliq so‘z aytish va darhol uzoqlashmaslik sherikda o‘zini sevimli, qadrli va emotsional xavfsiz his qilishni ta’minlaydi. Tadqiqotlar shuni ko‘rsatadiki, yaqinlikdan keyingi mehr juftliklarning umumiy munosabatlardan qoniqish darajasiga bevosita ijobiy ta’sir qiladi."
+            },
+            {
+              "heading": "Qachon qo‘shimcha namlantiruvchi vosita yoki shifokor maslahati kerak?",
+              "body": "Stress, charchoq, laktatsiya davri, ayrim dori vositalari yoki siklning ikkinchi yarmida tabiiy namlanish kamroq bo‘lishi tabiiy holatdir. Bunday paytda sifatli, pH-muvozanatli suv asosidagi lubrikantdan foydalanish qulaylikni oshiradi. Biroq sekin sur’at va namlanishga qaramay o‘tkir yoki doimiy og‘riq saqlansa, yaqinlikni darhol to‘xtatish va shifokor bilan maslahatlashish zarur."
+            }
+          ],
+          "medical_safety_note": "Ushbu material ta’limiy maqsadda yozilgan bo‘lib, tibbiy tashxis emas va homiladorlikdan yoki jinsiy yo‘l bilan yuqadigan infeksiyalardan himoya bo‘yicha ko‘rsatma o‘rnini bosmaydi. Yaqinlik vaqtida og‘riq (dispareuniya) yoki qon ketishi kuzatilsa, shifokorga murojaat qiling."
+        },
+        "ru": {
+          "title": "Физиология комфорта и привязанности: естественная адаптация и забота после близости",
+          "subtitle": "Механизмы безболезненной близости и эмоциональная роль этапа «Aftercare».",
+          "short_description": "Научный взгляд на естественную адаптацию тканей, пользу плавного темпа для предотвращения дискомфорта и ценность тёплого контакта после близости.",
+          "table_of_contents": [
+            "Что происходит в теле при полноценном возбуждении?",
+            "Постепенная адаптация и физический комфорт",
+            "Aftercare: почему минуты после близости так важны?",
+            "Когда уместен лубрикант и когда нужна консультация врача?"
+          ],
+          "sections": [
+            {
+              "heading": "Что происходит в теле при полноценном возбуждении?",
+              "body": "При достаточной эмоциональной и телесной прелюдии в женском организме запускаются процессы вазоконгестии и естественной адаптации влагалища. Усиление притока крови стимулирует естественное увлажнение, стенки влагалища становятся эластичнее и глубже раскрываются, а мышцы тазового дна расслабляются. Именно эта естественная готовность делает близость комфортной и безопасной."
+            },
+            {
+              "heading": "Постепенная адаптация и физический комфорт",
+              "body": "Отказ от резких движений в начале интимного сближения имеет чёткое физиологическое обоснование. Медленный темп с небольшими паузами даёт тканям и мышцам тазового дна время мягко адаптироваться, снижая риск микротравм слизистой и рефлекторного спазма. Постоянный контакт с партнёром и внимание к его ощущениям превращают переход в спокойный и глубоко приятный процесс."
+            },
+            {
+              "heading": "Aftercare: почему минуты после близости так важны?",
+              "body": "В современной психологии отношений первые 10–15 минут после завершения близости называют «Aftercare» (забота после близости). В этот период в крови повышается уровень окситоцина и пролактина — гормонов привязанности, нежности и глубокого спокойствия. Мягкие объятия, поглаживания, тёплые слова и неспешное присутствие рядом помогают обоим партнёрам почувствовать свою ценность и эмоциональную защищённость. Исследования подтверждают, что нежность после близости напрямую повышает удовлетворённость отношениями в целом."
+            },
+            {
+              "heading": "Когда уместен лубрикант и когда нужна консультация врача?",
+              "body": "Стресс, недосып, приём некоторых препаратов, послеродовой период или определённые дни цикла могут снижать естественное увлажнение — в таких случаях качественный лубрикант на водной основе с нейтральным pH значительно повышает комфорт. Однако если даже при бережном темпе возникает боль, близость следует прекратить и проконсультироваться со специалистом."
+            }
+          ],
+          "medical_safety_note": "Статья носит информационно-образовательный характер, не является медицинским диагнозом и не заменяет рекомендации по контрацепции или защите от ИППП. При регулярной боли во время близости (диспареунии) обратитесь к врачу."
+        },
+        "en": {
+          "title": "Physiology of Comfort and Bonding: Gradual Adaptation and Post-Intimacy Aftercare",
+          "subtitle": "Understanding pain-free physical readiness and why the minutes after intimacy matter most.",
+          "short_description": "How natural vaginal accommodation protects comfort, why slow pacing prevents discomfort, and how oxytocin-rich aftercare strengthens couple bonding.",
+          "table_of_contents": [
+            "How the Body Prepares During Arousal",
+            "Gradual Pacing and Physical Comfort",
+            "Aftercare: Why the Minutes After Intimacy Matter",
+            "When to Use Lubrication or Seek Medical Guidance"
+          ],
+          "sections": [
+            {
+              "heading": "How the Body Prepares During Arousal",
+              "body": "With unhurried emotional and sensory arousal, pelvic blood flow increases, triggering natural lubrication and vaginal accommodation (often called tenting). As the internal walls lengthen and soften and pelvic floor muscles relax, the body naturally prepares for comfortable, pain-free closeness."
+            },
+            {
+              "heading": "Gradual Pacing and Physical Comfort",
+              "body": "Beginning penetrative closeness slowly — with gentle pauses that let tissues and pelvic muscles adjust — has clear physiological benefits. Gradual pacing minimizes mucosal friction and micro-irritation while preventing involuntary muscle guarding, keeping both partners relaxed and attuned to each other."
+            },
+            {
+              "heading": "Aftercare: Why the Minutes After Intimacy Matter",
+              "body": "Relationship researchers highlight the 10 to 15 minutes following intimacy — known as aftercare — as a vital bonding window. Surges of oxytocin and prolactin foster warmth, calm, and emotional vulnerability. Staying close, holding each other, stroking hair, and sharing quiet affection reassures both partners that they are cherished as whole people, significantly boosting long-term relationship satisfaction."
+            },
+            {
+              "heading": "When to Use Lubrication or Seek Medical Guidance",
+              "body": "Stress, fatigue, postpartum shifts, medications, or certain cycle phases can naturally reduce lubrication; using a body-safe, pH-balanced water-based lubricant easily supports comfort. If sharp or recurring pain persists despite slow pacing and lubrication, always pause and consult a healthcare professional."
+            }
+          ],
+          "medical_safety_note": "This article is for educational purposes only and does not provide medical diagnosis, contraception guidance, or STI protection advice. Seek medical evaluation for persistent pain during intercourse (dyspareunia)."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-MYTHS-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "category_id": "myths_facts",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 5,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Editorial split-light prism artwork: soft frosted acrylic lens refracting ruby and champagne light beams on warm blush background, representing clarity over misconception.",
+      "diagram_briefs": [
+        "Comparison cards layout: 4 Common Intimacy Myths vs. Evidence-Based Facts."
+      ],
+      "related_article_ids": [
+        "LRN-FOREPLAY-001",
+        "LRN-ANATOMY-001",
+        "LRN-PHYSIO-001"
+      ],
+      "references": [
+        "Herbenick, D., et al. (2018). Women's Experiences With Genital Touching, Sexual Pleasure, and Orgasm: Results From a U.S. Probability Sample. Journal of Sex & Marital Therapy, 44(2), 201–212.",
+        "Nagoski, E. (2015). Come As You Are — Context, dual control model, and critique of mechanical orgasm myths.",
+        "Editorial fact-check and myth-debunking analysis derived from review of popular manual SRC-001."
+      ],
+      "translations": {
+        "uz": {
+          "title": "«Kafolatlangan orgazm formulasi» bormi? Yaqinlik haqidagi 4 mif va ilmiy haqiqat",
+          "subtitle": "Nega mexanik qoidalar va balandparvoz va’dalar juftliklarga yordam berish o‘rniga bosim uyg‘otadi?",
+          "short_description": "Internetdagi «100% ishlaydigan sirli qadamlar» va «sehrli nuqtalar» haqidagi miflarni zamonaviy fiziologiya hamda psixologiya dalillari asosida tahlil qilamiz.",
+          "table_of_contents": [
+            "1-mif: «Aniq ketma-ketlik bajarilsa, orgazm 100% kafolatlanadi»",
+            "2-mif: «Orgazmga yetish har bir yaqinlikning majburiy sharti»",
+            "3-mif: «Ko‘pchilik ayollar faqat klassik aloqaning o‘zidan orgazmga yetadi»",
+            "4-mif: «Tajribali sherik so‘ramasdan ham nimani xohlashingizni bilishi kerak»"
+          ],
+          "sections": [
+            {
+              "heading": "1-mif: «Aniq ketma-ketlik bajarilsa, orgazm 100% kafolatlanadi»",
+              "body": "Ilmiy haqiqat: Inson tanasi kod teriladigan mexanizm yoki «knopkalar paneli» emas. Bosqichma-bosqich erkalash va e’tibor uyg‘onish ehtimolini sezilarli oshirsa-da, uyqu sifati, stress, gormonal holat, xavfsizlik hissi va hissiy yaqinlik bevosita rol o‘ynaydi. «Kafolatlangan natija» yoki «bir kechada o‘nlab orgazm» kabi va’dalar juftlikda asossiz taqqoslash va umidsizlik uyg‘otishi mumkin."
+            },
+            {
+              "heading": "2-mif: «Orgazmga yetish har bir yaqinlikning majburiy sharti»",
+              "body": "Ilmiy haqiqat: Yaqinlikni topshirilishi shart bo‘lgan imtihonga aylantirish («u tugatmaguncha mening haqqim yo‘q» kabi keskin taqiqlar) miyada xavotir markazini faollashtirib, aksincha zavqni tormozlaydi. Sog‘lom munosabatlarda o‘zaro g‘amxo‘rlik majburiyatdan emas, balki bir-biriga zavq va iliqlik ulashish istagidan kelib chiqadi."
+            },
+            {
+              "heading": "3-mif: «Ko‘pchilik ayollar faqat klassik aloqaning o‘zidan orgazmga yetadi»",
+              "body": "Ilmiy haqiqat: Keng ko‘lamli klinik so‘rovnomalar (masalan, Herbenick va hammualliflar tadqiqoti) ayollarning katta qismiga orgazmga yetish uchun bevosita yoki bilvosita klitoral stimulyatsiya zarur ekanini ko‘rsatadi. Faqat ichki penetratsiya orqali orgazm bo‘lmaslik mutlaqo normal anatomik xususiyat bo‘lib, hech qanday nuqson belgisi emas."
+            },
+            {
+              "heading": "4-mif: «Tajribali sherik so‘ramasdan ham nimani xohlashingizni bilishi kerak»",
+              "body": "Ilmiy haqiqat: Hech kim fikrni o‘qiy olmaydi. Har bir insonning yoqtirgan sur’ati, bosim kuchi va sezgir zonalari turlicha. Eng chuqur uyg‘unlik tayyor ssenariylarni yodlashdan emas, balki «shu teginish senga yoqyaptimi?» degan samimiy muloqot va ikki tomonlama rozilikdan tug‘iladi."
+            }
+          ],
+          "medical_safety_note": "Maqola ilmiy-ma’rifiy maqsadda tayyorlangan. Agar orgazmga yetishdagi o‘zgarishlar shaxsiy bezovtalik uyg‘otsa yoki dori vositalari va og‘riq bilan bog‘liq bo‘lsa, shifokor-seksolog yoki ginekolog/urolog maslahatini olish tavsiya etiladi."
+        },
+        "ru": {
+          "title": "Существует ли «гарантированная формула оргазма»? 4 мифа и научные факты о близости",
+          "subtitle": "Почему механические алгоритмы и громкие обещания создают давление вместо удовольствия.",
+          "short_description": "Разбираем популярные мифы о «100% работающих шагах» и «волшебных кнопках» с точки зрения доказательной физиологии и психологии отношений.",
+          "table_of_contents": [
+            "Миф 1: «Точная последовательность действий на 100% гарантирует оргазм»",
+            "Миф 2: «Оргазм — обязательный экзамен при каждой близости»",
+            "Миф 3: «Большинство женщин достигают оргазма исключительно от проникновения»",
+            "Миф 4: «Любящий партнёр должен угадывать желания без слов»"
+          ],
+          "sections": [
+            {
+              "heading": "Миф 1: «Точная последовательность действий на 100% гарантирует оргазм»",
+              "body": "Научный факт: Человеческое тело — не механизм с кодовой комбинацией кнопок. Внимательная и неспешная прелюдия действительно создаёт прекрасные условия для возбуждения, однако качество сна, уровень стресса, гормональный фон и чувство эмоциональной безопасности влияют не меньше. Обещания «гарантированного результата» или «десятков оргазмов за ночь» лишь порождают тревогу и ложные сравнения."
+            },
+            {
+              "heading": "Миф 2: «Оргазм — обязательный экзамен при каждой близости»",
+              "body": "Научный факт: Жёсткие установки в духе «я не имею права закончить, пока партнёр не достиг пика» превращают нежность в стрессовую задачу и активируют тормозящие механизмы нервной системы. В зрелой паре взаимная забота строится на искреннем внимании и удовольствии от самого процесса, а не на страхе неудачи."
+            },
+            {
+              "heading": "Миф 3: «Большинство женщин достигают оргазма исключительно от проникновения»",
+              "body": "Научный факт: Крупные репрезентативные исследования (например, работы Дебби Хербеник и коллег) подтверждают, что большинству женщин для достижения оргазма необходима прямая или косвенная стимуляция клитора. Отсутствие оргазма только от вагинального проникновения — абсолютная анатомическая норма, а не повод для беспокойства."
+            },
+            {
+              "heading": "Миф 4: «Любящий партнёр должен угадывать желания без слов»",
+              "body": "Научный факт: Ни один человек не умеет читать мысли. Любимый темп, сила прикосновения и реакция различных зон индивидуальны и меняются со временем. Подлинная гармония рождается не из заученных сценариев, а из бережного диалога и обоюдного согласия."
+            }
+          ],
+          "medical_safety_note": "Материал носит образовательный характер и не является медицинской консультацией. Если изменения сексуального отклика вызывают личный дискомфорт или связаны с приёмом лекарств и болью, обратитесь к профильному врачу."
+        },
+        "en": {
+          "title": "Is There a \"Guaranteed Orgasm Formula\"? 4 Intimacy Myths vs. Scientific Facts",
+          "subtitle": "Why rigid step-by-step promises create performance pressure — and what science says works instead.",
+          "short_description": "Separating viral claims of '100% guaranteed steps' and 'secret buttons' from evidence-based sexual physiology and relationship psychology.",
+          "table_of_contents": [
+            "Myth 1: \"Following an exact sequence guarantees orgasm 100% of the time\"",
+            "Myth 2: \"Orgasm is a mandatory pass/fail test every single time\"",
+            "Myth 3: \"Most women reach orgasm from penetration alone\"",
+            "Myth 4: \"A skilled partner should know what feels good without asking\""
+          ],
+          "sections": [
+            {
+              "heading": "Myth 1: \"Following an exact sequence guarantees orgasm 100% of the time\"",
+              "body": "Scientific fact: The human body is not a keypad with a secret unlock code. While unhurried foreplay strongly supports arousal, context — stress levels, fatigue, emotional safety, and hormonal fluctuations — plays an equally powerful role. Claims of 'guaranteed results' or extreme multi-orgasm benchmarks often create unnecessary comparison and self-doubt."
+            },
+            {
+              "heading": "Myth 2: \"Orgasm is a mandatory pass/fail test every single time\"",
+              "body": "Scientific fact: Turning pleasure into a strict obligation activates performance anxiety, which physiologically inhibits arousal for both partners. Healthy reciprocity comes from genuine curiosity and mutual care, never pressure or guilt."
+            },
+            {
+              "heading": "Myth 3: \"Most women reach orgasm from penetration alone\"",
+              "body": "Scientific fact: Large-scale peer-reviewed studies (such as Herbenick et al., 2018) show that the majority of women benefit from direct or indirect clitoral stimulation to reach orgasm. Not reaching orgasm through internal penetration alone is a completely normal anatomical reality, not a flaw."
+            },
+            {
+              "heading": "Myth 4: \"A skilled partner should know what feels good without asking\"",
+              "body": "Scientific fact: No one can read minds, and even one person's preferences change from day to day. True connection comes from gentle check-ins, active listening, and ongoing mutual consent rather than memorized scripts."
+            }
+          ],
+          "medical_safety_note": "This article is intended for educational purposes only and is not a substitute for medical evaluation. If sudden changes in orgasm or comfort cause distress or accompany medication changes or pain, consult a qualified healthcare professional."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-PREP-001",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "category_id": "preparation",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 6,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Minimalist frosted glass ripple radiating warm champagne light over a soft blush-to-ivory surface, evoking calm breathing and nervous-system decompression.",
+      "diagram_briefs": [
+        "Visual breathing guide for the 4–7–8 parasympathetic cycle (4s nasal inhale -> 7s gentle hold -> 8s slow exhale, 4 cycles).",
+        "Transition bridge diagram: Daily Stress Mode (Sympathetic) -> 10-Minute Decompression Ritual -> Intimacy Readiness (Parasympathetic)."
+      ],
+      "related_article_ids": [
+        "LRN-HEALTH-001",
+        "LRN-FOREPLAY-001"
+      ],
+      "references": [
+        "Weil, A. (2015). Spontaneous Happiness — Clinical 4-7-8 relaxing breath protocol.",
+        "Nagoski, E., & Nagoski, A. (2019). Burnout: The Secret to Unlocking the Stress Cycle.",
+        "Lieberman, M. D., et al. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity. Psychological Science, 18(5), 421–428.",
+        "Porges, S. W. (2011). The Polyvagal Theory — Trigeminal-vagal calming pathways.",
+        "Synthesized and clinically corrected decompression steps from editorial archive SRC-002."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Kundalik stressdan yaqinlikka o‘tish: asab tizimini 10 daqiqada tinchlantirishning ilmiy usullari",
+          "subtitle": "Ish va ro‘zg‘or tarangligini yotoqxona ostonasida qoldirishga yordam beruvchi 4 ta xavfsiz fiziologik qadam.",
+          "short_description": "Uzaytirilgan nafas chiqarish, yumshoq somatik bo‘shashish, salqin suv refleksi va his-tuyg‘uni nomlash orqali parasimpatik xotirjamlikka o‘tish qo‘llanmasi.",
+          "table_of_contents": [
+            "Nega ish rejimi bilan yaqinlik rejimi bir vaqtda ishlamaydi?",
+            "1-qadam: Mushaklardagi taranglikni yechish (2 daqiqa)",
+            "2-qadam: Xavfsiz salqin suv refleksi (15–30 soniya)",
+            "3-qadam: «4–7–8» sayyor nerv nafasi (4 sikl)",
+            "4-qadam: Hissiy yukni tajovuzsiz bo‘shatish"
+          ],
+          "sections": [
+            {
+              "heading": "Nega ish rejimi bilan yaqinlik rejimi bir vaqtda ishlamaydi?",
+              "body": "Kun davomida muddatlar, tirbandlik va mas’uliyatlar simpatik asab tizimini — «kurash yoki qoch» rejimini faol ushlab turadi. Jismoniy va hissiy yaqinlik esa buning aksi bo‘lgan parasimpatik («xotirjamlik va bog‘lanish») tizimi ishlagandagina tabiiy uyg‘onadi. Kechqurun sherik bilan yaqinlashishdan oldin 8–10 daqiqalik kichik «o‘tish ko‘prigi» yaratish miyaga xavfsizlik signalini yuboradi."
+            },
+            {
+              "heading": "1-qadam: Mushaklardagi taranglikni yechish (2 daqiqa)",
+              "body": "O‘tkir stress paytida yelka, jag‘ va son mushaklarida ortiqcha taranglik to‘planadi. Kechqurun o‘ta og‘ir va holdan toydiruvchi mashqlar o‘rniga yumshoq somatik harakat — yelkalarni aylantirish, yengil cho‘zilish yoki mushaklarni 10–15 soniya taranglashtirib, so‘ng chuqur nafas chiqarish bilan to‘liq bo‘shashtirish (progressiv mushak relaksatsiyasi) tanadagi adrenalin qoldiqlarini xavfsiz sarflashga ko‘maklashadi."
+            },
+            {
+              "heading": "2-qadam: Xavfsiz salqin suv refleksi (15–30 soniya)",
+              "body": "Yuzning yonoq va ko‘z atrofi sohasiga salqin suv tekkanda «sho‘ng‘ish refleksi» (mammalian dive reflex) orqali sayyor nerv (vagus) faollashib, yurak urishi sekinlashadi. Muhim tibbiy qoida: nafasni uzoq ushlab muzli suvga boshni botirish xavfli va keraksizdir — yuz hamda bilaklarni 10–15 soniya yoqimli salqin suvda chayish yoki salqin nam sochiqni yonoqlarga bosish yetarli va xavfsiz ta’sir beradi."
+            },
+            {
+              "heading": "3-qadam: «4–7–8» sayyor nerv nafasi (4 sikl)",
+              "body": "Qulay o‘tirib yoki yotib, burun orqali 4 soniya sokin nafas oling, nafasni 7 soniya zo‘riqishsiz ushlab turing va 8 soniya davomida og‘iz yoki burun orqali juda sekin chiqaring. Nafas chiqarishning uzunroq bo‘lishi parasimpatik tizimni bevosita ishga tushiradi. Bosh aylanmasligi uchun dastlab ketma-ket 4 sikl bajarish kifoya."
+            },
+            {
+              "heading": "4-qadam: Hissiy yukni tajovuzsiz bo‘shatish",
+              "body": "Psixologik tadqiqotlar baqirish, so‘kinish yoki kimnidir xayolan qo‘rqitish aslida jahl va yurak urishini yanada kuchaytirishini ko‘rsatadi. Buning o‘rniga neyrofan tasdiqlagan «his-tuyg‘uni nomlash» (affect labeling) usulini qo‘llang: 1–2 daqiqa shaxsiy qayd daftari yoki ovozli eslatmada «Bugun falon vaziyat meni toliqtirdi, hozir esa dam olishni tanlayman» deb sokin ifodalang — shunda bu yuk sherigingiz bilan muloqotga ko‘chmaydi."
+            }
+          ],
+          "medical_safety_note": "Maqola ta’limiy va umumiy salomatlik maqsadida tayyorlangan. Yurak ritmi buzilishi (aritmiya), past qon bosimi, Reyno sindromi yoki nafas yo‘llari kasalliklari mavjud bo‘lsa, sovuq suv muolajalari va nafasni ushlab turish mashqlaridan oldin shifokor bilan maslahatlashing; mashq paytida bosh aylansa, darhol odatiy nafasga qayting."
+        },
+        "ru": {
+          "title": "Переход от дневного стресса к близости: научные способы успокоить нервную систему за 10 минут",
+          "subtitle": "Четыре безопасных физиологических шага, которые помогают оставить рабочее напряжение за порогом спальни.",
+          "short_description": "Удлинённый выдох, мягкая телесная разрядка, деликатное умывание прохладной водой и экологичное называние эмоций для включения парасимпатического спокойствия.",
+          "table_of_contents": [
+            "Почему режим задач и режим близости не работают одновременно?",
+            "Шаг 1: Мягкая телесная разрядка (2 минуты)",
+            "Шаг 2: Безопасный рефлекс прохладной воды (15–30 секунд)",
+            "Шаг 3: Дыхание блуждающего нерва «4–7–8» (4 цикла)",
+            "Шаг 4: Экологичная выгрузка эмоций без агрессии"
+          ],
+          "sections": [
+            {
+              "heading": "Почему режим задач и режим близости не работают одновременно?",
+              "body": "Дедлайны, поток уведомлений и бытовая ответственность весь день поддерживают активность симпатической нервной системы («бей или беги»). Интимная отзывчивость, напротив, требует участия парасимпатической системы («покой и привязанность»). Короткий 8–10-минутный ритуал переключения вечером подаёт мозгу сигнал безопасности и возвращает чувствительность тела."
+            },
+            {
+              "heading": "Шаг 1: Мягкая телесная разрядка (2 минуты)",
+              "body": "Острый стресс оставляет зажимы в плечах, челюсти и бёдрах. Вечером вместо изнуряющих рывков лучше использовать мягкое движение — плавную растяжку, круги плечами или прогрессивную мышечную релаксацию (напрячь мышцы на 10–15 секунд и полностью отпустить их с длинным выдохом), чтобы безопасно завершить цикл стрессового отклика."
+            },
+            {
+              "heading": "Шаг 2: Безопасный рефлекс прохладной воды (15–30 секунд)",
+              "body": "Контакт прохладной воды с кожей щёк и области вокруг глаз мягко активирует тригемино-вагусный («нырятельный») рефлекс и замедляет пульс. Важное правило безопасности: длительная задержка дыхания с погружением лица в ледяную воду опасна спазмом и головокружением — достаточно спокойно умыть лицо и запястья прохладной водой в течение 10–15 секунд или приложить влажное прохладное полотенце."
+            },
+            {
+              "heading": "Шаг 3: Дыхание блуждающего нерва «4–7–8» (4 цикла)",
+              "body": "Сидя или лёжа в удобной позе, спокойно вдохните носом на 4 счёта, мягко задержите дыхание на 7 счётов и плавно выдыхайте на 8 счётов. Удлинённый выдох стимулирует блуждающий нерв и снижает внутреннюю тревогу. Чтобы избежать лёгкого головокружения, начинайте с 4 спокойных циклов."
+            },
+            {
+              "heading": "Шаг 4: Экологичная выгрузка эмоций без агрессии",
+              "body": "Психологические исследования показывают, что крик, ругань и проговаривание угроз не гасят гнев, а наоборот усиливают возбуждение миндалевидного тела и пульс. Вместо агрессии используйте метод «называния эмоций» (affect labeling): в личной заметке или тихой голосовой записи за 1–2 минуты спокойно назовите свои чувства («Сегодня меня утомила эта ситуация, но сейчас мой рабочий день завершён»), чтобы не переносить напряжение на партнёра."
+            }
+          ],
+          "medical_safety_note": "Материал носит образовательный характер. При нарушениях сердечного ритма, склонности к обморокам, синдроме Рейно или заболеваниях дыхательных путей избегайте резкого холода и длительных задержек дыхания без консультации врача; при малейшем головокружении вернитесь к обычному дыханию."
+        },
+        "en": {
+          "title": "From Daily Stress to Intimacy: Evidence-Based Ways to Calm Your Nervous System in 10 Minutes",
+          "subtitle": "Four safe physiological steps to leave workday tension at the bedroom door.",
+          "short_description": "Use extended-exhale breathing, gentle somatic release, a safe cool-water reflex, and non-aggressive affect labeling to shift into parasympathetic readiness.",
+          "table_of_contents": [
+            "Why Work Mode and Intimacy Mode Cannot Run Together",
+            "Step 1: Gentle Somatic Tension Release (2 Minutes)",
+            "Step 2: Safe Cool-Water Vagal Refresh (15–30 Seconds)",
+            "Step 3: The 4–7–8 Relaxing Breath (4 Cycles)",
+            "Step 4: Non-Aggressive Emotional Unloading"
+          ],
+          "sections": [
+            {
+              "heading": "Why Work Mode and Intimacy Mode Cannot Run Together",
+              "body": "Deadlines, traffic, and constant alerts keep the sympathetic 'fight-or-flight' system switched on. Sensual responsiveness and emotional closeness rely on the opposite branch — the parasympathetic 'rest and connect' system. Taking 8 to 10 minutes to decompress creates a physiological bridge into evening connection."
+            },
+            {
+              "heading": "Step 1: Gentle Somatic Tension Release (2 Minutes)",
+              "body": "Stress accumulates as muscle guarding across the jaw, shoulders, and thighs. Rather than exhausting high-intensity sprints right before bed, use gentle shoulder rolls, slow stretching, or progressive muscle relaxation (tensing major muscle groups for 10–15 seconds and releasing fully on a slow exhale) to help complete the body's acute stress cycle."
+            },
+            {
+              "heading": "Step 2: Safe Cool-Water Vagal Refresh (15–30 Seconds)",
+              "body": "Cool water against the cheeks and forehead activates trigeminal-vagal pathways (the mammalian dive reflex) to gently slow heart rate. Medical safety note: never force long breath-hold face submersion in ice water, which risks dizziness or cardiac strain; a calm 10–15 second cool-water splash on the face and wrists or a cool damp cloth offers safe vagal soothing."
+            },
+            {
+              "heading": "Step 3: The 4–7–8 Relaxing Breath (4 Cycles)",
+              "body": "Resting comfortably, inhale quietly through your nose for 4 seconds, hold gently for 7 seconds, and exhale smoothly for 8 seconds. Making the exhale twice as long as the inhale directly stimulates vagal tone. Start with just 4 cycles to avoid lightheadedness."
+            },
+            {
+              "heading": "Step 4: Non-Aggressive Emotional Unloading",
+              "body": "Research consistently finds that aggressive cursing or rehearsing anger actually heightens heart rate and hostility rather than clearing stress. Instead, neuroscience supports affect labeling: spend 1–2 quiet minutes in a private note naming what drained you ('Today felt overwhelming at work, and I am setting it down for tonight') so spillover stress never lands on your partner."
+            }
+          ],
+          "medical_safety_note": "This content is for educational wellness purposes only. Individuals with cardiac arrhythmias, low blood pressure, fainting history, Raynaud's phenomenon, or respiratory conditions should avoid cold-shock exposure and breath-holding without medical advice; return to normal breathing immediately if lightheaded."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-HEALTH-001",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "category_id": "sexual_health",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 7,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Balanced dual-sphere glass sculpture in deep ruby and soft champagne gold resting in equilibrium on warm silk background, symbolizing hormonal balance and nervous-system harmony.",
+      "diagram_briefs": [
+        "Dual Control Model diagram: Sexual Accelerator (Sensory & Emotional Cues) vs. Sexual Brakes (Chronic Cortisol, Fatigue, Unresolved Stress)."
+      ],
+      "related_article_ids": [
+        "LRN-PREP-001",
+        "LRN-FOREPLAY-001",
+        "LRN-MYTHS-001"
+      ],
+      "references": [
+        "Bancroft, J., & Janssen, E. (2000). The dual control model of male sexual response: A theoretical approach to centrally mediated erectile dysfunction. Neuroscience & Biobehavioral Reviews, 24(5), 571–579.",
+        "Hamilton, L. D., & Meston, C. M. (2013). Chronic stress and sexual function in women. The Journal of Sexual Medicine, 10(10), 2443–2454.",
+        "Sapolsky, R. M. (2004). Why Zebras Don't Get Ulcers — HPA axis, cortisol half-life, and reproductive suppression under chronic stress.",
+        "Editorial endocrinological review and synthesis derived from archive SRC-002."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Kortizol va libido: nega surunkali stress hamda charchoq yaqinlik xohishini susaytiradi?",
+          "subtitle": "Stress gormonining haqiqiy biologik roli, «gaz va tormoz» modeli hamda xohishni tabiiy tiklash yo‘llari.",
+          "short_description": "Kortizol haqiqatan ham «7 daqiqada yo‘qoladimi»? Surunkali asabiylik va uyqusizlik erkaklar hamda ayollar intim salomatligiga qanday ta’sir qilishini ilmiy tahlil qilamiz.",
+          "table_of_contents": [
+            "Kortizol dushman emas: gormon qanday ishlaydi?",
+            "«7 daqiqada kortizoldan xalos bo‘lish» — mif va fiziologik haqiqat",
+            "Miyadagi «gaz» va «tormoz» tizimi",
+            "Juftlikda stress tufayli xohish pasayganda nima qilish kerak?"
+          ],
+          "sections": [
+            {
+              "heading": "Kortizol dushman emas: gormon qanday ishlaydi?",
+              "body": "Kortizol buyrak usti bezlari ishlab chiqaradigan hayotiy muhim gormon bo‘lib, ertalab tetik uyg‘onishimiz, qon bosimi va moddalar almashinuvini boshqaradi. Muammo kortizolning borligida emas, balki doimiy asabiylik, uyqu tanqisligi va ruhiy zo‘riqish tufayli uning kechqurun ham pasaymasdan surunkali yuqori qolishidadir. Organizmda «xavf» signali yonib turganda, miya ko‘payish va zavq tizimini ikkinchi darajaga tushiradi."
+            },
+            {
+              "heading": "«7 daqiqada kortizoldan xalos bo‘lish» — mif va fiziologik haqiqat",
+              "body": "Endokrinologiya nuqtai nazaridan qondagi kortizolning yarim parchalanish davri o‘rtacha 60–90 daqiqani tashkil etadi — ya’ni u 7 daqiqa ichida qondan butunlay «yo‘qolib» ketmaydi. Biroq qisqa nafas va bo‘shashish mashqlari o‘tkir adrenalin to‘lqinini to‘xtatadi hamda gipotalamus-gipofiz-buyrak usti o‘qiga «xavf o‘tib ketdi, yangi kortizol chiqarishni to‘xtat» degan muhim buyruqni beradi."
+            },
+            {
+              "heading": "Miyadagi «gaz» va «tormoz» tizimi",
+              "body": "Seksologlar Jon Bankroft, Erik Yanssen va Emili Nagoski inson jinsiy javobini ikki yoqlama boshqaruv — «gaz» (uyg‘otuvchi omillar) va «tormoz» (to‘xtatuvchi omillar) modeli orqali tushuntiradilar. Ko‘pchilik xohish pasayganda faqat «gazni kuchaytirish» (yangi texnikalar qidirish) haqida o‘ylaydi, vaholanki surunkali charchoq, kortizol va hal etilmagan xafagarchilik «tormoz»ni qattiq bosib turgan bo‘ladi. Avvalo tormozni bo‘shatish — ya’ni dam olish va xavfsiz muhit yaratish — xohishni qaytarishning eng tabiiy yo‘lidir."
+            },
+            {
+              "heading": "Juftlikda stress tufayli xohish pasayganda nima qilish kerak?",
+              "body": "Birinchidan, xohishning vaqtincha pasayishini «mehr sovishi» deb qabul qilmang — bu asab tizimining toliqishga tabiiy javobidir. Ikkinchidan, kechki uyqu sifatini tiklash, vazifalarni adolatli taqsimlash va talabsiz iliq teginishlarni (masalan, shunchaki quchoqlashish yoki yelka silashni) saqlab qolish kortizol fonini pasaytirib, oksitotsin ishonchini tiklaydi."
+            }
+          ],
+          "medical_safety_note": "Maqola ilmiy-ma’rifiy xarakterga ega va endokrinologik yoki seksologik tashxis o‘rnini bosmaydi. Agar uzoq davom etgan holsizlik, uyqu buzilishi, hayz sikli o‘zgarishi, erektil qiyinchilik yoki libido yo‘qolishi bir necha hafta saqlanib qolsa, endokrinolog, terapevt yoki urolog/ginekolog shifokorga murojaat qiling."
+        },
+        "ru": {
+          "title": "Кортизол и либидо: почему хронический стресс и усталость снижают желание близости?",
+          "subtitle": "Реальная биологическая роль гормона стресса, модель «газа и тормоза» и бережное восстановление влечения.",
+          "short_description": "Можно ли «убрать кортизол за 7 минут»? Разбираем с позиции эндокринологии и сексологии, как хроническое напряжение влияет на мужское и женское интимное здоровье.",
+          "table_of_contents": [
+            "Кортизол — не враг: зачем он нужен организму?",
+            "«Вывести кортизол за 7 минут»: миф и физиологическая реальность",
+            "Система «газа» и «тормоза» в головном мозге",
+            "Как поддержать близость в паре в периоды высокой нагрузки?"
+          ],
+          "sections": [
+            {
+              "heading": "Кортизол — не враг: зачем он нужен организму?",
+              "body": "Кортизол — жизненно необходимый гормон надпочечников, который помогает нам просыпаться утром, поддерживает давление и обмен энергии. Проблема возникает не из-за самого гормона, а когда хронический недосып, тревога и перегрузка мешают его естественному вечернему снижению. Пока мозг считывает фон как небезопасный, репродуктивная система и сексуальное желание отходят на второй план."
+            },
+            {
+              "heading": "«Вывести кортизол за 7 минут»: миф и физиологическая реальность",
+              "body": "С точки зрения эндокринологии период полувыведения кортизола из крови составляет около 60–90 минут — он не исчезает полностью за 7 минут. Однако короткие дыхательные и телесные практики гасят острую адреналиновую волну и подают гипоталамо-гипофизарно-надпочечниковой оси сигнал остановить дальнейший выброс кортизола, запуская восстановление."
+            },
+            {
+              "heading": "Система «газа» и «тормоза» в головном мозге",
+              "body": "Модель двойного контроля (Джон Банкрофт, Эрик Янссен, Эмили Нагоски) описывает сексуальный отклик через баланс «газа» (возбуждающих стимулов) и «тормоза» (факторов стресса и угрозы). При усталости пары часто пытаются сильнее жать на «газ», тогда как ключ к возвращению желания — сначала отпустить «тормоз»: снизить перегрузку, выспаться и вернуть ощущение эмоциональной опоры."
+            },
+            {
+              "heading": "Как поддержать близость в паре в периоды высокой нагрузки?",
+              "body": "Не воспринимайте временное снижение либидо на фоне стресса как охлаждение чувств. Перераспределение бытовой нагрузки, полноценный сон и тёплый телесный контакт без требований и ожиданий помогают снизить общий уровень напряжения и мягко вернуть взаимное влечение."
+            }
+          ],
+          "medical_safety_note": "Статья предназначена для образовательных целей и не заменяет диагностику у врача. Если выраженная усталость, нарушения сна, сбои цикла, эректильные трудности или стойкое снижение либидо сохраняются в течение нескольких недель, обратитесь к эндокринологу, терапевту, гинекологу или урологу."
+        },
+        "en": {
+          "title": "Cortisol and Libido: Why Chronic Stress and Fatigue Quiet Desire",
+          "subtitle": "The real biology of the stress hormone, the brain's accelerator-and-brakes model, and restoring natural desire.",
+          "short_description": "Can you really 'clear cortisol in 7 minutes'? An evidence-based look at how chronic stress impacts male and female sexual wellness — and how couples recover balance.",
+          "table_of_contents": [
+            "Cortisol Is Not the Enemy: How the Hormone Works",
+            "\"Clearing Cortisol in 7 Minutes\": Myth vs. Endocrine Reality",
+            "The Brain's Sexual Accelerator and Brakes",
+            "Supporting Desire Together During High-Stress Seasons"
+          ],
+          "sections": [
+            {
+              "heading": "Cortisol Is Not the Enemy: How the Hormone Works",
+              "body": "Produced by the adrenal glands, cortisol is essential for morning alertness, blood-pressure stability, and metabolism. Trouble arises only when chronic overwork, poor sleep, and emotional strain prevent cortisol's natural evening drop. When the brain senses ongoing threat, survival takes priority over sexual desire and physical arousal."
+            },
+            {
+              "heading": "\"Clearing Cortisol in 7 Minutes\": Myth vs. Endocrine Reality",
+              "body": "Endocrinologically, circulating cortisol has a biological half-life of roughly 60 to 90 minutes, meaning no exercise erases it from the bloodstream in 7 minutes. What a brief breathing and somatic reset genuinely accomplishes is switching off acute adrenaline signaling and telling the HPA axis to halt new cortisol secretion so parasympathetic calm can return."
+            },
+            {
+              "heading": "The Brain's Sexual Accelerator and Brakes",
+              "body": "The Dual Control Model (Bancroft & Janssen; popularized by Emily Nagoski) explains desire through two independent systems: the sexual accelerator and the sexual brakes. When chronic stress presses hard on the brakes, trying to force more stimulation rarely helps — lifting the brakes through rest, safety, and emotional support is far more effective."
+            },
+            {
+              "heading": "Supporting Desire Together During High-Stress Seasons",
+              "body": "Avoid interpreting stress-related low desire as rejection. Protecting sleep, sharing daily burdens fairly, and keeping pressure-free affectionate touch alive lower baseline stress and allow desire to resurface naturally."
+            }
+          ],
+          "medical_safety_note": "This article is for educational awareness and does not replace medical evaluation. If persistent fatigue, sleep disruption, cycle irregularity, erectile difficulties, or prolonged loss of libido continue for several weeks, consult an endocrinologist, primary physician, gynecologist, or urologist."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-COMM-001",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "intimacy_communication",
+      "content_status": "Draft — Editorial Review",
+      "version": 1,
+      "reading_time_minutes": 5,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Three harmonious translucent glass arches in ruby, blush, and champagne gold intersecting over soft ivory light, symbolizing emotional security, shared joy, and intimate attunement.",
+      "diagram_briefs": [
+        "Three Pillars of Couple Connection diagram: Shared Security & Care + Playfulness & Humor + Attuned Intimacy."
+      ],
+      "related_article_ids": [
+        "LRN-FOREPLAY-001",
+        "LRN-PREP-001"
+      ],
+      "references": [
+        "Gottman, J. M., & Silver, N. (2015). The Seven Principles for Making Marriage Work — Shared humor, fondness, and emotional bids.",
+        "Hall, J. A. (2017). Humor in romantic relationships: A meta-analysis. Personal Relationships, 24(2), 306–322.",
+        "Synthesized relationship pillar concepts from editorial archive SRC-003 (reframed without gender stereotypes)."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Hissiy tayanch, samimiy tabassum va intim uyg‘unlik: mustahkam juftlikning uch ustuni",
+          "subtitle": "Nega munosabatlarda faqat mas’uliyatning o‘zi yetarli emas — kulgi va yaqinlik ruhiy bog‘lanishni qanday saqlaydi?",
+          "short_description": "Hayotiy ishonch, birgalikda kula olish san’ati va intim e’tibor bir-birini qanday to‘ldirishi haqida psixologik tahlil.",
+          "table_of_contents": [
+            "Uch ustun muvozanati",
+            "Birgalikdagi tabassum va yengillik kuchi",
+            "Intim savodxonlik — o‘rganiladigan mahorat",
+            "Qo‘rquvdan emas, o‘zaro qadrlashdan o‘sib chiqadigan sadoqat"
+          ],
+          "sections": [
+            {
+              "heading": "Uch ustun muvozanati",
+              "body": "Uzoq muddatli juftlik munosabatlari ko‘pincha uchta asosiy ehtiyoj ustiga quriladi: hayotiy va hissiy ishonchlilik (bir-biriga tayanch bo‘la olish), emotsional yengillik (samimiy kulgi va iliq kayfiyat) hamda o‘zaro qoniqarli intim hayot. Ko‘plab juftliklar yillar o‘tishi bilan butun e’tiborini faqat ro‘zg‘or va moddiy mas’uliyatga qaratib, hissiy hamda jismoniy yaqinlik o‘z-o‘zidan saqlanib qoladi deb o‘ylaydilar."
+            },
+            {
+              "heading": "Birgalikdagi tabassum va yengillik kuchi",
+              "body": "Munosabatlar psixologiyasidagi meta-tahlillar (J. Hall, J. Gottman) birgalikda samimiy kuladigan juftliklarda munosabatdan qoniqish ancha yuqori bo‘lishini tasdiqlaydi. Mehribon hazil-mutoyiba (kinoya va kamsitishsiz) miyada endorfin hamda oksitotsin ajralishini tezlashtiradi, kelishmovchilik paytida yurak urishini yumshatadi va sheriklar orasidagi taranglikni bir necha soniyada eritadi."
+            },
+            {
+              "heading": "Intim savodxonlik — o‘rganiladigan mahorat",
+              "body": "Hech kim juftlik fiziologiyasi va tana tilini tug‘ma mukammal bilgan holda dunyoga kelmaydi. Ko‘p madaniyatlarda bu mavzu yopiq bo‘lgani sababli insonlar xatolarni sukut ichida takrorlaydilar. Aslida intim uyg‘unlik — xuddi muloqot yoki pazandalik kabi — ilmiy bilim, e’tibor va sherikni tinglash orqali o‘zlashtiriladigan madaniyatdir."
+            },
+            {
+              "heading": "Qo‘rquvdan emas, o‘zaro qadrlashdan o‘sib chiqadigan sadoqat",
+              "body": "Ba’zi ommabop manbalar intim bilimlarni «sherik tashlab ketmasligi yoki xiyonat qilmasligi uchun majburiy himoya» sifatida qo‘rqituvchi ohangda talqin qiladi. Sog‘lom psixologiya esa boshqacha: intim mahorat va e’tibor yo‘qotish qo‘rquvidan emas, balki o‘zingiz va juftingiz hayotini yanada yorqin, iliq va mazmunli qilish istagidan oziqlanganda haqiqiy baxt keltiradi."
+            }
+          ],
+          "medical_safety_note": "Ushbu maqola munosabatlar psixologiyasiga oid ta’limiy materialdir. Chuqur oilaviy nizolar yoki uzoq davom etgan hissiy sovuqlik holatlarida oilaviy psixolog yoki juftlik terapevtiga murojaat qilish foydali bo‘ladi."
+        },
+        "ru": {
+          "title": "Эмоциональная опора, общий смех и интимная гармония: три опоры крепкой пары",
+          "subtitle": "Почему одной бытовой надёжности недостаточно и как юмор вместе с телесной чуткостью берегут связь.",
+          "short_description": "Психологический взгляд на баланс жизненной надёжности, тёплого чувства юмора и осознанной интимной грамотности в паре.",
+          "table_of_contents": [
+            "Баланс трёх опор отношений",
+            "Сила тёплого юмора и эмоциональной лёгкости",
+            "Интимная культура — навык, которому можно научиться",
+            "Близость из любви и интереса, а не из страха потери"
+          ],
+          "sections": [
+            {
+              "heading": "Баланс трёх опор отношений",
+              "body": "Устойчивые отношения опираются на три взаимосвязанные сферы: надёжность и взаимную поддержку в жизни, эмоциональную лёгкость и живую интимную связь. Нередко со временем всё внимание уходит исключительно в работу и быт, тогда как чувственная сторона остаётся без бережной заботы."
+            },
+            {
+              "heading": "Сила тёплого юмора и эмоциональной лёгкости",
+              "body": "Исследования Джона Готтмана и метаанализы психологии отношений показывают: добрый совместный юмор (без сарказма и уколов) мгновенно снижает уровень кортизола, стимулирует выброс эндорфинов и помогает мягко разрядить напряжение даже в трудный день."
+            },
+            {
+              "heading": "Интимная культура — навык, которому можно научиться",
+              "body": "Гармония в спальне не даётся от рождения — об этом редко говорят открыто и научно. Понимание физиологии, внимание к реакциям партнёра и уважительный диалог — это зрелый навык, который развивается постепенно и обогащает обоих."
+            },
+            {
+              "heading": "Близость из любви и интереса, а не из страха потери",
+              "body": "Популярные брошюры нередко пугают читателей изменами и расставаниями, превращая интимную сферу в тревожную обязанность. Зрелая близость строится не на страхе, а на взаимном уважении, интересе друг к другу и желании дарить тепло."
+            }
+          ],
+          "medical_safety_note": "Материал носит образовательно-психологический характер. При затяжных кризисах и утрате доверия в паре полезно обратиться к семейному психологу."
+        },
+        "en": {
+          "title": "Dependable Care, Shared Laughter, and Intimate Attunement: Three Pillars of Lasting Connection",
+          "subtitle": "Why practical responsibility alone is only part of the picture — and how humor and sensual literacy sustain closeness.",
+          "short_description": "A relationship-science perspective on how everyday reliability, warm humor, and attentive intimacy reinforce one another.",
+          "table_of_contents": [
+            "Balancing the Three Pillars",
+            "The Neurochemistry of Shared Laughter",
+            "Intimate Literacy Is a Learnable Art",
+            "Growing Together Out of Care Rather Than Fear"
+          ],
+          "sections": [
+            {
+              "heading": "Balancing the Three Pillars",
+              "body": "Thriving adult partnerships generally rest on three complementary foundations: dependable everyday support, emotional lightness, and fulfilling physical intimacy. Over time, couples often pour all their energy into logistics and finances while expecting closeness to maintain itself automatically."
+            },
+            {
+              "heading": "The Neurochemistry of Shared Laughter",
+              "body": "Meta-analyses in relationship science (Hall, 2017; Gottman) confirm that warm, affectionate humor lowers physiological stress, releases endorphins, and helps partners de-escalate tension quickly, creating emotional safety for deeper affection."
+            },
+            {
+              "heading": "Intimate Literacy Is a Learnable Art",
+              "body": "No one is born knowing physiology or a partner's inner world automatically. Because thoughtful intimacy education is rarely taught, learning how arousal, comfort, and communication actually work empowers couples without shame."
+            },
+            {
+              "heading": "Growing Together Out of Care Rather Than Fear",
+              "body": "Sensationalist advice often frames sexual skill through fear of infidelity. Healthy relationship science shows the opposite: intimacy flourishes most when motivated by curiosity, mutual appreciation, and shared joy rather than anxiety."
+            }
+          ],
+          "medical_safety_note": "This article offers relationship-wellness education and does not replace professional couples counseling during acute relational distress."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-HEALTH-002",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "sexual_health",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 6,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Deep plum and warm champagne crescent light illuminating a calm ruby glass dial, symbolizing circadian sleep rhythms and natural endocrine vitality.",
+      "diagram_briefs": [
+        "Circadian Testosterone & Deep Sleep chart + Waist Circumference metabolic screening indicator (<94 cm healthy reference vs. visceral aromatase effect)."
+      ],
+      "related_article_ids": [
+        "LRN-HEALTH-001",
+        "LRN-HEALTH-003",
+        "LRN-HEALTH-004"
+      ],
+      "references": [
+        "Leproult, R., & Van Cauter, E. (2011). Effect of 1 week of sleep restriction on testosterone levels in young healthy men. JAMA, 305(21), 2173–2174.",
+        "Wu, F. C., et al. (2010). Identification of late-onset hypogonadism in middle-aged and elderly men (European Male Ageing Study — waist circumference >=94 cm metabolic risk). NEJM, 363(2), 123–135.",
+        "Synthesized and medically verified endocrine lifestyle concepts from editorial archive SRC-003."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Testosteron va erkak salomatligi: uyqu sifati, bel aylanasi va tabiiy gormonal muvozanat",
+          "subtitle": "Nega chuqur uyqu hamda sog‘lom metabolizm har qanday «mo‘jizaviy tabletka»dan samaraliroq ishlaydi?",
+          "short_description": "Kindik sohasidagi bel aylanasining gormonal ma’nosi, tungi uyquda testosteron ishlab chiqarilishi va tasdiqlanmagan qo‘shimchalardan saqlanish qoidalari.",
+          "table_of_contents": [
+            "Testosteron nima uchun muhim?",
+            "Uy sharoitida dastlabki kuzatuv: bel aylanasi (93–94 sm mezoni) nimani anglatadi?",
+            "1-raqamli tabiiy omil: chuqur uyqu va tungi sintez",
+            "Tasdiqlanmagan tabletkalar xavfi va qachon tahlil topshirish kerak?"
+          ],
+          "sections": [
+            {
+              "heading": "Testosteron nima uchun muhim?",
+              "body": "Testosteron erkak organizmida (shuningdek oz miqdorda ayol organizmida ham) jinsiy xohish (libido), ertalabki va intim ereksiya sifati, mushak va suyak mustahkamligi, kundalik g‘ayrat hamda ruhiy barqarorlikni qo‘llab-quvvatlovchi asosiy androgen gormondir."
+            },
+            {
+              "heading": "Uy sharoitida dastlabki kuzatuv: bel aylanasi (93–94 sm mezoni) nimani anglatadi?",
+              "body": "Xalqaro endokrinologiya va Yevropa kardiologiya mezonlarida erkaklarda kindik sathidan o‘lchangan bel aylanasining 94 sm dan (Osiyo populyatsiyalarida 90–93 sm dan) past bo‘lishi metabolik salomatlikning muhim ko‘rsatkichi sanaladi. Qorin bo‘shlig‘idagi visseral yog‘ ko‘payganda, undagi «aromataza» fermenti erkin testosteronni ayollik gormoni — estradiolga aylantira boshlaydi. Albatta, santimetr tasmasi aniq tibbiy tashxis emas, ammo u metabolizmga e’tibor qaratish uchun juda foydali dastlabki signaldir."
+            },
+            {
+              "heading": "1-raqamli tabiiy omil: chuqur uyqu va tungi sintez",
+              "body": "Kunlik testosteronning asosiy qismi tungi chuqur va tez uyqu (REM) fazalarida ishlab chiqariladi. Chikago va Pittsburg tibbiyot markazlari tadqiqotlari (JAMA, 2011) shuni ko‘rsatganki, atigi bir hafta davomida sutkasiga 5 soatdan kam uxlash sog‘lom erkaklarda kunduzgi testosteron miqdorini 10–15 foizga pasaytirib yuboradi. Har kuni 7–8 soat qorong‘i, salqin va sokin xonada uxlash gormonal tiklanishning eng tabiiy poydevoridir."
+            },
+            {
+              "heading": "Tasdiqlanmagan tabletkalar xavfi va qachon tahlil topshirish kerak?",
+              "body": "Internetda sotiladigan shubhali «testosteron oshiruvchi kapsulalar» ko‘pincha samarasiz bo‘ladi, shifokor nazoratisiz olingan gormonal steroidlar esa organizmning o‘z tabiiy testosteron va urug‘ ishlab chiqarishini so‘ndirib qo‘yadi. Gormon darajasini aniq bilish uchun faqat ertalab soat 8:00–10:00 oralig‘ida och qoringa qon tahlili (umumiy va erkin testosteron, SHBG, LH) topshirish hamda endokrinolog yoki androlog bilan maslahatlashish lozim."
+            }
+          ],
+          "medical_safety_note": "Bel aylanasini o‘lchash laborator qon tahlili o‘rnini bosmaydi. Hech qachon shifokor ko‘rsatmasisiz gormonal preparatlar qabul qilmang. Doimiy holsizlik va erektil o‘zgarishlarda urolog-androlog yoki endokrinologga murojaat qiling."
+        },
+        "ru": {
+          "title": "Тестостерон и мужское здоровье: качество сна, окружность талии и естественный гормональный баланс",
+          "subtitle": "Почему глубокий сон и здоровый обмен веществ работают надёжнее любых «чудо-таблеток».",
+          "short_description": "Что означает ориентир окружности талии 93–94 см, как вырабатывается тестостерон во сне и почему важно избегать непроверенных добавок.",
+          "table_of_contents": [
+            "Роль тестостерона в организме",
+            "Домашний ориентир: о чём говорит окружность талии (93–94 см)?",
+            "Главный естественный ресурс: глубокий ночной сон",
+            "Риск сомнительных препаратов и грамотная диагностика"
+          ],
+          "sections": [
+            {
+              "heading": "Роль тестостерона в организме",
+              "body": "Тестостерон — ключевой андрогенный гормон (присутствующий в разных концентрациях у мужчин и женщин), который отвечает за либидо, качество эректильной функции, мышечный тонус, плотность костей, общий уровень энергии и устойчивость к стрессу."
+            },
+            {
+              "heading": "Домашний ориентир: о чём говорит окружность талии (93–94 см)?",
+              "body": "В клинической эндокринологии окружность талии на уровне пупка у мужчин свыше 93–94 см рассматривается как маркер накопления висцерального жира. Висцеральная жировая ткань содержит фермент ароматазу, превращающий часть тестостерона в эстрадиол и снижающий его активную фракцию. Измерение лентой не ставит диагноз, но служит понятным поводом уделить внимание обмену веществ."
+            },
+            {
+              "heading": "Главный естественный ресурс: глубокий ночной сон",
+              "body": "Основная суточная выработка тестостерона происходит во время глубоких фаз ночного сна. Клинические исследования (JAMA, 2011) показали, что всего одна неделя сна менее 5 часов в сутки снижает дневной уровень тестостерона у молодых здоровых мужчин на 10–15%. Полноценный 7–8-часовой сон в тишине и темноте — самый мощный естественный способ поддержать гормональный фон."
+            },
+            {
+              "heading": "Риск сомнительных препаратов и грамотная диагностика",
+              "body": "Рекламируемые «быстрые капсулы для тестостерона» чаще всего не имеют доказанной эффективности, а бесконтрольный приём стероидов подавляет собственную выработку гормонов и фертильность. Точную оценку даёт только утренний анализ крови натощак (с 8:00 до 10:00) с последующей консультацией андролога или эндокринолога."
+            }
+          ],
+          "medical_safety_note": "Домашние замеры не заменяют лабораторную диагностику. Не принимайте гормональные средства без назначения врача; при симптомах дефицита тестостерона обратитесь к урологу-андрологу или эндокринологу."
+        },
+        "en": {
+          "title": "Testosterone and Male Wellness: Sleep Quality, Waistline Health, and Natural Hormonal Balance",
+          "subtitle": "Why restorative sleep and metabolic health outperform unverified 'booster pills' every time.",
+          "short_description": "Understand the 93–94 cm waist metabolic marker, how deep sleep drives nightly testosterone synthesis, and when to seek proper lab testing.",
+          "table_of_contents": [
+            "Why Testosterone Matters Beyond the Bedroom",
+            "A Simple Home Check: What Waist Circumference (93–94 cm) Signals",
+            "Factor #1: Deep Sleep and Nighttime Synthesis",
+            "Avoiding Unverified Pills and Getting Accurate Lab Tests"
+          ],
+          "sections": [
+            {
+              "heading": "Why Testosterone Matters Beyond the Bedroom",
+              "body": "Testosterone supports sexual desire, erectile responsiveness, muscle and bone strength, metabolic vitality, and mood stability."
+            },
+            {
+              "heading": "A Simple Home Check: What Waist Circumference (93–94 cm) Signals",
+              "body": "Endocrine and cardiometabolic guidelines identify a male waist circumference above 93–94 cm (measured at navel level) as an indicator of elevated visceral fat. Visceral adipose tissue increases aromatase enzyme activity, which converts free testosterone into estrogen. While a tape measure never replaces bloodwork, keeping waist circumference in a healthy range directly supports natural androgen balance."
+            },
+            {
+              "heading": "Factor #1: Deep Sleep and Nighttime Synthesis",
+              "body": "Most daily testosterone release occurs during deep and REM sleep. Landmark clinical research (JAMA, 2011) demonstrated that restricting healthy men to under 5 hours of sleep per night for just one week reduced daytime testosterone by 10% to 15%. Consistent 7–8 hour sleep hygiene is the simplest foundation for hormonal recovery."
+            },
+            {
+              "heading": "Avoiding Unverified Pills and Getting Accurate Lab Tests",
+              "body": "Over-the-counter 'testosterone pills' rarely deliver clinically meaningful benefits, while unsupervised anabolic steroids shut down natural hormone production and fertility. Accurate assessment requires a fasting morning blood panel (8:00–10:00 AM) interpreted by an endocrinologist or urologist."
+            }
+          ],
+          "medical_safety_note": "Waist measurement is a wellness indicator, not a medical diagnosis. Never use hormone therapies without medical supervision; consult a urologist or endocrinologist for persistent symptoms."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-HEALTH-003",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "sexual_health",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 7,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Dynamic yet minimal glass ribbon rings in ruby and soft rose floating in balanced rhythm on blush background, representing pelvic blood flow and muscular tone.",
+      "diagram_briefs": [
+        "Supine Pelvic 'Bicycle' movement illustration (neutral lumbar spine, controlled forward & reverse pedaling starting from 2 minutes).",
+        "Pelvic Floor (Kegel) Muscle Location & Relaxation-Contraction Cycle diagram."
+      ],
+      "related_article_ids": [
+        "LRN-HEALTH-002",
+        "LRN-PHYSIO-002",
+        "LRN-MYTHS-002"
+      ],
+      "references": [
+        "Dorey, G., Speakman, M. J., Feneley, R. C., Swinkels, A., & Dunn, C. D. (2005). Pelvic floor exercises for erectile dysfunction. BJU International, 96(4), 595–597.",
+        "Pastore, A. L., et al. (2014). Pelvic floor muscle rehabilitation for patients with lifelong premature ejaculation. Therapeutic Advances in Urology, 6(3), 83–88.",
+        "Synthesized and clinically fact-checked exercise protocols from editorial archive SRC-003."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Kichik tos qon aylanishi va Kegel mashqlari: «Velosiped» amaliyoti, chanoq tubi tonusi va tibbiy haqiqatlar",
+          "subtitle": "O‘tirib ishlash hayot tarzida chanoq sohasidagi dimlanishni kamaytirish hamda ereksiya va nazoratni mustahkamlash usullari.",
+          "short_description": "Yotgan holda bajariladigan «Velosiped» mashqi texnikasi, Kegel mashqlarining isbotlangan klinik foydalari va anatomik miflar tahlili.",
+          "table_of_contents": [
+            "Nega kichik tos qon aylanishi intim salomatlik asosidir?",
+            "«Velosiped» mashqi: 2 daqiqadan boshlanadigan xavfsiz texnika",
+            "Kegel (chanoq tubi) mashqlari: isbotlangan 6 ta haqiqiy foyda",
+            "Muhim tibbiy aniqlik: Kegel nimani o‘zgartiradi va nimani o‘zgartirmaydi?"
+          ],
+          "sections": [
+            {
+              "heading": "Nega kichik tos qon aylanishi intim salomatlik asosidir?",
+              "body": "Uzoq vaqt avtomobilda yoki ofis kursisida o‘tirish kichik tos sohasida venoz qon dimlanishiga olib keladi. Jinsiy uyg‘onish va barqaror ereksiya esa bevosita tomirlar elastikligi hamda chanoq tubi mushaklarining sog‘lom tonusiga bog‘liq. Har kuni bir necha daqiqalik maqsadli harakat tomirlarni uyg‘otishga yordam beradi."
+            },
+            {
+              "heading": "«Velosiped» mashqi: 2 daqiqadan boshlanadigan xavfsiz texnika",
+              "body": "Chalqancha yotib, belni gilamchaga mahkam tekkizgan holda oyoqlarni tizzadan bukib ko‘taring va xuddi velosiped pedalini aylantirgandek havoda silliq harakatlantiring.\n• Boshlang‘ich me’yor: bel umurtqasini zo‘riqtirmaslik uchun mashqni kuniga 2 daqiqadan (1 daqiqa oldinga, 1 daqiqa teskari yo‘nalishda) boshlang;\n• Bosqichma-bosqich oshirish: qorin va tos mushaklari chiniqqani sayin davomiylikni o‘zingizga qulay chegaragacha (5–10 daqiqa oldinga va shuncha orqaga, tanaffuslar bilan) oshirib borish mumkin. Nafasni tutib qolmang va belda og‘riq sezilsa darhol to‘xtang."
+            },
+            {
+              "heading": "Kegel (chanoq tubi) mashqlari: isbotlangan 6 ta haqiqiy foyda",
+              "body": "Klinik urologiya tadqiqotlari (G. Dorey, 2005; A. Pastore, 2014) chanoq tubi mushaklarini (peshob oqimini to‘xtatishda ishlaydigan, ammo dumba va qorin qisilmasdan boshqariladigan ichki mushaklar) muntazam mashq qildirish quyidagi natijalarni berishini tasdiqlaydi:\n1) Qonni kavernoz tanada tutib turish orqali ereksiya barqarorligi va ko‘tarilish burchagini qo‘llab-quvvatlash;\n2) Bo‘shanish refleksini yaxshiroq his qilish va erta eyakulyatsiyani boshqarishga ko‘maklashish;\n3) Orgazm paytidagi ritmik qisqarishlar kuchini va hissiyot yorqinligini oshirish;\n4) Prostata bezi va kichik tos a’zolarida mikroqon aylanishini yaxshilash;\n5) Peshob chiqarish yakunida tomchilab qolish (post-micturition dribble) holatlarini kamaytirish;\n6) Ayollarda ham, erkaklarda ham tos tubi tonusini mustahkamlash."
+            },
+            {
+              "heading": "Muhim tibbiy aniqlik: Kegel nimani o‘zgartiradi va nimani o‘zgartirmaydi?",
+              "body": "Ommabop qo‘llanmalarda uchraydigan ikkita mubolag‘ani ilmiy faktlardan ajratish zarur: birinchidan, Kegel mashqlari qon to‘lishishini yaxshilash hisobiga tabiiy maksimal tonusni tiklaydi, biroq a’zoning tug‘ma anatomik o‘lchamini kattalashtirmaydi; ikkinchidan, hech qanday mashq urolog ko‘rigi o‘rnini bosa olmaydi — shamollash, og‘riq yoki barqaror erektil buzilishda shifokor tashxisi shart."
+            }
+          ],
+          "medical_safety_note": "Bel umurtqasi churrasi (grija), o‘tkir prostatit, chanoq tubi gipertonusi (mushaklar haddan tashqari qisilib og‘rishi) yoki yaqinda o‘tkazilgan jarrohlik amaliyoti bo‘lsa, mashqlarni boshlashdan oldin urolog yoxud vertebrolog shifokor bilan maslahatlashing."
+        },
+        "ru": {
+          "title": "Кровообращение малого таза и упражнения Кегеля: практика «Велосипед», тонус мышц и медицинские факты",
+          "subtitle": "Как уменьшить застойные явления при сидячем образе жизни и укрепить эректильную функцию и контроль.",
+          "short_description": "Безопасная техника упражнения «Велосипед», шесть клинически подтверждённых эффектов тренировки мышц тазового дна и разбор популярных преувеличений.",
+          "table_of_contents": [
+            "Почему кровоток малого таза так важен для интимного здоровья?",
+            "Упражнение «Велосипед»: безопасный старт с 2 минут",
+            "Упражнения Кегеля: 6 клинически подтверждённых преимуществ",
+            "Важное медицинское уточнение: где заканчиваются факты и начинаются мифы?"
+          ],
+          "sections": [
+            {
+              "heading": "Почему кровоток малого таза так важен для интимного здоровья?",
+              "body": "Малоподвижная работа за компьютером и за рулём способствует венозному застою в области малого таза. Между тем качество возбуждения и устойчивость эрекции напрямую зависят от сосудистого кровотока и эластичного тонуса мышц тазового дна."
+            },
+            {
+              "heading": "Упражнение «Велосипед»: безопасный старт с 2 минут",
+              "body": "Лёжа на спине с плотно прижатой к опоре поясницей, поднимите согнутые в коленях ноги и плавно имитируйте вращение педалей вперёд и в обратную сторону.\n• Безопасное начало: начинайте с 2 минут в день (1 минута вперёд и 1 минута назад), дыша ровно и свободно;\n• Постепенная прогрессия: по мере укрепления мышц кора время можно плавно увеличивать с подходами для отдыха (вплоть до длительных вечерних сессий по самочувствию), избегая перегрузки поясницы."
+            },
+            {
+              "heading": "Упражнения Кегеля: 6 клинически подтверждённых преимуществ",
+              "body": "Рандомизированные урологические исследования (Dorey et al., 2005; Pastore et al., 2014) показывают, что регулярная тренировка мышц тазового дна (с чередованием мягкого сокращения и полного расслабления без зажима ягодиц и пресса) помогает:\n1) Поддерживать венозное удержание крови, улучшая устойчивость и угол эрекции;\n2) Повысить осознанный контроль над эякуляторным рефлексом;\n3) Усилить мышечный компонент и яркость оргазма;\n4) Улучшить микроциркуляцию в области предстательной железы;\n5) Снизить остаточное подтекание мочи после мочеиспускания;\n6) Поддерживать здоровый тонус тазового дна у мужчин и женщин."
+            },
+            {
+              "heading": "Важное медицинское уточнение: где заканчиваются факты и начинаются мифы?",
+              "body": "В популярных пособиях упражнениям нередко приписывают «увеличение анатомического размера» и «полный отказ от визитов к урологу». С медицинской точки зрения тренировка улучшает кровенаполнение до вашего естественного максимума, но не меняет анатомические размеры органа и никогда не заменяет профилактический осмотр врача-уролога."
+            }
+          ],
+          "medical_safety_note": "При грыжах поясничного отдела позвоночника, остром простатите, хронической тазовой боли (гипертонусе тазового дна) или после операций перед началом тренировок обязательно проконсультируйтесь с врачом."
+        },
+        "en": {
+          "title": "Pelvic Circulation and Kegel Training: The 'Bicycle' Movement, Pelvic Floor Tone, and Medical Facts",
+          "subtitle": "Practical movement habits to counter sedentary stagnation and support erectile steadiness and control.",
+          "short_description": "How to practice supine 'Bicycle' pedaling safely, six clinically backed benefits of pelvic floor exercises, and an honest fact-check on common myths.",
+          "table_of_contents": [
+            "Why Pelvic Circulation Matters for Intimate Vitality",
+            "The Supine 'Bicycle' Exercise: Starting Safely at 2 Minutes",
+            "Kegel (Pelvic Floor) Training: 6 Evidence-Based Benefits",
+            "Medical Fact-Check: What Exercises Can and Cannot Do"
+          ],
+          "sections": [
+            {
+              "heading": "Why Pelvic Circulation Matters for Intimate Vitality",
+              "body": "Hours spent sitting at desks or in traffic slow venous return through the hips and pelvis. Healthy arousal and reliable erectile function depend directly on vascular responsiveness and balanced pelvic floor muscle tone."
+            },
+            {
+              "heading": "The Supine 'Bicycle' Exercise: Starting Safely at 2 Minutes",
+              "body": "Lying on your back with your lower spine supported firmly against the mat, lift bent knees and pedal smoothly through the air.\n• Safe baseline: begin with 2 controlled minutes (1 minute forward, 1 minute in reverse) while breathing steadily;\n• Gradual build-up: as core stability grows, duration can increase gradually across rested sets (working toward longer sessions only as lumbar comfort allows)."
+            },
+            {
+              "heading": "Kegel (Pelvic Floor) Training: 6 Evidence-Based Benefits",
+              "body": "Clinical urology trials (Dorey et al., 2005; Pastore et al., 2014) confirm that properly isolating, contracting, and fully relaxing the pelvic floor muscles can:\n1) Support venous occlusion for firmer erectile stability and angle;\n2) Improve awareness and voluntary pacing of the ejaculatory reflex;\n3) Strengthen rhythmic contractions during orgasm;\n4) Encourage healthy microcirculation around the prostate and pelvis;\n5) Reduce post-urination dribble;\n6) Support long-term pelvic floor health for all genders."
+            },
+            {
+              "heading": "Medical Fact-Check: What Exercises Can and Cannot Do",
+              "body": "Popular guides sometimes claim pelvic exercises permanently enlarge anatomical size or eliminate the need to ever see a urologist. Clinically, better blood flow helps you reach your natural physiological fullness — not structural enlargement — and routine urological care remains essential whenever symptoms arise."
+            }
+          ],
+          "medical_safety_note": "Consult a physician or pelvic physiotherapist before starting these exercises if you have lumbar disc herniation, acute prostatitis, chronic pelvic pain/hypertonic pelvic floor, or recent surgery."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-HEALTH-004",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "sexual_health",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 6,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Editorial still-life abstraction: warm amber-gold droplets and subtle organic geometric forms on blush ceramic surface, evoking Mediterranean vascular nutrition and vitality.",
+      "diagram_briefs": [
+        "Micronutrient & Vascular Nitric-Oxide Pathway table: L-Arginine, Zinc, Magnesium, Potassium, and Polyphenols in nuts and dried fruits."
+      ],
+      "related_article_ids": [
+        "LRN-HEALTH-002",
+        "LRN-HEALTH-001"
+      ],
+      "references": [
+        "Salas-Huetos, A., et al. (2019). Effect of nut consumption on erectile and sexual function in healthy males: A secondary outcome analysis of the FERTINUTS randomized controlled trial. Nutrients, 11(6), 1372.",
+        "Esposito, K., et al. (2010). Mediterranean diet improves erectile function in subjects with metabolic syndrome. International Journal of Impotence Research.",
+        "Synthesized and nutritionally verified dietary blends and age-related libido concepts from editorial archive SRC-003."
+      ],
+      "translations": {
+        "uz": {
+          "title": "30 yoshdan keyin juftlikda libido dinamikasi va quvvatni qo‘llab-quvvatlovchi tabiiy oziqlanish",
+          "subtitle": "Yosh o‘tishi bilan erkak hamda ayol xohishidagi tabiiy o‘zgarishlar va tomirlar salomatligi uchun an’anaviy ozuqaviy aralashmalar.",
+          "short_description": "30+ yoshdagi intim uyg‘unlik psixologiyasi hamda yong‘oq, asal va quritilgan mevalar tarkibidagi mikroelementlarning qon aylanishiga ta’siri.",
+          "table_of_contents": [
+            "30 yoshdan keyin xohish qanday o‘zgaradi: miflar va haqiqat",
+            "Qon tomirlar elastikligi va azot oksidi (NO) roli",
+            "1-ozuqaviy aralashma: Yong‘oq va tabiiy asal",
+            "2-ozuqaviy aralashma: Turshak, mayiz, anjir va yong‘oq pastasi"
+          ],
+          "sections": [
+            {
+              "heading": "30 yoshdan keyin xohish qanday o‘zgaradi: miflar va haqiqat",
+              "body": "30–35 yoshdan keyin ko‘plab ayollarda o‘z tanasini yaxshiroq bilish, komplekslarning kamayishi va hissiy yetuklik hisobiga intim hayotdan zavqlanish darajasi ortadi. Erkaklarda esa 30–35 yoshdan boshlab testosteron yiliga o‘rtacha 1 foiz atrofida juda sekin kamayib borishi tabiiy biologik jarayondir. Bu tafovut qo‘rquv yoki nizo sababi emas — sog‘lom uyqu, harakat va to‘g‘ri oziqlanish erkaklarga 40, 50 va undan katta yoshlarda ham yuqori intim faollikni saqlash imkonini beradi."
+            },
+            {
+              "heading": "Qon tomirlar elastikligi va azot oksidi (NO) roli",
+              "body": "Ereksiya va jinsiy uyg‘onish bevosita tomirlar ichki devori (endoteliy) ajratadigan azot oksidi (NO) molekulasiga bog‘liq. FERTINUTS klinik tadqiqoti (Nutrients, 2019) kunlik ratsionga yong‘oq va antioksidantlarga boy mahsulotlarni qo‘shish erektil funksiya hamda orgazm sifatini sezilarli yaxshilashini ko‘rsatgan."
+            },
+            {
+              "heading": "1-ozuqaviy aralashma: Yong‘oq va tabiiy asal",
+              "body": "Tarkibi: 100 gramm grek yong‘og‘i mag‘zi va 1 osh qoshiq tabiiy asal.\n• Foydali asosi: Yong‘oq L-arginin aminokislotasi (azot oksidi manbai), rux (sink) va Omega-3 yog‘ kislotalariga boy.\n• Iste’mol me’yori: Kechki uyqudan 3–4 soat oldin 1 osh qoshiq miqdorida muntazam iste’mol qilish umumiy quvvat va tomir tonusini oziqlantiradi. Bu darhol ta’sir qiladigan dori emas, balki haftalar davomida organizmni qo‘llab-quvvatlaydigan tabiiy qo‘shimchadir."
+            },
+            {
+              "heading": "2-ozuqaviy aralashma: Turshak, mayiz, anjir va yong‘oq pastasi",
+              "body": "Tarkibi: 200 g danaksiz quritilgan o‘rik (turshak), 200 g mayiz, 200 g quritilgan anjir va 12 dona yong‘oq mag‘zi.\n• Tayyorlash va me’yor: Barcha mahsulotlar mayda to‘g‘ralib (yoki maydalanib) bir xil massaga keltiriladi va shisha idishda muzlatkichda saqlanadi. Kuniga 1–2 osh qoshiq iste’mol qilinadi.\n• Foydali asosi: Kaliy, magniy, temir va polifenollar yurak-qon tomir chidamliligini hamda hujayra energiyasini oshiradi."
+            }
+          ],
+          "medical_safety_note": "Muhim eslatma: Asal va quritilgan mevalar yuqori tabiiy qand (glikemik yuklama) va kaloriyaga ega. Qandli diabet, insulin rezistentligi, ortiqcha vazn yoki yong‘oq va asalga allergiyasi bor insonlar ushbu aralashmalarni iste’mol qilishdan oldin shifokor bilan maslahatlashishlari shart. Ozuqaviy retseptlar erektil disfunksiyani tibbiy davolash o‘rnini bosmaydi."
+        },
+        "ru": {
+          "title": "Динамика либидо в паре после 30 лет и натуральное питание для сосудистого тонуса",
+          "subtitle": "Естественные возрастные изменения желания и традиционные питательные смеси для поддержки энергии и кровообращения.",
+          "short_description": "Психология и физиология близости после 30 лет, роль оксида азота и точные рецепты смесей из орехов, мёда и сухофруктов с медицинскими рекомендациями.",
+          "table_of_contents": [
+            "Как меняется либидо после 30 лет: без мифов и тревоги",
+            "Сосудистый эндотелий и роль оксида азота (NO)",
+            "Питательная смесь №1: Грецкий орех и натуральный мёд",
+            "Питательная смесь №2: Курага, изюм, инжир и грецкие орехи"
+          ],
+          "sections": [
+            {
+              "heading": "Как меняется либидо после 30 лет: без мифов и тревоги",
+              "body": "После 30–35 лет многие женщины отмечают расцвет чувственности благодаря лучшему принятию своего тела и эмоциональной зрелости. У мужчин с этого возраста уровень тестостерона снижается очень плавно — примерно на 1% в год. Это естественный ритм, а не повод для страха: здоровый сон, физическая активность и полноценное питание позволяют сохранять высокую интимную активность в 40, 50 лет и старше."
+            },
+            {
+              "heading": "Сосудистый эндотелий и роль оксида азота (NO)",
+              "body": "Качество эрекции и телесного возбуждения напрямую зависит от эластичности сосудов и выработки оксида азота (NO). Рандомизированное исследование FERTINUTS (Nutrients, 2019) подтвердило, что регулярное включение орехов в рацион положительно влияет на эректильную функцию и качество оргазма."
+            },
+            {
+              "heading": "Питательная смесь №1: Грецкий орех и натуральный мёд",
+              "body": "Состав: 100 г ядер грецкого ореха и 1 столовая ложка натурального мёда.\n• Польза: Грецкие орехи богаты L-аргинином (предшественником оксида азота), цинком и жирными кислотами Омега-3.\n• Применение: По 1 столовой ложке за 3–4 часа до сна в качестве регулярной питательной поддержки (эффект носит накопительный оздоровительный характер, а не действие мгновенного стимулятора)."
+            },
+            {
+              "heading": "Питательная смесь №2: Курага, изюм, инжир и грецкие орехи",
+              "body": "Состав: 200 г кураги, 200 г изюма без косточек, 200 г сушёного инжира и 12 ядер грецкого ореха.\n• Приготовление и норма: Мелко измельчите ингредиенты, перемешайте и храните в холодильнике в закрытой посуде. Принимайте по 1–2 столовые ложки в день.\n• Польза: Высокое содержание калия, магния и антиоксидантов поддерживает сердечно-сосудистую систему и общий тонус."
+            }
+          ],
+          "medical_safety_note": "Важно: Мёд и сухофрукты содержат высокую концентрацию природных сахаров. При сахарном диабете, инсулинорезистентности, избыточном весе или аллергии на орехи и продукты пчеловодства перед употреблением необходима консультация врача. Питательные смеси не заменяют медицинское лечение эректильной дисфункции."
+        },
+        "en": {
+          "title": "Desire Dynamics After 30 and Vascular-Supportive Nutrition for Intimate Vitality",
+          "subtitle": "Understanding natural age-related shifts in couple desire alongside nutrient-dense walnut and dried-fruit blends.",
+          "short_description": "How male and female desire evolve after 30, the nitric-oxide vascular link, and two traditional whole-food recipes with clinical safety guidance.",
+          "table_of_contents": [
+            "How Desire Evolves After 30: Science Without Alarmism",
+            "Vascular Endothelium and Nitric Oxide (NO)",
+            "Nutrient Blend #1: Walnuts and Raw Honey",
+            "Nutrient Blend #2: Dried Apricots, Raisins, Figs, and Walnuts"
+          ],
+          "sections": [
+            {
+              "heading": "How Desire Evolves After 30: Science Without Alarmism",
+              "body": "Many women experience greater sexual confidence and responsiveness in their thirties through deeper body awareness and lower self-consciousness, while men experience a gradual ~1% annual decline in testosterone after age 30–35. Far from an inevitable crisis, healthy sleep, movement, and vascular nutrition keep couples well-matched across decades."
+            },
+            {
+              "heading": "Vascular Endothelium and Nitric Oxide (NO)",
+              "body": "Healthy arousal and firm erections rely on endothelial nitric oxide (NO) signaling. The randomized FERTINUTS trial (Nutrients, 2019) found that adding nuts regularly to a balanced diet measurably supported erectile function and orgasmic quality."
+            },
+            {
+              "heading": "Nutrient Blend #1: Walnuts and Raw Honey",
+              "body": "Ingredients: 100 g walnut halves blended or chopped with 1 tablespoon raw honey.\n• Nutritional rationale: Walnuts supply L-arginine (a direct nitric-oxide precursor), zinc, and plant Omega-3s.\n• Serving: 1 tablespoon taken 3–4 hours before bedtime as a steady nutritional habit rather than an instant stimulant."
+            },
+            {
+              "heading": "Nutrient Blend #2: Dried Apricots, Raisins, Figs, and Walnuts",
+              "body": "Ingredients: 200 g pitted dried apricots, 200 g seedless raisins, 200 g dried figs, and 12 walnut kernels.\n• Preparation & serving: Finely chop and mix all ingredients, store sealed in the refrigerator, and enjoy 1–2 tablespoons daily for potassium, magnesium, and polyphenol cardiovascular support."
+            }
+          ],
+          "medical_safety_note": "Important: Honey and dried fruits carry a high glycemic load. Individuals with diabetes, insulin resistance, metabolic weight goals, or nut/bee-product allergies should consult a physician before use. Whole-food recipes support general wellness and do not replace medical treatment for erectile dysfunction."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-PHYSIO-002",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "orgasm_physiology",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 6,
+      "is_premium": true,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Two smooth wave curves in ruby glass and champagne light breathing in opposite, balanced phase over warm ivory background, representing breath-movement synchronization.",
+      "diagram_briefs": [
+        "Breath-Movement Synchronization guide: Calm Nasal Inhale on Forward Motion <-> Slow Relaxed Exhale on Return Motion + Pelvic Floor Release."
+      ],
+      "related_article_ids": [
+        "LRN-HEALTH-003",
+        "LRN-POS-001",
+        "LRN-PREP-001"
+      ],
+      "references": [
+        "Althof, S. E., et al. (2014). An Update of the International Society of Sexual Medicine's Guidelines for the Diagnosis and Treatment of Premature Ejaculation. The Journal of Sexual Medicine, 11(6), 1392–1422.",
+        "Jannini, E. A., Simonelli, C., & Lenzi, A. (2002). Sexological approach to ejaculatory dysfunction — Behavioral pacing and autonomic regulation.",
+        "Synthesized breath-movement coordination technique from editorial archive SRC-003 (integrated with clinical autonomic physiology)."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Yaqinlik davomiyligi va nafas maromi: erta bo‘shanishni boshqarishning fiziologik usullari",
+          "subtitle": "Nega aloqa paytida nafasni tutib qolish bo‘shanishni tezlashtiradi va teskari nafas ritmi qanday yordam beradi?",
+          "short_description": "Harakat va nafasni uyg‘unlashtirish texnikasi, chanoq tubini bo‘shashtirish hamda «To‘xta-Boshla» (Start-Stop) usuli bo‘yicha amaliy qo‘llanma.",
+          "table_of_contents": [
+            "Nafas qisilishi va simpatik refleks bog‘liqligi",
+            "Harakat bilan uyg‘un nafas texnikasi (Oldinga — nafas olish, qaytishda — chiqarish)",
+            "Chanoq va qorin tarangligini bo‘shatish",
+            "«To‘xta-Boshla» usuli bilan birlashtirish va real kutilmalar"
+          ],
+          "sections": [
+            {
+              "heading": "Nafas qisilishi va simpatik refleks bog‘liqligi",
+              "body": "Eyakulyatsiya (bo‘shanish) refleksi simpatik asab tizimi tomonidan boshqariladi. Ko‘pchilik erkaklar kuchli hayajon paytida beixtiyor nafasini tutib qoladi yoki yuzaki, tez-tez nafas ola boshlaydi. Bu esa yurak urishini tezlashtirib, miyaga «cho‘qqiga yetish» buyrug‘ini muddatidan oldin yuboradi."
+            },
+            {
+              "heading": "Harakat bilan uyg‘un nafas texnikasi (Oldinga — nafas olish, qaytishda — chiqarish)",
+              "body": "Odatda ko‘pchilik oldinga harakatlanish (kirish) paytida qorinni taranglashtirib nafas chiqaradi — bu esa chanoq ichki bosimini oshiradi. Muqobil ritmik usulda buning aksi qo‘llanadi:\n• Oldinga yaqinlashish harakatida burun orqali sokin va ravon nafas oling;\n• Orqaga qaytish harakatida esa yelka va qorinni bo‘shashtirgan holda ohistalik bilan nafas chiqaring.\nBunday ongli ritm bir vaqtning o‘zida ikki vazifani bajaradi: kislorod maromini barqaror saqlaydi hamda diqqatni haddan tashqari keskin qo‘zg‘alishdan sokin tana nazoratiga yo‘naltiradi."
+            },
+            {
+              "heading": "Chanoq va qorin tarangligini bo‘shatish",
+              "body": "Nafas chiqarish lahzalarida dumba, son va chanoq tubi mushaklarini qisib olmaslikka e’tibor bering. Chanoq tubi mushaklarini ongli ravishda bo‘shashtirish («teskari Kegel») bo‘shanish oldi refleksini bir necha pog‘ona pastga tushiradi."
+            },
+            {
+              "heading": "«To‘xta-Boshla» usuli bilan birlashtirish va real kutilmalar",
+              "body": "Uyg‘onish darajasi 10 ballik shkala bo‘yicha 7–8 ga yetganini sezganingizda, harakatni 15–20 soniyaga sekinlashtiring yoki to‘xtatib, sherigingizni quchoqlagan holda 2–3 marta chuqur nafas chiqaring. Har bir organizm individual: kimdadir natija ilk mashqlardanoq sezilsa, ko‘pchilikda barqaror ko‘nikma shakllanishi uchun 3–6 haftalik muntazam xotirjam amaliyot kerak bo‘ladi."
+            }
+          ],
+          "medical_safety_note": "Ushbu texnika xulq-atvor va nafas ko‘nikmasini rivojlantirishga qaratilgan. Agar bo‘shanish muntazam ravishda 1 daqiqadan kam vaqtda yuz bersa yoki to‘satdan paydo bo‘lgan bo‘lsa (qalqonsimon bez yoxud urologik yallig‘lanish ehtimoli), urolog-androlog shifokorga murojaat qiling."
+        },
+        "ru": {
+          "title": "Продолжительность близости и ритм дыхания: физиологические методы контроля возбуждения",
+          "subtitle": "Почему задержка дыхания ускоряет разрядку и как синхронизация вдоха и выдоха с движением помогает продлить контакт.",
+          "short_description": "Практическая техника координации дыхания и движения, расслабление мышц тазового дна и метод «Старт-Стоп» с позиций доказательной сексологии.",
+          "table_of_contents": [
+            "Как поверхностное дыхание ускоряет эякуляторный рефлекс",
+            "Техника обратного синхронного дыхания (вдох на сближении, выдох на возврате)",
+            "Снятие мышечного зажима тазового дна",
+            "Сочетание с паузами «Старт-Стоп» и реалистичные ожидания"
+          ],
+          "sections": [
+            {
+              "heading": "Как поверхностное дыхание ускоряет эякуляторный рефлекс",
+              "body": "Эякуляция запускается симпатическим отделом нервной системы. На фоне сильного волнения многие непроизвольно задерживают дыхание или дышат часто и поверхностно, что резко повышает пульс и приближает пик раньше желаемого времени."
+            },
+            {
+              "heading": "Техника обратного синхронного дыхания (вдох на сближении, выдох на возврате)",
+              "body": "Привычный рефлекс — напрягать пресс и выдыхать при движении вперёд, что усиливает внутрибрюшное и тазовое напряжение. Осознанная смена паттерна работает иначе:\n• На плавном движении вперёд делайте мягкий спокойный вдох носом;\n• На обратном движении — плавный расслабляющий выдох.\nТакая координация поддерживает ровный ритм дыхания, переключает фокус внимания и снижает избыточный симпатический тонус."
+            },
+            {
+              "heading": "Снятие мышечного зажима тазового дна",
+              "body": "Во время выдоха проверяйте, чтобы ягодицы, бёдра и мышцы тазового дна не сжимались непроизвольно. Навык осознанного расслабления («обратный Кегель») помогает удерживать возбуждение на комфортном плато."
+            },
+            {
+              "heading": "Сочетание с паузами «Старт-Стоп» и реалистичные ожидания",
+              "body": "Почувствовав приближение к отметке 7–8 из 10 по шкале возбуждения, замедлитесь на 15–20 секунд, обнимите партнёра и сделайте 2–3 длинных выдоха. У одних мужчин эффект заметен быстро, однако устойчивая нейромышечная привычка обычно формируется за 3–6 недель спокойной практики без самокритики."
+            }
+          ],
+          "medical_safety_note": "Методика относится к поведенческим практикам саморегуляции. Если преждевременная эякуляция длится менее 1 минуты постоянно или возникла внезапно, рекомендуется очная консультация уролога-андролога."
+        },
+        "en": {
+          "title": "Intimacy Duration and Breath Rhythm: Physiological Ways to Pace Ejaculatory Arousal",
+          "subtitle": "Why breath-holding accelerates climax — and how coordinating inhale and exhale with movement supports lasting control.",
+          "short_description": "Learn breath-movement synchronization, pelvic floor release, and Start-Stop pacing grounded in autonomic sexual physiology.",
+          "table_of_contents": [
+            "How Breath-Holding Triggers the Sympathetic Reflex",
+            "Synchronized Breath Technique (Inhale Forward, Exhale Back)",
+            "Releasing Pelvic and Abdominal Guarding",
+            "Combining Breath Pauses with Start-Stop Awareness"
+          ],
+          "sections": [
+            {
+              "heading": "How Breath-Holding Triggers the Sympathetic Reflex",
+              "body": "Ejaculation is governed by sympathetic nervous activation. During high excitement, unconsciously holding the breath or breathing shallowly spikes heart rate and muscular tension, tipping arousal toward climax prematurely."
+            },
+            {
+              "heading": "Synchronized Breath Technique (Inhale Forward, Exhale Back)",
+              "body": "Many men instinctively tense their abdomen and exhale on the forward motion, raising pelvic pressure. Reversing that habit offers a steady pacing anchor:\n• Take a calm nasal inhale during the gentle forward motion;\n• Release a smooth, unhurried exhale on the return motion.\nThis rhythm keeps oxygenation steady, prevents abdominal bracing, and anchors attention in calm bodily awareness."
+            },
+            {
+              "heading": "Releasing Pelvic and Abdominal Guarding",
+              "body": "Use each exhale to soften the glutes, inner thighs, and pelvic floor ('reverse Kegel'). Keeping the pelvic floor relaxed rather than clenched delays the involuntary ejaculatory threshold."
+            },
+            {
+              "heading": "Combining Breath Pauses with Start-Stop Awareness",
+              "body": "When arousal reaches 7 out of 10, pause active motion for 15–20 seconds, hold your partner closely, and take 2–3 slow exhales before resuming. While some notice immediate improvement, durable autonomic pacing typically develops over 3 to 6 weeks of relaxed practice."
+            }
+          ],
+          "medical_safety_note": "This behavioral pacing guide is educational and not medical treatment. Consult a urologist if lifelong or sudden-onset premature ejaculation consistently occurs within one minute or causes significant distress."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-POS-001",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "positions",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 7,
+      "is_premium": true,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Two abstract sculptural glass forms — ruby and rose-quartz — poised in balanced vertical harmony with golden motion arcs, strictly non-explicit luxury aesthetic.",
+      "diagram_briefs": [
+        "Abstract biomechanical vector diagram showing forward-and-back horizontal rocking arc vs. vertical bouncing.",
+        "Wave rhythm pattern chart illustrating shallow-to-deep pacing progression (9/1 -> 8/2 -> 7/3 ... with pause & consent checkpoints)."
+      ],
+      "related_article_ids": [
+        "LRN-FOREPLAY-001",
+        "LRN-ANATOMY-001",
+        "LRN-PHYSIO-002"
+      ],
+      "references": [
+        "Herbenick, D., et al. (2018). Women's Experiences With Genital Touching, Sexual Pleasure, and Orgasm — Role of rocking/angling and clitoral contact.",
+        "Jannini, E. A., Buisson, O., & Rubio-Casillas, A. (2014). Beyond the G-spot: clitourethrovaginal complex anatomy in female orgasm. Nature Reviews Urology, 11(9), 531–538.",
+        "Synthesized partner-on-top rocking mechanics and 9/1 shallow-deep pacing variation from editorial archive SRC-003."
+      ],
+      "translations": {
+        "uz": {
+          "title": "Qulaylik va uyg‘unlik biomexanikasi: «Yuqoridagi sherik» pozitsiyasi hamda «9/1» sayoz-chuqur ritm texnikasi",
+          "subtitle": "Pozitsiya tanlashning 3 ilmiy mezoni, tebranma harakat siri va chuqurlikni to‘lqinli o‘zgartirish san’ati.",
+          "short_description": "Nega oldinga-orqaga sirpanuvchi harakat yuqoriga-pastga harakatdan samaraliroq va xavfsizroq hamda sayoz-chuqur marom almashinuvi qanday qo‘llanadi?",
+          "table_of_contents": [
+            "Eng qulay pozitsiyani aniqlovchi 3 mezon",
+            "«Yuqoridagi sherik» pozitsiyasi va oldinga-orqaga tebranish siri",
+            "«9/1» sayoz va chuqur ritm almashinuvi texnikasi",
+            "Xavfsizlik, jarohatlar profilaktikasi va jonli muloqot"
+          ],
+          "sections": [
+            {
+              "heading": "Eng qulay pozitsiyani aniqlovchi 3 mezon",
+              "body": "Seksologiyada barcha juftliklar uchun yagona «eng yaxshi» pozitsiya mavjud emas, biroq o‘zaro zavqni maksimal darajaga olib chiquvchi pozitsiyalar 3 ta mezonga javob beradi:\n1) Har ikki sherik uchun bo‘g‘im va mushak zo‘riqishisiz jismoniy qulaylik;\n2) Qinning old devoriga (ichki klitoral ildizlar va uretra atrofidagi sezgir G-soha majmuasiga) yoqimli burchak ostida teginish;\n3) Qo‘l yoki tana teginishi orqali tashqi klitoral stimulyatsiyani erkin qo‘sha olish imkoniyati."
+            },
+            {
+              "heading": "«Yuqoridagi sherik» pozitsiyasi va oldinga-orqaga tebranish siri",
+              "body": "Ayol yuqorida joylashadigan pozitsiya («Chavandoz» pozitsiyasi) ayolga chuqurlik, tezlik va egilish burchagini to‘liq o‘z sezgisiga moslab boshqarish imkonini beradi.\n• Biomexanik sir: Ko‘pchilik bu holatda yuqoriga-pastga vertikal harakat qilish kerak deb o‘ylaydi — vaholanki vertikal ko‘tarilib-tushish tez charchatadi, klitor kontaktini uzadi va bexosdan sirpanib ketganda erkakda jarohat xavfini tug‘diradi. Buning o‘rniga chanoqni ko‘tarmasdan, **oldinga va orqaga mayin sirpanuvchi (tebranma) harakat** qilish bir vaqtning o‘zida ham tashqi klitorni, ham qinning old devorini uzluksiz uyg‘otadi."
+            },
+            {
+              "heading": "«9/1» sayoz va chuqur ritm almashinuvi texnikasi",
+              "body": "Anatomik jihatdan qinning nerv oxirlariga eng boy qismi — uning tashqi uchdan bir kirish qismidir (dastlabki 3–4 sm), chuqurroq qismi esa bosim va to‘liqlik hissiga javob beradi. «9/1» ritm o‘yini aynan shu ikki sezgini birlashtiradi:\n• Avval faqat kirish qismida (3–4 sm chuqurlikda) 9 ta juda mayin, sekin harakat va 1 ta to‘liq, ravon chuqur birlashuv bajariladi;\n• Keyingi to‘lqinda nisbat 8 ta sayoz va 2 ta to‘liq harakatga, so‘ng 7/3, 6/4, 5/5 tarzida to 1/9 gacha o‘zgarib boradi.\nMuhim qoida: «to‘liq» harakat hech qachon qo‘pol yoki zarbali bo‘lmasligi shart, sanash esa mexanik mashqqa aylanib ketmasdan, sherikning nafas olishi va zavqiga mos erkin to‘lqin sifatida qo‘llanishi lozim."
+            },
+            {
+              "heading": "Xavfsizlik, jarohatlar profilaktikasi va jonli muloqot",
+              "body": "Har qanday pozitsiya yoki ritm o‘zgarishidan oldin yetarli tabiiy namlanish (yoki suv asosidagi lubrikant) mavjudligiga ishonch hosil qiling. Chuqur birlashuv paytida bachadon bo‘yniga tegish ba’zi ayollarda yoqimsiz og‘riq chaqirishi mumkin — bunday holatda darhol sayozroq amplitudaga qayting."
+            }
+          ],
+          "medical_safety_note": "Ushbu qo‘llanma ta’limiy maqsadda tayyorlangan. Yuqoridagi sherik pozitsiyasida keskin vertikal sakrashdan saqlaning (kavernoz tana jarohati — penile fracture — profilaktikasi). Har qanday og‘riq paydo bo‘lganda harakatni darhol to‘xtating."
+        },
+        "ru": {
+          "title": "Биомеханика комфорта и гармонии: позиция «Партнёрша сверху» и техника ритма «9/1»",
+          "subtitle": "Три научных критерия удобной позиции, секрет покачивающего движения и чередование глубины.",
+          "short_description": "Почему плавное движение вперёд-назад эффективнее и безопаснее вертикальных движений и как мягко разнообразить ритм близости.",
+          "table_of_contents": [
+            "Три критерия удачной позиции для пары",
+            "Позиция «Партнёрша сверху» и биомеханика движения вперёд-назад",
+            "Техника чередования глубины и ритма «9/1»",
+            "Безопасность, профилактика травм и живая обратная связь"
+          ],
+          "sections": [
+            {
+              "heading": "Три критерия удачной позиции для пары",
+              "body": "В сексологии не существует одной универсальной позиции для всех, но наиболее гармоничные варианты объединяют три условия:\n1) Физический комфорт без перегрузки суставов и поясницы для обоих партнёров;\n2) Мягкий угол прилегания к передней стенке влагалища (клиторо-уретро-вагинальному комплексу / зоне G);\n3) Свободная возможность добавить внешнюю стимуляцию клитора прикосновением руки или тела."
+            },
+            {
+              "heading": "Позиция «Партнёрша сверху» и биомеханика движения вперёд-назад",
+              "body": "Позиция, в которой женщина находится сверху, даёт ей полный контроль над глубиной, скоростью и углом наклона.\n• Главный биомеханический нюанс: вместо вертикальных движений вверх-вниз (которые быстро утомляют бёдра, прерывают контакт с клитором и повышают риск случайного выскальзывания) гораздо эффективнее использовать **плавное покачивающее скольжение тазом вперёд и назад**. Такое движение обеспечивает непрерывную мягкую стимуляцию и клитора, и передней стенки влагалища."
+            },
+            {
+              "heading": "Техника чередования глубины и ритма «9/1»",
+              "body": "Наибольшая плотность чувствительных рецепторов сосредоточена в наружной трети влагалища (первые 3–4 см), тогда как глубже воспринимается мягкое давление. Вариация «9/1» соединяет оба вида ощущений:\n• Вначале выполняются 9 мягких поверхностных движений (на глубину 3–4 см) и 1 плавное полное сближение;\n• Далее пропорция постепенно меняется: 8 поверхностных и 2 полных, 7/3, 6/4, 5/5 и так далее до 1/9.\nВажное правило: глубокое движение всегда остаётся плавным, без резких толчков, а счёт служит лишь ориентиром для игры ритма — главным компасом остаётся дыхание и комфорт партнёра."
+            },
+            {
+              "heading": "Безопасность, профилактика травм и живая обратная связь",
+              "body": "Перед сменой позиции или ритма убедитесь в достаточном увлажнении (при необходимости используйте лубрикант на водной основе). Если глубокое движение вызывает чувствительность в области шейки матки, сразу уменьшите глубину."
+            }
+          ],
+          "medical_safety_note": "Материал носит образовательный характер. В позиции «сверху» избегайте резких вертикальных амплитуд для профилактики травм (перелома полового члена). При любом болевом ощущении немедленно остановитесь."
+        },
+        "en": {
+          "title": "Biomechanics of Comfort and Pleasure: The Partner-on-Top Rocking Motion and '9/1' Pacing",
+          "subtitle": "Three criteria for choosing comfortable positions, horizontal rocking vs. bouncing, and wave-like depth variation.",
+          "short_description": "Why forward-and-back rocking outperforms vertical motion for both pleasure and safety, plus how shallow-to-deep pacing enriches sensation.",
+          "table_of_contents": [
+            "Three Criteria That Make Any Position Work",
+            "Partner-on-Top: Why Forward-and-Back Rocking Changes Everything",
+            "The '9/1' Shallow-to-Deep Pacing Technique",
+            "Comfort, Injury Prevention, and Real-Time Check-Ins"
+          ],
+          "sections": [
+            {
+              "heading": "Three Criteria That Make Any Position Work",
+              "body": "Rather than chasing acrobatic novelty, evidence-based sexology highlights three practical ingredients:\n1) Effortless physical comfort for both partners;\n2) A natural angle contacting the sensitive anterior vaginal wall (the internal clitourethrovaginal complex / G-area);\n3) Easy access for simultaneous external clitoral touch via body contact or fingertips."
+            },
+            {
+              "heading": "Partner-on-Top: Why Forward-and-Back Rocking Changes Everything",
+              "body": "When the receiving partner is on top, she controls pace, angle, and depth directly.\n• The biomechanical key: vertical up-and-down bouncing tires the legs, breaks clitoral contact, and carries higher slip-related injury risk. Keeping pelvises close and gliding in a **smooth forward-and-back rocking motion** maintains continuous external clitoral contact while gently massaging the anterior wall."
+            },
+            {
+              "heading": "The '9/1' Shallow-to-Deep Pacing Technique",
+              "body": "Because nerve endings cluster most densely in the outer third of the vaginal canal (roughly the first 3–4 cm) while deeper tissues sense fullness, alternating depths builds rich contrast:\n• Begin with 9 slow, shallow strokes (3–4 cm) followed by 1 smooth, unhurried full-depth stroke;\n• Shift gradually across waves — 8 shallow / 2 full, 7/3, 6/4, 5/5, down to 1/9.\nKeep every full stroke smooth rather than forceful, and treat numbers lightly so genuine presence and partner feedback always lead."
+            },
+            {
+              "heading": "Comfort, Injury Prevention, and Real-Time Check-Ins",
+              "body": "Ensure ample natural lubrication or water-based lubricant before varying pace. Because deep cervical contact feels tender for some women, adjust depth immediately whenever your partner prefers gentler range."
+            }
+          ],
+          "medical_safety_note": "For educational awareness only. Avoid abrupt high-amplitude vertical bouncing in partner-on-top positions to prevent penile injury, and pause immediately if either partner experiences pain."
+        }
+      }
+    },
+    {
+      "article_id": "LRN-MYTHS-002",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "category_id": "myths_facts",
+      "content_status": "Draft — Needs Medical Review",
+      "version": 1,
+      "reading_time_minutes": 6,
+      "is_premium": false,
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "cover_illustration_brief": "Refined frosted-glass scale holding a single warm gold pearl in calm balance against ruby light, symbolizing clarity, realism, and freedom from exaggerated masculine myths.",
+      "diagram_briefs": [
+        "Evidence Chart: Clinical Average Intercourse Duration (5–13 min optimal range, Corty & Guardiani 2008) vs. Pop-Culture Marathon Myths."
+      ],
+      "related_article_ids": [
+        "LRN-MYTHS-001",
+        "LRN-PHYSIO-002",
+        "LRN-HEALTH-003"
+      ],
+      "references": [
+        "Corty, E. W., & Guardiani, J. M. (2008). Canadian and American sex therapists' perceptions of normal and abnormal ejaculatory latencies: How long should intercourse last? The Journal of Sexual Medicine, 5(5), 1251–1256.",
+        "Veale, D., et al. (2015). Am I normal? A systematic review and construction of nomograms for flaccid and erect penis length and circumference in up to 15,521 men. BJU International, 115(6), 978–986.",
+        "Editorial myth-debunking and clinical safety review derived from archive SRC-003."
+      ],
+      "translations": {
+        "uz": {
+          "title": "«Super erkak» stereotiplari va haqiqat: davomiylik, o‘lcham hamda ayol qoniqishi haqidagi 5 mif",
+          "subtitle": "Soatlab davom etadigan marafonlar, mubolag‘ali raqamlar va «hushidan ketgudek orgazm» haqidagi xavfli afsonalarni ilmiy tahlil qilamiz.",
+          "short_description": "Klinik tadqiqotlar asosida aloqa davomiyligi, anatomik o‘lcham me’yorlari va sog‘lom qoniqish belgilari haqidagi haqiqatlar.",
+          "table_of_contents": [
+            "1-mif: «Haqiqiy mahorat — 1 soat tinimsiz aloqa qilish»",
+            "2-mif: «Bir kechada 10–15 marta takrorlash va to‘xtovsiz ereksiya bo‘lishi kerak»",
+            "3-mif: «Ayol qoniqishi uchun o‘lcham +20 sm bo‘lishi shart»",
+            "4-mif: «Mashqlar va xalqona retseptlar bilan urologga umuman hojat qolmaydi»",
+            "5-mif (xavfli stereotip): «Ayol aloqadan keyin hushidan ketib, ko‘z oldi qorong‘ulashib, oyoqda tura olmay qolishi kerak»"
+          ],
+          "sections": [
+            {
+              "heading": "1-mif: «Haqiqiy mahorat — 1 soat tinimsiz aloqa qilish»",
+              "body": "Ilmiy haqiqat: Seksolog-terapevtlar o‘rtasida o‘tkazilgan klinik tadqiqotga ko‘ra (Corty & Guardiani, 2008), bevosita penetratsion aloqaning eng maqbul va yoqimli davomiyligi 7–13 daqiqa atrofida (3–7 daqiqa ham to‘liq normal me’yor hisoblanadi; oldindan erkalash vaqti bunga kirmaydi). Soatlab davom etadigan tinimsiz ishqalanish esa aksincha tabiiy namlanishni quritib, shilliq qavatda shish va og‘riq keltirib chiqaradi."
+            },
+            {
+              "heading": "2-mif: «Bir kechada 10–15 marta takrorlash va to‘xtovsiz ereksiya bo‘lishi kerak»",
+              "body": "Ilmiy haqiqat: Erkak fiziologiyasida orgazmdan so‘ng tabiiy tiklanish — «refrakter davr» mavjud bo‘lib, bu vaqtda prolaktin gormoni ta’sirida ereksiya vaqtincha pasayadi. Bu zaiflik emas, balki asab va yurak-qon tomir tizimining tabiiy himoya mexanizmidir. Sifat va hissiy yaqinlik har doim sondan ustun turadi."
+            },
+            {
+              "heading": "3-mif: «Ayol qoniqishi uchun o‘lcham +20 sm bo‘lishi shart»",
+              "body": "Ilmiy haqiqat: 15 500 dan ortiq erkak qatnashgan global anatomik tahlil (Veale va hammualliflar, BJU International, 2015) o‘rtacha anatomik ko‘rsatkich ancha mo‘tadil (~13–14 sm) ekanini ko‘rsatgan. Qinning eng sezgir nerv oxirlari esa dastlabki 3–4 sm kirish sohasida va tashqi klitorda joylashgani sababli, haddan tashqari katta o‘lcham zavqni emas, balki bachadon bo‘yni og‘rig‘ini ko‘paytirishi mumkin."
+            },
+            {
+              "heading": "4-mif: «Mashqlar va xalqona retseptlar bilan urologga umuman hojat qolmaydi»",
+              "body": "Ilmiy haqiqat: Sog‘lom uyqu, Kegel mashqlari va to‘g‘ri oziqlanish ajoyib profilaktikadir, ammo ereksiya o‘zgarishi ba’zan qon tomir, qandli diabet yoki gormonal muammoning ilk darakchisi bo‘ladi. Vaqtida urolog ko‘rigidan o‘tish sog‘liqni asrashning eng oqilona yo‘lidir."
+            },
+            {
+              "heading": "5-mif (xavfli stereotip): «Ayol aloqadan keyin hushidan ketib, ko‘z oldi qorong‘ulashib, oyoqda tura olmay qolishi kerak»",
+              "body": "Tibbiy haqiqat: Ba’zi norasmiy qo‘llanmalarda ko‘z oldi qorong‘ulashishi, bosh aylanishi, kuchli qaltirash va hushdan ketish «eng yuqori qoniqish» belgisi sifatida targ‘ib qilinadi. Tibbiyotda esa bu belgilar orgazm sifatini emas, balki keskin qon bosimi tushishi (ortostatik gipotenziya), haddan tashqari tez nafas olish (giperventilyatsiya) yoki suvsizlanishni anglatadi! Haqiqiy sog‘lom qoniqish — bu yoqimli bo‘shashish, iliq quvonch, erkin nafas va xotirjam *Aftercare* holatidir; agar sherikda bosh aylanishi yoki hushdan ketish alomati bo‘lsa, uni yotqizib, toza havo va suv berish hamda zaruratda shifokorga ko‘rsatish lozim."
+            }
+          ],
+          "medical_safety_note": "Yaqinlik vaqtida yoki undan so‘ng hushdan ketish, ko‘krak qafasida og‘riq, ko‘z oldi qorong‘ulashishi yoxud kuchli bosh og‘rig‘i kuzatilsa, buni e’tiborsiz qoldirmang va shifokorga murojaat qiling."
+        },
+        "ru": {
+          "title": "Стереотипы о «супермужчине» и реальность: 5 мифов о длительности, размере и женском удовольствии",
+          "subtitle": "Разбираем с точки зрения медицины мифы о часовых марафонах, нереалистичных цифрах и «обморочном оргазме».",
+          "short_description": "Клинические данные о комфортной продолжительности близости, реальных анатомических нормах и признаках здорового удовлетворения.",
+          "table_of_contents": [
+            "Миф 1: «Показатель мастерства — непрерывная близость по часу и дольше»",
+            "Миф 2: «Нужны 10–15 повторов за ночь и безостановочная эрекция»",
+            "Миф 3: «Для удовольствия женщины необходим размер +20 см»",
+            "Миф 4: «Домашние рецепты навсегда заменяют врача-уролога»",
+            "Миф 5 (опасный стереотип): «После близости у женщины должно темнеть в глазах и подкашиваться ноги до обморока»"
+          ],
+          "sections": [
+            {
+              "heading": "Миф 1: «Показатель мастерства — непрерывная близость по часу и дольше»",
+              "body": "Научный факт: По данным опроса клинических сексологов (Corty & Guardiani, 2008), наиболее комфортная и желанная длительность самого проникновения составляет 7–13 минут (а 3–7 минут считаются полностью адекватной нормой без учёта прелюдии). Многочасовой марафон часто приводит к пересыханию слизистой, микротравмам и утомлению."
+            },
+            {
+              "heading": "Миф 2: «Нужны 10–15 повторов за ночь и безостановочная эрекция»",
+              "body": "Научный факт: После эякуляции у мужчины наступает естественный рефрактерный период восстановления под действием пролактина. Это здоровая защита нервной системы, а эмоциональное качество одного тёплого вечера всегда ценнее погони за рекордами."
+            },
+            {
+              "heading": "Миф 3: «Для удовольствия женщины необходим размер +20 см»",
+              "body": "Научный факт: Систематический обзор данных более 15 500 мужчин (Veale et al., BJU International, 2015) показал умеренные средние анатомические показатели (~13–14 см). Поскольку самые чувствительные рецепторы расположены в наружных 3–4 см влагалища и в области клитора, чрезмерная длина чаще вызывает болезненное давление на шейку матки, а не дополнительное удовольствие."
+            },
+            {
+              "heading": "Миф 4: «Домашние рецепты навсегда заменяют врача-уролога»",
+              "body": "Научный факт: Сон, питание и упражнения отлично поддерживают тонус, однако сосудистые или эндокринные причины снижения эрекции требуют профессиональной диагностики врача."
+            },
+            {
+              "heading": "Миф 5 (опасный стереотип): «После близости у женщины должно темнеть в глазах и подкашиваться ноги до обморока»",
+              "body": "Медицинский факт: В некоторых популярных текстах потемнение в глазах, головокружение, дрожь и полуобморочное состояние преподносятся как «эталон женского оргазма». В медицине это признаки гипервентиляции, резкого падения давления или обезвоживания, требующие покоя, воды и внимания! Здоровое удовлетворение проявляется глубоким приятным расслаблением, теплом, ровным дыханием и нежным *Aftercare*."
+            }
+          ],
+          "medical_safety_note": "При появлении обморочных состояний, потемнения в глазах, боли в груди или резкой головной боли во время или после близости обязательно обратитесь к врачу."
+        },
+        "en": {
+          "title": "'Super-Man' Stereotypes vs. Science: 5 Myths About Duration, Size, and Female Pleasure",
+          "subtitle": "Fact-checking marathon-duration pressure, exaggerated numbers, and the dangerous 'fainting climax' myth.",
+          "short_description": "What peer-reviewed clinical studies actually say about optimal intercourse duration, anatomical norms, and healthy satisfaction.",
+          "table_of_contents": [
+            "Myth 1: \"Great lovers last an hour or more of nonstop thrusting\"",
+            "Myth 2: \"Real virility means 10–15 rounds a night with zero recovery time\"",
+            "Myth 3: \"Female satisfaction requires 20+ cm anatomy\"",
+            "Myth 4: \"Home remedies mean you never need a urologist\"",
+            "Myth 5 (Hazardous Myth): \"True satisfaction means your partner feels dizzy, blacked-out, or unable to stand\""
+          ],
+          "sections": [
+            {
+              "heading": "Myth 1: \"Great lovers last an hour or more of nonstop thrusting\"",
+              "body": "Scientific fact: Clinical research surveying sex therapists (Corty & Guardiani, 2008) places desirable penetrative duration at 7 to 13 minutes (with 3 to 7 minutes fully adequate, separate from unhurried foreplay). Hour-long friction commonly causes mucosal dryness, soreness, and fatigue."
+            },
+            {
+              "heading": "Myth 2: \"Real virility means 10–15 rounds a night with zero recovery time\"",
+              "body": "Scientific fact: The male refractory period — driven by post-orgasmic prolactin — is a completely healthy neurobiological recovery window. Presence and tenderness matter infinitely more than repetition counts."
+            },
+            {
+              "heading": "Myth 3: \"Female satisfaction requires 20+ cm anatomy\"",
+              "body": "Scientific fact: A landmark review of over 15,500 men (Veale et al., BJU International, 2015) confirmed modest average dimensions (~13–14 cm), while female pleasure nerve endings cluster primarily in the clitoris and the outer 3–4 cm of the vaginal entrance. Extreme depth more often causes cervical discomfort than extra pleasure."
+            },
+            {
+              "heading": "Myth 4: \"Home remedies mean you never need a urologist\"",
+              "body": "Scientific fact: Sleep, exercise, and nutrition powerfully support vascular wellness, yet erectile changes can serve as an early cardiovascular or metabolic warning sign deserving proper medical care."
+            },
+            {
+              "heading": "Myth 5 (Hazardous Myth): \"True satisfaction means your partner feels dizzy, blacked-out, or unable to stand\"",
+              "body": "Medical fact: Some viral manuals glorify blackened vision, dizziness, trembling, or near-fainting as proof of 'ultimate pleasure.' Medically, those are signs of hyperventilation, orthostatic hypotension, or dehydration — never a healthy benchmark! Genuine fulfillment looks like warm relaxation, calm breathing, emotional closeness, and affectionate aftercare."
+            }
+          ],
+          "medical_safety_note": "Never ignore fainting, blackened vision, chest discomfort, or sudden severe headache during or after sexual activity — pause immediately, rest hydrated, and seek medical evaluation."
+        }
+      }
+    }
+  ]
+}

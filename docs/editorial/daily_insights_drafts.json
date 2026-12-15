@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0.0",
+  "modules": [
+    "home_daily_insights",
+    "cycle_center_education"
+  ],
+  "last_updated": "2026-12-15",
+  "daily_insights": [
+    {
+      "insight_id": "INS-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "theme": "unhurried_arousal",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-FOREPLAY-001",
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "BUGUNGI FIKR",
+          "headline": "Shoshmaslik — eng kuchli yaqinlik tili.",
+          "body": "Tana va ong kundalik tashvishlardan bo‘shashib, chinakam uyg‘onishi uchun vaqt kerak. Maqsadsiz berilgan besh daqiqalik mayin e’tibor ba’zan soatlab aytilgan so‘zlardan chuqurroq bog‘laydi."
+        },
+        "ru": {
+          "eyebrow": "МЫСЛЬ ДНЯ",
+          "headline": "Неспешность — самый выразительный язык близости.",
+          "body": "Телу и сознанию нужно время, чтобы отпустить суету дня. Пять минут бережного внимания без спешки и ожиданий сближают глубже любых заученных техник."
+        },
+        "en": {
+          "eyebrow": "TODAY'S INSIGHT",
+          "headline": "Unhurried presence is the richest language of intimacy.",
+          "body": "Both mind and body need unpressured time to shift out of daily stress. Five quiet minutes of attentive touch without an agenda can deepen connection more than any script."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "theme": "sensory_attunement",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-ANATOMY-001",
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "SEZGIRLIK ILMI",
+          "headline": "Har bir insonning sezgirlik xaritasi betakror.",
+          "body": "Bir insonga yoqimli tuyulgan teginish boshqasida qitiq yoki noqulaylik uyg‘otishi tabiiy. Yaqinlikdagi mahorat tayyor qoidalarni yodlashda emas, balki sherikning nafas olishi va ishoralarini tinglay bilishdadir."
+        },
+        "ru": {
+          "eyebrow": "НАУКА ЧУВСТВЕННОСТИ",
+          "headline": "Карта чувствительности каждого человека уникальна.",
+          "body": "Одно и то же прикосновение может дарить восторг одному человеку и вызывать щекотку у другого. Истинное мастерство близости — не в готовых шаблонах, а в умении слышать отклик партнёра."
+        },
+        "en": {
+          "eyebrow": "SENSORY SCIENCE",
+          "headline": "Every body holds its own unique map of sensitivity.",
+          "body": "A touch that feels electric to one person may feel ticklish to another. Meaningful intimacy lives in curious listening, not in one-size-fits-all formulas."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-003",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "theme": "aftercare_bonding",
+      "mode_compatibility": [
+        "couple"
+      ],
+      "related_article_id": "LRN-PHYSIO-001",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "MUNOSABATLAR PSIXOLOGIYASI",
+          "headline": "Yaqinlikdan keyingi 10 daqiqa munosabat xotirasini yaratadi.",
+          "body": "Yaqinlik yakunlangach ajraladigan oksitotsin gormoni ishonch va mehrni mustahkamlaydi. Darhol uzoqlashmasdan, sokin quchoqlashib qolish sherikka o‘zining chinakam qadrli ekanini his ettiradi."
+        },
+        "ru": {
+          "eyebrow": "ПСИХОЛОГИЯ БЛИЗОСТИ",
+          "headline": "Первые 10 минут после близости формируют память о тепле.",
+          "body": "Волна окситоцина после близости усиливает доверие и нежность. Спокойные объятия и тёплое присутствие рядом дают партнёру почувствовать свою подлинную ценность."
+        },
+        "en": {
+          "eyebrow": "BONDING SCIENCE",
+          "headline": "The ten minutes after closeness shape how love is remembered.",
+          "body": "Post-intimacy oxytocin deepens trust and emotional safety. Staying close in a quiet embrace reassures your partner that they are cherished far beyond the moment itself."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-004",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "theme": "releasing_pressure",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-MYTHS-001",
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "MIF VA HAQIQAT",
+          "headline": "Yaqinlik — topshirilishi shart bo‘lgan imtihon emas.",
+          "body": "«Albatta ma’lum natijaga yetish kerak» degan ichki bosim asab tizimini taranglashtiradi. E’tiborni natijadan jarayondagi iliqlikka ko‘chirganingizda, tana o‘z-o‘zidan erkinroq javob qaytaradi."
+        },
+        "ru": {
+          "eyebrow": "МИФ И РЕАЛЬНОСТЬ",
+          "headline": "Близость — это диалог, а не экзамен на результат.",
+          "body": "Установка «обязательно достичь идеального финала» включает тревогу и мешает расслаблению. Когда фокус смещается с оценки результата на тепло самого процесса, тело откликается гораздо свободнее."
+        },
+        "en": {
+          "eyebrow": "MINDSET",
+          "headline": "Intimacy is a shared conversation, never a performance test.",
+          "body": "Pressuring yourself or your partner toward a mandatory outcome activates stress pathways that quiet arousal. When warmth replaces expectation, pleasure unfolds naturally."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-005",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "theme": "gentle_pacing",
+      "mode_compatibility": [
+        "couple"
+      ],
+      "related_article_id": "LRN-PHYSIO-001",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "TANA DONOLIGI",
+          "headline": "Qulaylik va mayin sur’at — zavqning eng ishonchli hamrohi.",
+          "body": "Tananing tabiiy moslashuvi shoshilmaslikni yoqtiradi. Qisqa to‘xtashlar va sherikning qulayligini so‘rab borish ham jismoniy xavfsizlikni, ham hissiy uyg‘unlikni kuchaytiradi."
+        },
+        "ru": {
+          "eyebrow": "МУДРОСТЬ ТЕЛА",
+          "headline": "Плавный темп и комфорт — лучшие союзники чувственности.",
+          "body": "Естественная адаптация тела любит бережность. Мягкое начало с паузами и вниманием к ощущениям партнёра защищает от дискомфорта и делает близость глубже."
+        },
+        "en": {
+          "eyebrow": "BODY WISDOM",
+          "headline": "Gentle pacing and physical comfort unlock deeper sensation.",
+          "body": "Natural bodily adaptation thrives on patience. Starting slowly with attentive pauses protects comfort and deepens mutual trust."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-006",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "theme": "stress_brakes_and_desire",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-HEALTH-001",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "STRESS VA YAQINLIK",
+          "headline": "Xohish uyg‘onishi uchun avvalo ichki «tormoz» bo‘shashi kerak.",
+          "body": "Surunkali charchoq va kortizol miyada himoya tormozini bosib turadi. O‘zingizga yoki sherigingizga 10 daqiqalik tinch nafas va dam berish — yaqinlikka qo‘yilgan eng to‘g‘ri birinchi qadamdir."
+        },
+        "ru": {
+          "eyebrow": "СТРЕСС И БЛИЗОСТЬ",
+          "headline": "Чтобы проснулось желание, сначала нужно отпустить внутренний «тормоз».",
+          "body": "Хроническая усталость и высокий уровень стресса удерживают нервную систему в режиме защиты. Десять минут тишины и отдыха — лучший первый шаг к тёплому вечеру."
+        },
+        "en": {
+          "eyebrow": "STRESS & DESIRE",
+          "headline": "Lifting the stress brake matters more than pressing the accelerator.",
+          "body": "Chronic fatigue and elevated cortisol keep the nervous system on guard. Ten quiet minutes to exhale and unwind often invite desire back naturally."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-007",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "theme": "extended_exhale_vagus",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-PREP-001",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "ASAB TIZIMI",
+          "headline": "Uzun nafas chiqarish — tananing tabiiy tinchlanish kaliti.",
+          "body": "Nafas chiqarishni nafas olishdan ikki barobar sekinroq bajarish sayyor nerv orqali yurak urishini yumshatadi va ongingizni hozirgi lahzaga qaytaradi."
+        },
+        "ru": {
+          "eyebrow": "НЕРВНАЯ СИСТЕМА",
+          "headline": "Длинный плавный выдох — естественный ключ к спокойствию тела.",
+          "body": "Когда выдох длится вдвое дольше вдоха, блуждающий нерв мягко замедляет сердцебиение и возвращает внимание к телесным ощущениям."
+        },
+        "en": {
+          "eyebrow": "NERVOUS SYSTEM",
+          "headline": "A longer exhale is your body's built-in switch for calm.",
+          "body": "Making your exhale twice as slow as your inhale stimulates the vagus nerve, softening heart rate and returning attention to the present moment."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-008",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "theme": "non_aggressive_release",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-PREP-001",
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "EMOTSIONAL GIGIYENA",
+          "headline": "His-tuyg‘uni sokin nomlash jahlni kuchaytirmasdan eritadi.",
+          "body": "G‘azabni tajovuz bilan chiqarish yurak urishini oshirsa, tuyg‘uni xotirjam so‘z bilan tan olish («Bugun juda toliqdim») miyani tinchlantiradi va juftlik orasidagi mehrni asraydi."
+        },
+        "ru": {
+          "eyebrow": "ЭМОЦИОНАЛЬНАЯ ГИГИЕНА",
+          "headline": "Спокойное называние чувств растворяет напряжение без агрессии.",
+          "body": "Вспышки гнева лишь подпитывают стресс, тогда как честное и тихое признание своей усталости снижает реактивность мозга и бережёт тепло в паре."
+        },
+        "en": {
+          "eyebrow": "EMOTIONAL HYGIENE",
+          "headline": "Calmly naming a feeling quiets stress far better than venting rage.",
+          "body": "Aggressive venting fuels arousal and tension, whereas gently putting fatigue into words calms the brain's alarm center and protects warmth between partners."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-009",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "theme": "sleep_and_vitality",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-HEALTH-002",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "SALOMATLIK POYDEVORI",
+          "headline": "Sifatli tungi uyqu — eng tabiiy gormonal tiklanish manbai.",
+          "body": "Testosteron va hayotiy quvvatning asosiy qismi chuqur uyquda sintezlanadi. Bir haftalik to‘laqonli 7–8 soatlik uyqu har qanday tasdiqlanmagan qo‘shimchadan ishonchliroq ishlaydi."
+        },
+        "ru": {
+          "eyebrow": "ОСНОВА ТОНУСА",
+          "headline": "Глубокий ночной сон — главный природный источник гормонального баланса.",
+          "body": "Основная выработка тестостерона и восстановление нервной системы происходят во сне. Полноценные 7–8 часов тишины работают надёжнее любых сомнительных стимуляторов."
+        },
+        "en": {
+          "eyebrow": "VITALITY SCIENCE",
+          "headline": "Deep nightly sleep is your body's strongest hormonal restoration.",
+          "body": "Peak daily testosterone synthesis and nervous-system repair happen during deep sleep. Seven to eight consistent hours outperform unverified supplements every time."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-010",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "theme": "shared_humor_bonding",
+      "mode_compatibility": [
+        "couple"
+      ],
+      "related_article_id": "LRN-COMM-001",
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "JUFTLIK RUHIYATI",
+          "headline": "Birgalikdagi samimiy kulgi — yaqinlikka ochiladigan eng qisqa yo‘l.",
+          "body": "Mehribon hazil va tabassum bir necha soniyada endorfin ajratib, kundalik jiddiylik pardasini ko‘taradi va qalblarni bir-biriga yaqinlashtiradi."
+        },
+        "ru": {
+          "eyebrow": "ТЕПЛО В ПАРЕ",
+          "headline": "Искренний общий смех — самый короткий мост к близости.",
+          "body": "Тёплый юмор без иронии мгновенно снижает внутреннее напряжение, наполняет общение лёгкостью и создаёт атмосферу доверия."
+        },
+        "en": {
+          "eyebrow": "COUPLE WARMTH",
+          "headline": "Shared laughter is one of the fastest bridges back to closeness.",
+          "body": "Kind, affectionate humor releases endorphins within seconds, melting everyday seriousness into emotional safety."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-011",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "theme": "breath_and_pacing",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-PHYSIO-002",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "TANA NAZORATI",
+          "headline": "Erkin nafas — hissiyot to‘lqinini cho‘zishning tabiiy usuli.",
+          "body": "Hayajon kuchayganda nafasni beixtiyor tutib qolish cho‘qqini tezlashtiradi. Ravon nafas olish va chanoq mushaklarini bo‘shashtirish zavqni sokin hamda davomli qiladi."
+        },
+        "ru": {
+          "eyebrow": "ОСОЗНАННОСТЬ ТЕЛА",
+          "headline": "Свободное дыхание помогает мягко управлять волной возбуждения.",
+          "body": "Непроизвольная задержка дыхания ускоряет пик, тогда как ровный ритм вдоха и расслабленного выдоха делает близость спокойной и продолжительной."
+        },
+        "en": {
+          "eyebrow": "MINDFUL PACING",
+          "headline": "Steady breathing naturally lengthens the wave of pleasure.",
+          "body": "Holding your breath accelerates sympathetic climax, while smooth breathing paired with pelvic relaxation keeps intimacy unhurried and deeply felt."
+        }
+      }
+    },
+    {
+      "insight_id": "INS-012",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "theme": "quality_over_marathons",
+      "mode_compatibility": [
+        "individual",
+        "couple"
+      ],
+      "related_article_id": "LRN-MYTHS-002",
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "eyebrow": "ILMIY HAQIQAT",
+          "headline": "Uyg‘unlik rekord va raqamlarda emas, hamohanglikda o‘lchanadi.",
+          "body": "Klinik tadqiqotlar soatlab cho‘ziladigan marafonlar emas, balki mayin tayyorgarlik, to‘g‘ri burchak va iliq muloqot chinakam qoniqish berishini tasdiqlaydi."
+        },
+        "ru": {
+          "eyebrow": "НАУЧНЫЙ ФАКТ",
+          "headline": "Гармония измеряется чуткостью, а не рекордами и цифрами.",
+          "body": "Доказательная сексология подтверждает: глубокое удовлетворение рождается из качественной прелюдии, комфортного угла и нежности, а не из утомительных марафонов."
+        },
+        "en": {
+          "eyebrow": "EVIDENCE & INTIMACY",
+          "headline": "Fulfillment is measured in attunement, never in stopwatch records.",
+          "body": "Clinical research consistently shows that unhurried foreplay, comfortable angling, and emotional warmth matter far more than marathon duration myths."
+        }
+      }
+    }
+  ],
+  "cycle_education_notes": [
+    {
+      "note_id": "CYC-EDU-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "cycle_phase_relevance": [
+        "follicular",
+        "ovulatory",
+        "luteal"
+      ],
+      "content_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Sikl davomida teri sezgirligi qanday o‘zgaradi?",
+          "body": "Estrogen va progesteron gormonlarining tabiiy tebranishi teri retseptorlarining teginishga javobiga ta’sir ko‘rsatishi mumkin. Follikulyar va ovulyatsiya kunlarida ko‘pchilik ayollarda yengil teginishlarga yoqimli sezuvchanlik ortsa, lyutein fazasi oxirida ko‘krak sohasi ta’sirchanroq bo‘lib, sokinroq va ehtiyotkor silash qulayroq tuyulishi mumkin.",
+          "medical_disclaimer": "Sikl fazalari va ovulyatsiya hisob-kitoblari faqat taxminiy ma’lumot bo‘lib, tibbiy tashxis yoki homiladorlikdan saqlanish (kontratsepsiya) usuli sifatida qo‘llanmaydi. Kuchli og‘riq yoki g‘ayrioddiy simptomlar kuzatilsa, shifokorga murojaat qiling."
+        },
+        "ru": {
+          "title": "Как меняется чувствительность к прикосновениям в течение цикла?",
+          "body": "Естественные колебания эстрогена и прогестерона влияют на восприятие тактильных ощущений. В фолликулярную фазу и вблизи овуляции кожа нередко острее и приятнее реагирует на лёгкие прикосновения, тогда как во второй половине лютеиновой фазы грудь может становиться более чувствительной, требуя особенно бережного и спокойного контакта.",
+          "medical_disclaimer": "Расчёты фаз цикла и овуляции носят ориентировочный характер, не являются медицинским диагнозом и не могут использоваться как метод контрацепции. При выраженной боли или необычных симптомах обратитесь к врачу."
+        },
+        "en": {
+          "title": "How Touch Sensitivity Shifts Across Your Cycle",
+          "body": "Natural fluctuations in estrogen and progesterone can subtly change how skin responds to touch. Many women notice heightened responsiveness to light sensory touch during the late follicular and ovulatory phases, while late-luteal breast tenderness may call for gentler, slower comfort.",
+          "medical_disclaimer": "Cycle phase and ovulation estimates are informational approximations only; they do not constitute medical diagnosis and must not be used as contraception. Consult a healthcare professional for severe or unusual symptoms."
+        }
+      }
+    },
+    {
+      "note_id": "CYC-EDU-002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "cycle_phase_relevance": [
+        "menstrual",
+        "luteal"
+      ],
+      "content_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Tabiiy namlanish va sikl fazalari",
+          "body": "Tabiiy vaginal namlanish miqdori va tuzilishi butun sikl davomida bir xil bo‘lmaydi: estrogen baland kunlarda u ko‘proq bo‘lsa, hayzdan keyingi dastlabki kunlarda yoki lyutein fazasida kamroq bo‘lishi tabiiy fiziologik holatdir. Bunday kunlarda oldindan erkalashga ko‘proq vaqt ajratish va suv asosidagi pH-neytral lubrikantdan foydalanish qulaylikni saqlashga yordam beradi.",
+          "medical_disclaimer": "Ushbu eslatma ta’limiy maqsadda berilgan bo‘lib, tibbiy maslahat yoki kontratsepsiya vositasi o‘rnini bosmaydi. Agar quruqlik achishish, qichishish yoki og‘riq bilan birga kelsa, ginekologga murojaat qilish tavsiya etiladi."
+        },
+        "ru": {
+          "title": "Естественное увлажнение в разные дни цикла",
+          "body": "Объём естественного увлажнения закономерно меняется на протяжении цикла: при высоком уровне эстрогена он выше, а сразу после менструации или в лютеиновую фазу может снижаться — это нормальная физиологическая особенность. Более продолжительная неспешная прелюдия и лубрикант на водной основе с нейтральным pH помогают сохранить полный комфорт.",
+          "medical_disclaimer": "Информация предоставлена в образовательных целях, не заменяет консультацию врача и не является методом контрацепции. Если сухость сопровождается жжением, зудом или болью, обратитесь к гинекологу."
+        },
+        "en": {
+          "title": "Natural Lubrication Across Cycle Phases",
+          "body": "Natural lubrication varies throughout the menstrual cycle — typically peaking when estrogen rises and feeling lighter right after menstruation or during the luteal phase. Giving extra time to unhurried foreplay and using a pH-balanced water-based lubricant easily supports comfort on drier days.",
+          "medical_disclaimer": "This educational note is not medical diagnosis and cannot be used for contraception. If dryness is accompanied by burning, itching, or persistent pain, please consult a gynecologist."
+        }
+      }
+    },
+    {
+      "note_id": "CYC-EDU-003",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "cycle_phase_relevance": [
+        "luteal"
+      ],
+      "content_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Lyutein fazasi va kortizol: nega hayz oldidan stress kuchliroq seziladi?",
+          "body": "Siklning ikkinchi yarmida (lyutein fazasida) bazal kortizol javobi va asab tizimining charchoqqa ta’sirchanligi biroz oshishi mumkin. Shu sababli odatiy ish yuklamasi ham hayz oldi kunlarida kuchliroq asabiylik yoki energiya pasayishini chaqiradi. Bu davrda o‘zingizni ayblamasdan uyquni ko‘paytirish, kofeinni kamaytirish va 3–5 daqiqalik sokin nafas mashqlarini («4–7–8») bajarish kayfiyat barqarorligini qo‘llab-quvvatlaydi.",
+          "medical_disclaimer": "Ushbu ma’lumot faqat ta’limiy maqsadda taqdim etilgan bo‘lib, tibbiy tashxis yoki kontratsepsiya tavsiyasi emas. Agar hayz oldi kunlaridagi tushkunlik va asabiylik kundalik hayotga jiddiy xalaqit bersa (PMDD belgilari), ginekolog yoki endokrinologga murojaat qiling."
+        },
+        "ru": {
+          "title": "Лютеиновая фаза и кортизол: почему перед менструацией стресс ощущается острее?",
+          "body": "Во второй половине цикла (в лютеиновую фазу) чувствительность нервной системы к стрессу и утомлению естественным образом возрастает, поэтому привычные нагрузки могут вызывать большую раздражительность и упадок сил. Бережный режим сна, умеренность в кофеине и короткие дыхательные паузы («4–7–8») помогают мягко поддержать эмоциональный баланс.",
+          "medical_disclaimer": "Материал носит исключительно образовательный характер, не является диагнозом и не может использоваться для контрацепции. Если предменструальные перепады настроения существенно нарушают повседневную жизнь, обратитесь к гинекологу или эндокринологу."
+        },
+        "en": {
+          "title": "The Luteal Phase and Cortisol: Why Stress Feels Louder Before Your Period",
+          "body": "During the second half of the cycle (the luteal phase), hormonal shifts can heighten nervous-system sensitivity to everyday stressors, making irritability and low energy more noticeable. Prioritizing sleep, moderating caffeine, and taking brief slow-exhale breathing pauses (such as 4–7–8 cycles) can gently support emotional steadiness.",
+          "medical_disclaimer": "This note is for educational purposes only, does not constitute medical diagnosis, and cannot be used as contraception. If premenstrual mood changes severely disrupt daily life, consult a gynecologist or healthcare provider."
+        }
+      }
+    },
+    {
+      "note_id": "CYC-EDU-004",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "cycle_phase_relevance": [
+        "menstrual",
+        "follicular",
+        "ovulatory",
+        "luteal"
+      ],
+      "content_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "O‘zgaruvchan sezgirlik xaritasi: nega yoqimli nuqtalar sikl kunlariga qarab farq qiladi?",
+          "body": "Ko‘plab ayollar siklning turli kunlarida erogen zonalarning ta’sirchanligi go‘yoki «ko‘chib yurganini» payqaydilar: ovulyatsiya atrofida bo‘yin, lablar va yengil teginishlar tezroq javob bersa, lyutein va hayz kunlarida bel, dumg‘aza va oyoqlarni iliq, chuqurroq silash ancha yoqimli tuyulishi mumkin. O‘z tanangizdagi ushbu tabiiy ritmni kuzatish va ixtiyoriy ravishda sherik bilan bo‘lishish tushunishni osonlashtiradi.",
+          "medical_disclaimer": "Sikl hisob-kitoblari va sezgirlik kuzatuvlari faqat ma’rifiy ahamiyatga ega bo‘lib, tibbiy tashxis yoki homiladorlikdan saqlanish usuli hisoblanmaydi. Cycle Center ma’lumotlari sizning roziligingizsiz sherikka avtomatik ulashilmaydi."
+        },
+        "ru": {
+          "title": "Меняющаяся карта чувственности: почему отклик разных зон зависит от дня цикла?",
+          "body": "В разные фазы цикла акценты чувствительности могут заметно смещаться: вблизи овуляции тело часто ярче откликается на лёгкие прикосновения к шее и губам, тогда как в лютеиновую фазу и дни менструации особенно приятными становятся тёплые расслабляющие поглаживания поясницы и бёдер. Наблюдение за этими ритмами помогает лучше понимать своё тело.",
+          "medical_disclaimer": "Наблюдения за циклом носят образовательный характер, не являются медицинским диагнозом и не служат методом контрацепции. Данные Cycle Center хранятся конфиденциально и не передаются партнёру автоматически."
+        },
+        "en": {
+          "title": "Your Shifting Sensitivity Map: Why Responsive Zones Change Across the Cycle",
+          "body": "Many women notice their preferred touch zones seem to shift across the month: around ovulation, feather-light kisses along the neck and lips may feel heightened, whereas during the luteal or menstrual days, warm, soothing strokes over the lower back and thighs often feel best. Tracking these personal patterns builds body confidence.",
+          "medical_disclaimer": "Cycle insights are educational estimates only, not medical diagnosis or contraception. Your Cycle Center entries remain strictly private and are never shared automatically with a partner."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1166 @@
+{
+  "schema_version": "1.0.0",
+  "module": "discover_and_couple",
+  "last_updated": "2026-12-15",
+  "safety_policy": {
+    "mandatory_participation": false,
+    "skip_safe": true,
+    "skip_penalty": "none",
+    "consent_withdrawable_anytime": true,
+    "reportable": true
+  },
+  "activities": [
+    {
+      "activity_id": "SPIN-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "daily_spin",
+      "category": "Romantic",
+      "duration_minutes": 5,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "Besh daqiqalik shoshilmas bo‘sa",
+          "description": "Kiyimlaringizni yechmasdan va yotoqqa shoshilmasdan, tik turgan yoki qulay o‘tirgan holda faqat lablar hamda kaftlar orqali sokin yaqinlik ulashing.",
+          "instructions": [
+            "Har ikkingizga qulay va tinch joy tanlab, bir-biringizga yuzlaning.",
+            "Dastlabki 2 daqiqa davomida qo‘llarni ishlatmasdan, faqat sokin va shoshilmas bo‘saga e’tibor qarating.",
+            "Keyingi 3 daqiqada kaftlar, bilaklar, yelkalar va bo‘yin sohasiga yengil teginishlarni qo‘shing — boshqa hech qayerga shoshilmang."
+          ],
+          "consent_note": "Ushbu tajriba ikki tomonlama rozilik bilan boshlanadi; har qaysi sherik istalgan paytda to‘xtatishi yoki o‘tkazib yuborishi (Skip) mumkin.",
+          "safety_note": "Maqsad keyingi bosqichga o‘tish emas, balki ayni damdagi iliqlikni bosimsiz his qilishdir."
+        },
+        "ru": {
+          "title": "Пять минут неспешного поцелуя",
+          "description": "Оставаясь в одежде и никуда не торопясь, подарите друг другу спокойный поцелуй и бережные прикосновения к ладоням и плечам.",
+          "instructions": [
+            "Выберите тихое уютное место и встаньте или сядьте напротив друг друга.",
+            "Первые 2 минуты сосредоточьтесь только на мягком, неспешном поцелуе без участия рук.",
+            "В следующие 3 минуты добавьте лёгкие прикосновения к кистям, плечам и шее, не торопя события."
+          ],
+          "consent_note": "Задание выполняется только по обоюдному согласию; любой из партнёров может пропустить (Skip) или остановить его в любой момент.",
+          "safety_note": "Цель практики — снять спешку и насладиться самим моментом тепла без ожиданий."
+        },
+        "en": {
+          "title": "Five-Minute Unhurried Kiss",
+          "description": "Fully clothed and without rushing anywhere, share a calm, unhurried kiss followed by gentle touch along hands and shoulders.",
+          "instructions": [
+            "Stand or sit comfortably facing each other in a quiet space.",
+            "For the first 2 minutes, focus solely on a slow, soft kiss without using your hands.",
+            "For the next 3 minutes, add feather-light touch to hands, wrists, shoulders, and the neck — nowhere else."
+          ],
+          "consent_note": "Requires mutual consent from both partners; either partner may skip or pause at any moment without penalty.",
+          "safety_note": "There is no goal beyond enjoying calm presence together."
+        }
+      }
+    },
+    {
+      "activity_id": "SPIN-002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "daily_spin",
+      "category": "Emotional Connection",
+      "duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "Bo‘yin va bel uchun sokin iliqlik",
+          "description": "Kun davomida yig‘ilgan taranglikni erituvchi yumshoq silash: juftlikda sherik uchun yoki individual rejimda o‘z tanangizga ongli dam berish amaliyoti.",
+          "instructions": [
+            "Yorug‘likni pasaytiring va telefon bildirishnomalarini ovozsiz rejimga o‘tkazing.",
+            "Juftlik rejimida: sherigingizning bo‘yin orqa qismi, kuraklar va bel sohasini 8–10 daqiqa davomida juda sekin, iliq kaft bilan silang.",
+            "Individual rejimda: iliq dushdan so‘ng bo‘yin, yelka va o‘mrov sohasiga xushbo‘y tana moyi yoki kremni shoshilmasdan surtib, chuqur nafas oling."
+          ],
+          "consent_note": "Juftlik rejimida sherikdan teginish kuchi va harorat qulayligini so‘rab boring.",
+          "safety_note": "Umurtqa ustiga kuchli bosim bermang — faqat yumshoq yuzaki silash tavsiya etiladi."
+        },
+        "ru": {
+          "title": "Тёплая пауза для шеи и спины",
+          "description": "Мягкое расслабляющее прикосновение, снимающее накопленное напряжение дня: в паре или как практика бережной заботы о себе.",
+          "instructions": [
+            "Приглушите свет и переведите телефоны в беззвучный режим.",
+            "В режиме пары: в течение 8–10 минут медленно и мягко поглаживайте тёплыми ладонями заднюю часть шеи, плечи и поясницу партнёра.",
+            "В индивидуальном режиме: после тёплого душа неспешно нанесите масло или крем на шею, ключицы и плечи, наблюдая за дыханием."
+          ],
+          "consent_note": "В паре уточняйте у партнёра комфортность силы прикосновения и температуры рук.",
+          "safety_note": "Избегайте сильного давления на позвоночник — движения должны оставаться плавными и поверхностными."
+        },
+        "en": {
+          "title": "Warm Neck & Lower-Back Unwind",
+          "description": "Slow, tension-melting touch to release the day — shared with a partner or practiced solo as mindful self-care.",
+          "instructions": [
+            "Dim the lights and silence phone notifications.",
+            "In Couple Mode: use warm palms to slowly stroke from the nape of your partner's neck along the shoulder blades to the lower back for 8–10 minutes.",
+            "In Individual Mode: after a warm shower, apply body oil or lotion slowly across your neck, collarbones, and shoulders while breathing deeply."
+          ],
+          "consent_note": "In Couple Mode, check in on pressure and hand warmth throughout.",
+          "safety_note": "Avoid firm pressure directly over the spine; keep strokes light and soothing."
+        }
+      }
+    },
+    {
+      "activity_id": "CUP-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "mystery_cups",
+      "category": "Relationship Discovery",
+      "duration_minutes": 12,
+      "difficulty": "medium",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "Yashirin sezgir nuqta kashfiyoti",
+          "description": "Odatda e’tibordan chetda qoladigan 3 ta nozik zonani (o‘mrov sohasi, bilak ichki tomoni, tizza orqasi) sinab ko‘ring va sherigingizning bahosini tinglang.",
+          "instructions": [
+            "Qabul qiluvchi sherik ko‘zlarini yumib, qulay joylashib yotadi.",
+            "Beruvchi sherik navbat bilan uchta nuqtaga — o‘mrov chizig‘i, bilakning ichki yuzasi va tizza orqasi chuqurchasiga — barmoq uchlari bilan juda mayin teginadi (har biriga 2 daqiqadan).",
+            "Qabul qiluvchi sherik har bir zonani 1 dan 5 gacha baholaydi yoki «qitiq kelyapti / juda yoqimli / sekinroq» deb yo‘naltiradi, so‘ngra rollar almashadi."
+          ],
+          "consent_note": "Ikki tomonlama rozilik majburiy. Qitiq yoki noqulaylik bo‘lgan zonaga qayta teginilmaydi.",
+          "safety_note": "Hech bir zona «yoqishi shart» emas — har qanday javob kashfiyotning bir qismidir."
+        },
+        "ru": {
+          "title": "Открытие неочевидных точек чувствительности",
+          "description": "Исследуйте три деликатные зоны (линию ключиц, внутреннюю сторону запястий и область под коленями) с мягкой обратной связью от партнёра.",
+          "instructions": [
+            "Принимающий партнёр удобно располагается и по желанию закрывает глаза.",
+            "Дарящий партнёр поочерёдно касается подушечками пальцев линии ключиц, внутренней поверхности запястий и подколенной зоны (по 2 минуты на каждую).",
+            "Принимающий партнёр оценивает ощущения от 1 до 5 или подсказывает («щекотно», «очень приятно», «чуть мягче»), после чего роли меняются."
+          ],
+          "consent_note": "Требуется обоюдное согласие. Если зона вызывает щекотку или дискомфорт, сразу переходите дальше.",
+          "safety_note": "Любая реакция тела естественна — здесь нет «правильных» ответов."
+        },
+        "en": {
+          "title": "Hidden Sensitivity Discovery",
+          "description": "Explore three subtle non-genital touch zones (collarbones, inner wrists, and back of the knees) using a gentle 1-to-5 comfort cue.",
+          "instructions": [
+            "The receiving partner lies back comfortably and optionally closes their eyes.",
+            "The giving partner spends 2 slow minutes lightly tracing each zone: the collarbone line, the inner wrists, and the hollow behind the knees.",
+            "The receiving partner shares a 1–5 pleasure rating or simple cues ('ticklish', 'warmer', 'softer'), then partners switch roles if desired."
+          ],
+          "consent_note": "Requires mutual consent; immediately skip any area that feels ticklish or uncomfortable.",
+          "safety_note": "Every body responds differently — curiosity matters more than any specific reaction."
+        }
+      }
+    },
+    {
+      "activity_id": "CUP-002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "mystery_cups",
+      "category": "Emotional Connection",
+      "duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "10 daqiqalik «Aftercare» marosimi",
+          "description": "Yaqinlikdan yoki uzun kundan so‘ng telefonsiz, so‘zsiz va shoshilmasdan quchoqlashib yotish hamda bir-biringizga minnatdorlik bildirish.",
+          "instructions": [
+            "Yoningizda iliq adyol bo‘lsin, telefonlarni qo‘l yetmaydigan joyga qo‘ying.",
+            "Sherigingizni bag‘ringizga bosib, sochlari yoki yelkasini ohistalik bilan silang va nafas olish ritmingizni uyg‘unlashtiring.",
+            "Yakunda bir-biringizga bugun eng ko‘p qadrlagan bitta iliq jihatni ayting."
+          ],
+          "consent_note": "Quchoqlashish holati va davomiyligi har ikki sherikka jismonan qulay bo‘lishi kerak.",
+          "safety_note": "Oksitotsin ajralishini qo‘llab-quvvatlovchi ushbu sokin daqiqalar emotsional xavfsizlikni mustahkamlaydi."
+        },
+        "ru": {
+          "title": "10 минут ритуала «Aftercare»",
+          "description": "Тёплые объятия без телефонов и спешки после близости или насыщенного дня, завершающиеся словами благодарности.",
+          "instructions": [
+            "Укройтесь уютным пледом и уберите телефоны вне досягаемости.",
+            "Обнимите партнёра, мягко поглаживайте волосы или плечи и синхронизируйте спокойное дыхание.",
+            "В завершение скажите друг другу об одной детали, за которую вы особенно благодарны сегодня."
+          ],
+          "consent_note": "Поза и длительность объятий должны быть физически комфортны обоим.",
+          "safety_note": "Спокойное присутствие рядом поддерживает выработку окситоцина и укрепляет эмоциональную близость."
+        },
+        "en": {
+          "title": "10-Minute Aftercare Ritual",
+          "description": "Unplugged, unhurried holding after intimacy or at the end of the day, finished with one sincere expression of appreciation.",
+          "instructions": [
+            "Set phones aside and settle under a comfortable blanket.",
+            "Hold each other closely, gently stroke your partner's hair or shoulders, and let your breathing slow together.",
+            "Before getting up, share one thing that made you feel cared for today."
+          ],
+          "consent_note": "Adjust posture anytime so both partners stay physically comfortable.",
+          "safety_note": "Quiet post-closeness affection nurtures oxytocin bonding and emotional security."
+        }
+      }
+    },
+    {
+      "activity_id": "CARD-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "couple_cards",
+      "category": "Intimacy Education",
+      "duration_minutes": 15,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "«Yashil, Sariq, Qizil» teginish xaritasi",
+          "description": "Tanangizdagi eng yoqimli, ehtiyotkorlik talab qiladigan va noqulay zonalar haqida ochiq hamda muloyim suhbat kartasi.",
+          "instructions": [
+            "Navbat bilan uchta savolga javob bering:",
+            "1) Yashil zona: Qaysi ikki-uch nuqtaga (masalan, bo‘yin, sochlar, bel, kaft) sekin teginish sizni eng tez tinchlantiradi va ilhomlantiradi?",
+            "2) Sariq zona: Qaysi soha faqat ma’lum kayfiyatda yoki juda mayin teginilgandagina yoqadi?",
+            "3) Qizil zona: Qaysi teginish sizda qitiq yoki noqulaylik uyg‘otadi?"
+          ],
+          "optional_reflection": "Sherigingiz aytgan qaysi javob siz uchun kutilmagan yangilik bo‘ldi?",
+          "consent_note": "Javob berish ixtiyoriy; istalgan savolni ochiq qoldirish mumkin.",
+          "safety_note": "Suhbat davomida baholash yoki tanqid qilishdan saqlaning — bu xavfsiz o‘rganish maydoni."
+        },
+        "ru": {
+          "title": "Карта прикосновений: «Зелёный, Жёлтый, Красный»",
+          "description": "Карточка для доверительного разговора о любимых, деликатных и нежелательных зонах прикосновения.",
+          "instructions": [
+            "По очереди ответьте на три вопроса:",
+            "1) Зелёная зона: Прикосновения к каким участкам тела (шея, волосы, поясница, ладони) быстрее всего дарят вам тепло и расслабление?",
+            "2) Жёлтая зона: Какие зоны приятны только при особом настроении и максимальной мягкости?",
+            "3) Красная зона: Где прикосновения вызывают щекотку или напряжение?"
+          ],
+          "optional_reflection": "Какой ответ партнёра стал для вас приятным открытием?",
+          "consent_note": "На любой вопрос можно не отвечать или вернуться к нему позже.",
+          "safety_note": "Принимайте ответы друг друга с благодарностью и без критики."
+        },
+        "en": {
+          "title": "Green, Amber, Red Touch Map",
+          "description": "A calm conversation card for sharing favorite, mood-dependent, and off-limits touch zones without awkwardness.",
+          "instructions": [
+            "Take turns answering three prompts:",
+            "1) Green Zone: Which 2–3 places (neck, hair, lower back, hands) help you relax and feel connected right away?",
+            "2) Amber Zone: Which areas feel good only with very light pressure or once you already feel warmed up?",
+            "3) Red Zone: Which spots feel ticklish or distracting?"
+          ],
+          "optional_reflection": "Which detail about your partner's touch map surprised you most?",
+          "consent_note": "Sharing is always optional; skip any prompt freely.",
+          "safety_note": "Listen with curiosity rather than judgment — boundaries build trust."
+        }
+      }
+    },
+    {
+      "activity_id": "CARD-002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "couple_cards",
+      "category": "Communication",
+      "duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "Yaqinlikdan keyin menga eng kerakli g‘amxo‘rlik",
+          "description": "Yaqinlik yakunlangach har biringiz o‘zingizni sevimli va xotirjam his qilishingiz uchun nima muhimligini aniqlab oling.",
+          "instructions": [
+            "Har biringiz quyidagi jumlani o‘zingizga mos tarzda yakunlang:",
+            "«Yaqinlikdan keyingi dastlabki 10 daqiqada men o‘zimni eng baxtli va qadrli his qilaman, qachonki...» (masalan: sokin quchoqlashib yotsak / sochimni silasang / iliq choy ichib suhbatlashsak / biroz jim dam olsak).",
+            "Sherigingizning ehtiyoji siznikidan farq qilsa, ikkalangizga ham mos o‘rta yechimni kelishib oling."
+          ],
+          "optional_reflection": "Yaqinlikdan keyingi g‘amxo‘rlik ertangi kuningizdagi kayfiyatga qanday ta’sir qiladi?",
+          "consent_note": "Har ikki sherikning ehtiyoji teng qadrlanadi.",
+          "safety_note": "Bu suhbatni yotoqdan tashqarida, sokin va iliq muhitda o‘tkazish yanada samarali bo‘ladi."
+        },
+        "ru": {
+          "title": "Что дарит мне чувство тепла после близости",
+          "description": "Короткий диалог о том, какая забота в первые минуты после близости помогает каждому чувствовать себя любимым и ценным.",
+          "instructions": [
+            "По очереди продолжите фразу:",
+            "«В первые 10 минут после близости я чувствую особенную нежность и защищённость, когда мы...» (например: молча лежим в объятиях / гладим волосы / делимся впечатлениями / вместе пьём тёплый чай).",
+            "Если ваши привычки отличаются, договоритесь о комфортном для обоих ритуале."
+          ],
+          "optional_reflection": "Как тёплое завершение вечера влияет на ваше настроение на следующий день?",
+          "consent_note": "Желания обоих партнёров одинаково важны и достойны уважения.",
+          "safety_note": "Проводите беседу в спокойной обстановке вне моментов спешки."
+        },
+        "en": {
+          "title": "How I Feel Most Cherished After Intimacy",
+          "description": "A gentle dialogue card to align on what helps each of you feel valued and emotionally close in the minutes after intimacy.",
+          "instructions": [
+            "Take turns completing this sentence:",
+            "\"In the first 10 minutes after closeness, I feel most loved and at ease when we...\" (for example: stay wrapped in a quiet embrace, stroke each other's hair, share warm tea, or rest in peaceful silence).",
+            "If your natural styles differ, design a simple ritual that honors both needs."
+          ],
+          "optional_reflection": "How does thoughtful aftercare shape how connected you feel the next day?",
+          "consent_note": "Both partners' emotional needs deserve equal care.",
+          "safety_note": "Best discussed during a relaxed moment outside the bedroom."
+        }
+      }
+    },
+    {
+      "activity_id": "CHAL-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "challenges",
+      "challenge_subtype": "couple_challenge",
+      "category": "Intimacy Education",
+      "duration_days": 3,
+      "daily_duration_minutes": 20,
+      "difficulty": "medium",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": true,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "reward_badge": "Art of Unhurried Presence",
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Sensate Focus: Shoshilmas yaqinlikning 3 oqshomi",
+          "description": "Klassik seksologiya metodikasiga asoslangan 3 bosqichli juftlik amaliyoti: natija bosimidan xalos bo‘lish, sezgirlikni oshirish va tana tilini tinglash.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "1-oqshom: Kiyim ustidan sokin hamohanglik",
+              "task": "15 daqiqa davomida kiyimlarni yechmasdan bo‘sa, kaftlar, yelkalar va bo‘yin orqali iliqlik ulashing. Bugungi qoida: hech qayerga shoshilmaslik."
+            },
+            {
+              "day": 2,
+              "title": "2-oqshom: Sezgirlik xaritasini o‘rganish",
+              "task": "20 daqiqa davomida intim a’zolarga o‘tmasdan, o‘mrov, orqa bo‘yin, bel va oyoqlarni (jumladan tizza orqasi sohasini) mayin silab, bir-biringizning reaksiyangizni kuzating."
+            },
+            {
+              "day": 3,
+              "title": "3-oqshom: To‘lqinli yaqinlik va Aftercare",
+              "task": "O‘zingiz kashf etgan eng yoqimli teginishlarni erkin uyg‘unlashtiring va yakunda kamida 10 daqiqani sokin quchoqlashish (Aftercare) uchun ajrating."
+            }
+          ],
+          "consent_note": "Har bir oqshom oldidan ikki tomonlama rozilik tasdiqlanadi. Istalgan kunni o‘tkazib yuborish yoki keyinga surish mumkin.",
+          "safety_note": "Ushbu amaliyot davolash kursi emas; asosiy maqsad — ishonch va sensor xotirjamlikni rivojlantirish."
+        },
+        "ru": {
+          "title": "Sensate Focus: 3 вечера неспешной сонастройки",
+          "description": "Трёхэтапный челлендж для пары по мотивам классической практики сенсорного фокуса: без спешки, тревоги ожидания и давления.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "Вечер 1: Тепло и поцелуи без спешки",
+              "task": "Посвятите 15 минут неспешным поцелуям и мягким прикосновениям к ладоням, плечам и шее, оставаясь в одежде."
+            },
+            {
+              "day": 2,
+              "title": "Вечер 2: Исследование карты тела",
+              "task": "В течение 20 минут бережно исследуйте линию ключиц, спину, поясницу и бёдра (включая подколенную зону), не переходя к интимным органам и внимательно слушая отклик партнёра."
+            },
+            {
+              "day": 3,
+              "title": "Вечер 3: Свободная волна близости и Aftercare",
+              "task": "Соедините открытые за эти дни любимые прикосновения в комфортном для обоих темпе и завершите вечер 10 минутами тёплых объятий (Aftercare)."
+            }
+          ],
+          "consent_note": "Каждый этап требует обоюдного согласия; любой день можно отложить или пропустить без потери прогресса.",
+          "safety_note": "Челлендж носит образовательно-развивающий характер и направлен на снижение стресса и укрепление доверия."
+        },
+        "en": {
+          "title": "Sensate Focus: 3 Evenings of Unhurried Attunement",
+          "description": "A three-step couple journey inspired by clinical Sensate Focus to release performance pressure and rediscover attentive touch.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "Evening 1: Clothed Presence & Warmth",
+              "task": "Spend 15 unhurried minutes fully clothed, sharing slow kisses and gentle touch across hands, shoulders, and the neck."
+            },
+            {
+              "day": 2,
+              "title": "Evening 2: Mapping Subtle Sensitivity",
+              "task": "Spend 20 minutes exploring collarbones, upper and lower back, thighs, and behind the knees without genital touch, noticing every breath and cue."
+            },
+            {
+              "day": 3,
+              "title": "Evening 3: Wave-Like Closeness & Aftercare",
+              "task": "Bring together the touches you both enjoyed most at your own mutually chosen pace, closing with at least 10 quiet minutes of aftercare."
+            }
+          ],
+          "consent_note": "Each evening begins with mutual consent and may be paused, rescheduled, or skipped anytime.",
+          "safety_note": "Designed for relationship enrichment and relaxation, not clinical therapy."
+        }
+      }
+    },
+    {
+      "activity_id": "NIGHT-001",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "activity_type": "surprise_night",
+      "mood": "warm_sensual_calm",
+      "category": "Romantic",
+      "duration_minutes": 50,
+      "difficulty": "medium",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": true,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Sokin uyg‘unlik kechasi",
+          "description": "Shoshilmasdan uyg‘onish, to‘lqinli sensor e’tibor va iliq Aftercare bosqichlarini birlashtirgan 50 daqiqalik juftlik oqshomi ssenariysi.",
+          "preparation": [
+            "Xonani iliq haroratga keltiring, yorqin chiroq o‘rniga mayin burchak yorug‘ligi yoki sham yoqing.",
+            "Telefonlarni «Bezovta qilinmasin» rejimiga o‘tkazing.",
+            "Qo‘l ostida toza sochiq, iliq ichimlik (yoki suv) va zarurat bo‘lsa tana uchun tabiiy moy yoxud suv asosidagi lubrikant tayyorlab qo‘ying."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "duration": "5–7 daqiqa",
+              "title": "Shoshilmas muqaddima",
+              "detail": "Darhol yotoqqa yotmasdan, sokin quchoqlashish va mayin bo‘sadan boshlang. Kaftlar, yelkalar va bo‘yin sohasiga yengil teginib, kundalik sur’atdan chiqing."
+            },
+            {
+              "step": 2,
+              "duration": "15–20 daqiqa",
+              "title": "To‘lqinli sensor sayohat",
+              "detail": "Yotoqda qulay joylashib, bo‘yin, o‘mrov, kuraklar, bel va oyoqlar bo‘ylab sekin, qayta-qayta lablarga murojaat qiluvchi to‘lqinli silashlarni qo‘llang. Sherigingizning nafas olishi va ishoralarini diqqat bilan tinglang."
+            },
+            {
+              "step": 3,
+              "duration": "10–15 daqiqa",
+              "title": "Hamohang yaqinlik",
+              "detail": "Har ikki sherik to‘liq tayyor va rozi bo‘lganda, o‘zaro qulay va sekin sur’atda davom eting — har qanday keskin harakatdan tiyilib, bir-biringizning qulayligini ustuvor tuting."
+            },
+            {
+              "step": 4,
+              "duration": "10 daqiqa",
+              "title": "Iliq Aftercare yakuni",
+              "detail": "Yaqinlik tugagach darhol turib ketmang. Bir-biringizni quchoqlab, sochlarni silang va bu oqshom uchun samimiy minnatdorlik bildiring."
+            }
+          ],
+          "optional_alternatives": [
+            "Agar sheriklardan biri charchagan bo‘lsa, ssenariyni 2-bosqichdagi bo‘shashtiruvchi tana silashi va 4-bosqichdagi iliq quchoqlashish bilan yakunlash ham mukammal tanlovdir."
+          ],
+          "consent_note": "Ssenariy Dual Consent tasdiqlangach faollashadi. Har qanday bosqichni o‘zgartirish yoki to‘xtatish har ikki sherikning to‘liq huquqidir.",
+          "safety_note": "Shaxsiy gigiyena, qulay harorat va diskomfort paydo bo‘lganda darhol to‘xtash qoidasiga amal qiling."
+        },
+        "ru": {
+          "title": "Вечер неспешной гармонии",
+          "description": "50-минутный сценарий романтического вечера для двоих: от мягкой настройки и волнообразного внимания к телу до тёплого Aftercare.",
+          "preparation": [
+            "Проветрите и согрейте комнату, оставьте мягкий приглушённый свет.",
+            "Переведите телефоны в режим «Не беспокоить».",
+            "Подготовьте мягкий плед, воду и при необходимости массажное масло для тела и деликатный лубрикант на водной основе."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "duration": "5–7 минут",
+              "title": "Спокойное вступление",
+              "detail": "Не спешите сразу в постель: начните с тёплых объятий, мягкого поцелуя и лёгких прикосновений к кистям, плечам и шее."
+            },
+            {
+              "step": 2,
+              "duration": "15–20 минут",
+              "title": "Волнообразное путешествие ощущений",
+              "detail": "Удобно расположившись, уделите внимание ключицам, спине, пояснице и бёдрам, периодически возвращаясь к поцелуям и наблюдая за дыханием и откликом партнёра."
+            },
+            {
+              "step": 3,
+              "duration": "10–15 минут",
+              "title": "Бережное сближение",
+              "detail": "По взаимной готовности и согласию продолжайте в плавном, комфортном для обоих темпе с короткими паузами для естественной адаптации и максимального комфорта."
+            },
+            {
+              "step": 4,
+              "duration": "10 минут",
+              "title": "Тёплый финал Aftercare",
+              "detail": "После завершения останьтесь в объятиях, мягко погладьте волосы партнёра и поделитесь тёплыми словами благодарности за вечер."
+            }
+          ],
+          "optional_alternatives": [
+            "Если один из партнёров устал, сценарий можно превратить в расслабляющий вечер массажа (шаги 1, 2 и 4) без перехода к интимной близости."
+          ],
+          "consent_note": "Сценарий активируется только при обоюдном согласии (Dual Consent); любой шаг можно изменить или остановить.",
+          "safety_note": "Соблюдайте комфортную температуру, бережный темп и немедленно останавливайтесь при любом физическом дискомфорте."
+        },
+        "en": {
+          "title": "An Evening of Unhurried Harmony",
+          "description": "A 50-minute couple scenario weaving gentle clothed presence, wave-like sensory touch, mindful pacing, and warm post-intimacy aftercare.",
+          "preparation": [
+            "Make sure the room is comfortably warm and switch harsh overhead lights to soft ambient lighting.",
+            "Place phones on Do Not Disturb.",
+            "Keep water, a soft throw blanket, body oil for back/shoulder touch, and a water-based lubricant nearby if desired."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "duration": "5–7 min",
+              "title": "Unhurried Threshold",
+              "detail": "Begin standing or sitting together before moving to bed — share slow kisses and light touch along hands, shoulders, and the neck to leave daily rush behind."
+            },
+            {
+              "step": 2,
+              "duration": "15–20 min",
+              "title": "Wave-Like Sensory Exploration",
+              "detail": "Settle comfortably and explore the neck, collarbones, upper and lower back, and thighs in gentle waves, returning often to soft kisses while tuning in to your partner's breathing and feedback."
+            },
+            {
+              "step": 3,
+              "duration": "10–15 min",
+              "title": "Attuned Closeness",
+              "detail": "Whenever both partners feel ready and express clear consent, move forward at an unhurried, gentle pace with natural pauses that prioritize physical comfort."
+            },
+            {
+              "step": 4,
+              "duration": "10 min",
+              "title": "Warm Aftercare Close",
+              "detail": "Stay wrapped together afterward — stroke your partner's hair, breathe quietly, and express what felt most meaningful tonight."
+            }
+          ],
+          "optional_alternatives": [
+            "On a low-energy evening, enjoy Steps 1, 2, and 4 as a restorative massage and cuddle night with zero expectation of intercourse."
+          ],
+          "consent_note": "Activated through Dual Consent; either partner can adapt, pause, or end the scenario at any step.",
+          "safety_note": "Prioritize comfort, hygiene, and immediate pause if any soreness or discomfort arises."
+        }
+      }
+    },
+    {
+      "activity_id": "SPIN-003",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "activity_type": "daily_spin",
+      "category": "Emotional Connection",
+      "duration_minutes": 3,
+      "difficulty": "easy",
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": false,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "«4–7–8» sokin nafas uyg‘unligi",
+          "description": "Kechki yaqinlik yoki dam olish oldidan asab tizimini 3 daqiqada tinchlantiruvchi 4 siklli nafas mashqi — yakka holda yoki sherik bilan hamohang tarzda.",
+          "instructions": [
+            "Qulay o‘tiring yoki yoting; juftlik rejimida kaftlaringizni birlashtirib olishingiz mumkin.",
+            "Burun orqali 4 soniya sekin nafas oling, 7 soniya zo‘riqishsiz ushlab turing va 8 soniya davomida ohistalik bilan chiqaring.",
+            "Mashqni shoshilmasdan 4 marta takrorlang va yurak urishingiz qanday sekinlashganini kuzating."
+          ],
+          "consent_note": "Juftlikda birga bajarish ixtiyoriy; har kim o‘ziga qulay nafas ritmini tanlashi mumkin.",
+          "safety_note": "Bosh aylanishi sezilsa, nafasni ushlab turmasdan odatiy sokin nafas olishga qayting."
+        },
+        "ru": {
+          "title": "Спокойное дыхание «4–7–8»",
+          "description": "Трёхминутная практика из 4 дыхательных циклов для снятия дневного напряжения — индивидуально или синхронно с партнёром.",
+          "instructions": [
+            "Сядьте или лягте удобно; в паре можно мягко взять друг друга за руки.",
+            "Спокойно вдохните носом на 4 счёта, без усилия задержите дыхание на 7 счётов и плавно выдыхайте на протяжении 8 счётов.",
+            "Выполните 4 спокойных цикла и отметьте мягкое расслабление в плечах и груди."
+          ],
+          "consent_note": "В паре участие добровольное; каждый может дышать в собственном комфортном темпе.",
+          "safety_note": "При появлении лёгкого головокружения прекратите задержку дыхания и дышите обычно."
+        },
+        "en": {
+          "title": "4–7–8 Calm Breath Reset",
+          "description": "A three-minute, four-cycle vagal breathing pause to shed workday tension — practiced solo or hand-in-hand with your partner.",
+          "instructions": [
+            "Sit or lie down comfortably; couples may rest palms together if desired.",
+            "Inhale quietly through your nose for 4 seconds, hold gently for 7 seconds, and exhale smoothly over 8 seconds.",
+            "Complete 4 unhurried cycles and notice your shoulders and heart rate soften."
+          ],
+          "consent_note": "Completely optional; adjust counts anytime for personal comfort.",
+          "safety_note": "If you feel lightheaded, skip the breath hold and return to natural breathing."
+        }
+      }
+    },
+    {
+      "activity_id": "CUP-003",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "activity_type": "mystery_cups",
+      "category": "Personal Wellness",
+      "duration_minutes": 5,
+      "difficulty": "easy",
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": false,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "5 daqiqalik somatik yengillashuv",
+          "description": "Salqin suv teginishi va mushaklarni bo‘shashtirish orqali ish kunidagi taranglikdan kechki xotirjamlikka o‘tish marosimi.",
+          "instructions": [
+            "1-daqiqa: Bilaklar va yuzingizni 10–15 soniya yoqimli salqin suv bilan chaying (nafasni tutmasdan).",
+            "2–3-daqiqalar: Yelka, qo‘l va oyoq mushaklarini 10 soniya davomida yengil taranglashtirib, chuqur nafas chiqarish bilan to‘liq bo‘shashtiring (3 marta).",
+            "4–5-daqiqalar: Ko‘zlarni yumib, «Ish kuni tugadi, hozirgi vaqt o‘zim va yaqinlarim uchun» deb ichingizda tasdiqlang."
+          ],
+          "consent_note": "Istalgan vaqtda o‘tkazib yuborish (Skip) yoki faqat o‘zingizga yoqqan qismini bajarish mumkin.",
+          "safety_note": "Muzdek suvga yuzni uzoq botirmang va yurak-qon tomir bezovtaligida faqat iliq-salqin suvdan foydalaning."
+        },
+        "ru": {
+          "title": "5 минут телесной разгрузки",
+          "description": "Короткий вечерний ритуал с прохладным умыванием и расслаблением мышц для мягкого завершения рабочего дня.",
+          "instructions": [
+            "1-я минута: Ополосните запястья и лицо приятной прохладной водой в течение 10–15 секунд без задержки дыхания.",
+            "2–3-я минуты: Мягко напрягите мышцы плеч, рук и бёдер на 10 секунд, затем полностью отпустите их с длинным выдохом (3 повтора).",
+            "4–5-я минуты: Закройте глаза и мысленно отметьте границу: «Дела завершены, вечер принадлежит отдыху и теплу»."
+          ],
+          "consent_note": "Вы можете пропустить задание или выполнить только самый приятный для вас шаг.",
+          "safety_note": "Не используйте ледяную воду с задержкой дыхания; при сердечно-сосудистой чувствительности выбирайте умеренно прохладную воду."
+        },
+        "en": {
+          "title": "5-Minute Somatic Decompression",
+          "description": "A gentle evening transition combining a cool wrist-and-face splash with progressive muscle release to close out the workday.",
+          "instructions": [
+            "Minute 1: Splash your wrists and cheeks with pleasantly cool water for 10–15 seconds while breathing normally.",
+            "Minutes 2–3: Gently tense your shoulders, hands, and thighs for 10 seconds, then release completely on a long exhale (repeat 3 times).",
+            "Minutes 4–5: Rest quietly and set an inner boundary: 'Work is finished; this evening belongs to rest and connection.'"
+          ],
+          "consent_note": "Skip freely or adapt any step to match your energy.",
+          "safety_note": "Avoid extreme ice immersion or breath-holding; keep water mildly cool."
+        }
+      }
+    },
+    {
+      "activity_id": "CARD-003",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "activity_type": "couple_cards",
+      "category": "Communication",
+      "duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "«Bugungi yukni ostonada qoldirish» — 3 daqiqalik tinglov",
+          "description": "Tashqi stress juftlik orasiga sovuqlik solmasligi uchun maslahat bermasdan va baholamasdan bir-biringizni hamdardlik bilan tinglash kartasi.",
+          "instructions": [
+            "Har bir sherikka navbat bilan 3 daqiqadan vaqt ajratiladi.",
+            "Gapiruvchi sherik bugun uni charchatgan yoki o‘ylantirgan tashqi vaziyatni haqoratsiz, o‘z his-tuyg‘ulari tilida («Bugun o‘zimni toliqqan his qildim, chunki...») aytib beradi.",
+            "Tinglovchi sherik muammoni darhol hal qilishga urinmaydi — faqat diqqat bilan tinglaydi, quchoqlaydi va «Seni tushunyapman, men yoningdaman» deya qo‘llab-quvvatlaydi."
+          ],
+          "optional_reflection": "Tinglab bo‘lingach, ichki taranglik necha foizga yengillashganini sezdingiz?",
+          "consent_note": "Agar bugun gaplashishga energiya yetmasa, kartani keyingi oqshomga qoldirish mumkin.",
+          "safety_note": "Ushbu suhbat tashqi stress haqida bo‘lib, sherikni ayblash uchun ishlatilmasligi kerak."
+        },
+        "ru": {
+          "title": "«Оставить груз дня за порогом» — 3 минуты бережного слушания",
+          "description": "Карточка эмоциональной разгрузки в паре: возможность выговориться о внешнем стрессе без непрошеных советов и оценок.",
+          "instructions": [
+            "Каждому партнёру по очереди выделяется по 3 минуты.",
+            "Говорящий спокойно делится тем, что утомило его сегодня вне отношений, говоря о своих чувствах («Сегодня мне было непросто из-за...»).",
+            "Слушающий не даёт советов и не критикует, а просто остаётся рядом, обнимает и поддерживает словами: «Я слышу тебя, я рядом»."
+          ],
+          "optional_reflection": "Насколько легче стало переключиться на совместный вечер после того, как вас просто выслушали?",
+          "consent_note": "Если сегодня хочется тишины, карточку всегда можно пропустить.",
+          "safety_note": "Правило карточки — говорить только о внешнем стрессе, сохраняя уважительный и тёплый тон."
+        },
+        "en": {
+          "title": "Leave the Day at the Door: 3-Minute Empathy Check-In",
+          "description": "A stress-reducing couple conversation card to unload outside pressures with pure empathy — no fixing, lecturing, or judgment.",
+          "instructions": [
+            "Give each partner 3 uninterrupted minutes.",
+            "The speaking partner names one outside stressor from today using calm feeling words ('Today drained me when...').",
+            "The listening partner resists problem-solving and offers simple presence, a warm hold, and validation ('That sounds exhausting — I'm right here with you')."
+          ],
+          "optional_reflection": "How much lighter does your mind feel once outside stress has been witnessed and set aside?",
+          "consent_note": "Either partner may opt for quiet rest instead and skip anytime.",
+          "safety_note": "Keep focus strictly on external daily stressors rather than relationship critiques."
+        }
+      }
+    },
+    {
+      "activity_id": "CHAL-002",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "activity_type": "challenges",
+      "challenge_subtype": "personal_or_couple_challenge",
+      "category": "Personal Wellness",
+      "duration_days": 5,
+      "daily_duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": false,
+      "skip_safe": true,
+      "reward_badge": "Calm Transition Keeper",
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Kechki xotirjamlik ko‘prigi: 5 kunlik anti-stress odati",
+          "description": "5 kun davomida har oqshom 10 daqiqani asab tizimini ish rejimidan xotirjamlik va yaqinlik rejimiga o‘tkazishga bag‘ishlang.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "1-kun: Sayyor nerv nafasi",
+              "task": "Kechqurun telefonsiz 4 sikl «4–7–8» sokin nafas mashqini bajaring."
+            },
+            {
+              "day": 2,
+              "title": "2-kun: Salqin yangilanish",
+              "task": "Ishdan so‘ng yuz va bilaklarni 15 soniya salqin suvda chayib, kiyimingizni uy uchun eng qulay libosga almashtiring."
+            },
+            {
+              "day": 3,
+              "title": "3-kun: Mushaklar ozodligi",
+              "task": "Yelka, jag‘ va oyoq mushaklarini navbat bilan taranglashtirib, uzun nafas chiqarishda bo‘shashtiring (5 daqiqa)."
+            },
+            {
+              "day": 4,
+              "title": "4-kun: His-tuyg‘uni nomlash",
+              "task": "Shaxsiy daftarda bugungi 1 ta charchatgan holatni va 1 ta minnatdorlik sababini ikki jumlada yozib, daftarni yoping."
+            },
+            {
+              "day": 5,
+              "title": "5-kun: Talabsiz iliqlik oqshomi",
+              "task": "O‘rgangan eng yoqimli usulingizni qo‘llab, kechani o‘zingizga g‘amxo‘rlik yoki sherik bilan sokin quchoqlashish bilan yakunlang."
+            }
+          ],
+          "consent_note": "Juftlik bilan birga bajarilganda har kim o‘z sur’atida harakat qiladi; istalgan kunni o‘tkazib yuborish mumkin.",
+          "safety_note": "Mashqlar umumiy relaksatsiya uchun mo‘ljallangan; o‘zingizni noqulay his qilsangiz, darhol to‘xtating."
+        },
+        "ru": {
+          "title": "Вечерний мост спокойствия: 5 дней без дневного стресса",
+          "description": "Пятидневный практикум по 10 минут вечером для мягкого переключения нервной системы из режима задач в режим отдыха и близости.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "День 1: Дыхание тишины",
+              "task": "Отложите телефон и выполните 4 спокойных цикла дыхания «4–7–8»."
+            },
+            {
+              "day": 2,
+              "title": "День 2: Прохладное обновление",
+              "task": "После работы умойте лицо и запястья прохладной водой (15 секунд) и переоденьтесь в уютную домашнюю одежду."
+            },
+            {
+              "day": 3,
+              "title": "День 3: Снятие мышечных зажимов",
+              "task": "Посвятите 5 минут мягкому напряжению и полному расслаблению плеч, челюсти и ног на длинном выдохе."
+            },
+            {
+              "day": 4,
+              "title": "День 4: Называние эмоций",
+              "task": "Запишите в личную заметку одну вещь, которая утомила вас сегодня, и одну деталь, за которую вы благодарны, затем закройте записи."
+            },
+            {
+              "day": 5,
+              "title": "День 5: Вечер тепла без ожиданий",
+              "task": "Выберите любимый приём недели и проведите спокойный вечер заботы о себе или тёплых объятий с партнёром."
+            }
+          ],
+          "consent_note": "Любой день челленджа можно пропустить или адаптировать под своё самочувствие.",
+          "safety_note": "Практика направлена на бережное расслабление и не заменяет медицинскую помощь при хронической тревоге."
+        },
+        "en": {
+          "title": "Evening Calm Bridge: 5-Day Decompression Habit",
+          "description": "Five evenings of 10-minute physiological resets to help your nervous system shift smoothly from daily pressure to restful connection.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "Day 1: Vagal Breath Pause",
+              "task": "Set your phone aside and practice 4 gentle cycles of 4–7–8 breathing."
+            },
+            {
+              "day": 2,
+              "title": "Day 2: Cool-Water Threshold",
+              "task": "Refresh your face and wrists with cool water for 15 seconds after work and change into comfortable evening wear."
+            },
+            {
+              "day": 3,
+              "title": "Day 3: Releasing Muscle Guarding",
+              "task": "Spend 5 minutes gently tensing and releasing your jaw, shoulders, and legs on slow exhales."
+            },
+            {
+              "day": 4,
+              "title": "Day 4: Name It to Tame It",
+              "task": "Write two private lines naming one stressor you are setting down tonight and one moment of gratitude."
+            },
+            {
+              "day": 5,
+              "title": "Day 5: Pressure-Free Warmth",
+              "task": "Use your favorite reset from the week, then enjoy unhurried self-care or a quiet embrace with your partner."
+            }
+          ],
+          "consent_note": "Skip or reschedule any day freely without penalty.",
+          "safety_note": "Intended for everyday relaxation; stop any breath hold if lightheaded."
+        }
+      }
+    },
+    {
+      "activity_id": "SPIN-004",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "activity_type": "daily_spin",
+      "category": "Personal Wellness",
+      "duration_minutes": 4,
+      "difficulty": "easy",
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": false,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Kichik tos uchun 2+2 daqiqalik «Velosiped» va Kegel tonusi",
+          "description": "O‘tirib ishlashdan so‘ng chanoq qon aylanishi va mushak nazoratini uyg‘otuvchi qisqa kechki mashq.",
+          "instructions": [
+            "Gilamchada chalqancha yotib, belni tekis tutgan holda 1 daqiqa oldinga va 1 daqiqa teskari yo‘nalishda ravon «Velosiped» harakatini bajaring.",
+            "So‘ngra 2 daqiqa davomida dumba va qorinni qismasdan chanoq tubi mushaklarini 5 soniya mayin qisib, 5 soniya to‘liq bo‘shashtiring (10 marta).",
+            "Mashq davomida burun orqali erkin nafas oling."
+          ],
+          "consent_note": "Mashq to‘liq ixtiyoriy; charchoq bo‘lsa o‘tkazib yuborishingiz mumkin.",
+          "safety_note": "Bel umurtqasi yoki chanoq sohasida og‘riq bo‘lsa, mashqni darhol to‘xtating."
+        },
+        "ru": {
+          "title": "Тонус малого таза: 2+2 минуты «Велосипед» и Кегель",
+          "description": "Короткая вечерняя разминка для улучшения кровотока и осознанного контроля мышц тазового дна после сидячего дня.",
+          "instructions": [
+            "Лёжа на спине с прижатой поясницей, плавно выполняйте движение «Велосипед» 1 минуту вперёд и 1 минуту в обратную сторону.",
+            "Затем в течение 2 минут мягко сжимайте мышцы тазового дна на 5 секунд и полностью расслабляйте их на 5 секунд (10 повторов без напряжения пресса и ягодиц).",
+            "Сохраняйте спокойное ровное дыхание."
+          ],
+          "consent_note": "Задание добровольное — ориентируйтесь на своё самочувствие.",
+          "safety_note": "При дискомфорте в пояснице или тазу прекратите упражнение."
+        },
+        "en": {
+          "title": "2+2 Minute Pelvic 'Bicycle' & Kegel Refresh",
+          "description": "A brief evening movement pair to awaken pelvic circulation and muscle awareness after a sedentary day.",
+          "instructions": [
+            "Lying on your back with lower spine supported, pedal smoothly in the air for 1 minute forward and 1 minute in reverse.",
+            "Follow with 10 calm pelvic-floor cycles: gently contract for 5 seconds and release completely for 5 seconds without clenching glutes or abs.",
+            "Keep breathing naturally throughout."
+          ],
+          "consent_note": "Optional daily wellness spin; skip anytime.",
+          "safety_note": "Stop immediately if you feel lower-back or pelvic soreness."
+        }
+      }
+    },
+    {
+      "activity_id": "CUP-004",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "activity_type": "mystery_cups",
+      "category": "Intimacy Education",
+      "duration_minutes": 15,
+      "difficulty": "medium",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": true,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Nafas va ritm hamohangligi tajribasi",
+          "description": "Yaqinlik paytida shoshqaloqlikni kamaytiruvchi ongli nafas maromi va sayoz-chuqur to‘lqinlar uyg‘unligini sinab ko‘ring.",
+          "instructions": [
+            "Yetarli oldindan erkalashdan so‘ng, harakat ritmini sekinlashtiring va nafasga e’tibor qarating.",
+            "Oldinga yaqinlashishda burun orqali sokin nafas olish, qaytishda esa chanoqni bo‘shashtirib ohistalik bilan nafas chiqarish maromini sinab ko‘ring.",
+            "Sherigingizga ma’qul kelsa, mayin sayoz harakatlar bilan ravon chuqur birlashuvni to‘lqinli tarzda almashtirib, qaysi sur’at eng yoqimli ekanini so‘rang."
+          ],
+          "consent_note": "Ikki tomonlama rozilik shart. Har qaysi sherik istalgan lahzada tempni o‘zgartirishi yoki to‘xtatishi mumkin.",
+          "safety_note": "Zarbali yoki keskin harakatlardan saqlaning; qulaylik va namlanish doim birinchi o‘rinda."
+        },
+        "ru": {
+          "title": "Синхронизация дыхания и мягких волн ритма",
+          "description": "Практика осознанного дыхания и плавного чередования глубины для продления удовольствия и тонкой сонастройки в паре.",
+          "instructions": [
+            "После неспешной прелюдии замедлите темп и переведите внимание на дыхание.",
+            "Попробуйте мягкий ритм: спокойный вдох носом на сближении и расслабляющий плавный выдох на обратном движении.",
+            "По взаимному желанию чередуйте бережные поверхностные движения с плавным глубоким сближением, уточняя у партнёра самый приятный темп."
+          ],
+          "consent_note": "Требуется обоюдное согласие (Dual Consent); темп и глубина регулируются обоими партнёрами.",
+          "safety_note": "Избегайте резких движений и следите за достаточным увлажнением."
+        },
+        "en": {
+          "title": "Breath-Paced Wave Exploration",
+          "description": "Combine calm forward-inhale / return-exhale breathing with gentle shallow-to-deep waves for unhurried mutual pleasure.",
+          "instructions": [
+            "After unhurried foreplay, slow your rhythm and anchor attention in your breathing.",
+            "Practice inhaling calmly through the nose on forward closeness and exhaling softly while relaxing the pelvic floor on the return.",
+            "If both partners enjoy it, alternate several gentle shallow strokes with one smooth deeper embrace, checking in on comfort."
+          ],
+          "consent_note": "Requires Dual Consent; either partner may adjust depth, pause, or skip anytime.",
+          "safety_note": "Keep every motion smooth and gentle, prioritizing comfort and lubrication."
+        }
+      }
+    },
+    {
+      "activity_id": "CARD-004",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "activity_type": "couple_cards",
+      "category": "Fun Questions",
+      "duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Editorial Review",
+      "translations": {
+        "uz": {
+          "title": "Bizni eng samimiy kuldirgan xotira",
+          "description": "Endorfin va iliqlikni bir necha daqiqada uyg‘otuvchi tabassum hamda minnatdorlik suhbat kartasi.",
+          "instructions": [
+            "Navbat bilan bir-biringizga ikkita kichik hikoyani eslatib bering:",
+            "1) Munosabatimiz davomida ikkalamiz ham chin dildan kulgan eng quvnoq va samimiy voqea qaysi edi?",
+            "2) Oxirgi haftada sherigingizning qaysi kichik g‘amxo‘rligi sizga o‘zingizni ishonchli tayanch yonidagidek his ettirdi?"
+          ],
+          "optional_reflection": "Kundalik hayotimizga yanada ko‘proq yengil tabassum olib kirish uchun nima qilsak bo‘ladi?",
+          "consent_note": "Kinoya yoki uyaltiruvchi hazillarsiz, faqat ikkalangizga ham yoqimli xotiralarni tanlang.",
+          "safety_note": "Samimiy kulgi kortizolni tushirib, hissiy yaqinlik uchun eng iliq ko‘prik yaratadi."
+        },
+        "ru": {
+          "title": "Воспоминание, от которого мы смеёмся до сих пор",
+          "description": "Тёплая карточка-диалог для мгновенного выброса эндорфинов, лёгкости и взаимной благодарности.",
+          "instructions": [
+            "По очереди поделитесь ответами на два вопроса:",
+            "1) Какой смешной и добрый момент из нашей общей истории до сих пор вызывает у тебя улыбку?",
+            "2) Какой небольшой поступок партнёра на этой неделе подарил тебе чувство надёжности и опоры?"
+          ],
+          "optional_reflection": "Что помогает нам возвращать лёгкость и юмор в загруженные будни?",
+          "consent_note": "Выбирайте только тёплые воспоминания без иронии и неловкости.",
+          "safety_note": "Добрый общий смех мгновенно снижает напряжение и укрепляет привязанность."
+        },
+        "en": {
+          "title": "The Memory That Still Makes Us Laugh",
+          "description": "A lighthearted connection card pairing shared laughter with everyday appreciation to spark endorphins and warmth.",
+          "instructions": [
+            "Take turns answering two warm prompts:",
+            "1) Which funny, joyful moment from our time together still makes you smile whenever you remember it?",
+            "2) What small gesture from your partner recently made you feel genuinely supported and safe?"
+          ],
+          "optional_reflection": "How can we invite a little more playfulness into busy weeks?",
+          "consent_note": "Keep humor affectionate and kind — never teasing sore spots.",
+          "safety_note": "Shared laughter rapidly lowers stress hormones and opens space for closeness."
+        }
+      }
+    },
+    {
+      "activity_id": "CARD-005",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "activity_type": "couple_cards",
+      "category": "Relationship Discovery",
+      "duration_minutes": 10,
+      "difficulty": "easy",
+      "individual_compatible": false,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": true,
+      "skip_safe": true,
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "«Bugun tanam qanday e’tiborni xohlayapti?»",
+          "description": "Sikl fazasi, energiya va kayfiyatga qarab o‘zgarib turadigan sezgirlikni bir og‘iz mehribon savol bilan aniqlash kartasi.",
+          "instructions": [
+            "Kecha boshida bir-biringizdan ochiq va bosimsiz so‘rang:",
+            "«Bugungi energiya va holatingda senga qanday yaqinlik eng yoqimli bo‘lardi: sokin quchoq va bel silashmi, uzoq mayin bo‘salarmi yoki chuqurroq ehtirosli yaqinlikmi?»",
+            "Bugun qaysi tana sohasi ta’sirchanroq yoki aksincha dam olishga muhtoj ekanini ayting."
+          ],
+          "optional_reflection": "Oldindan kelishib olish kutilmalar to‘qnashuvini qanchalik kamaytirishini payqadingizmi?",
+          "consent_note": "Sikl yoki salomatlik ma’lumotlarini ulashish har doim ixtiyoriy (Spec §9.6).",
+          "safety_note": "Har qanday javob — hatto «bugun faqat quchoqlashib uxlaylik» deyish ham — to‘liq hurmat bilan qabul qilinadi."
+        },
+        "ru": {
+          "title": "«Какого прикосновения сегодня просит твоё тело?»",
+          "description": "Карточка чуткой настройки на сегодняшний уровень энергии, настроение и меняющуюся карту чувствительности.",
+          "instructions": [
+            "В начале вечера задайте друг другу простой вопрос без давления:",
+            "«По твоему сегодняшнему самочувствию и энергии, какой формат близости будет самым желанным: тихие объятия и массаж спины, долгие нежные поцелуи или более глубокая близость?»",
+            "Отметьте, какие зоны сегодня особенно восприимчивы, а какие требуют бережного покоя."
+          ],
+          "optional_reflection": "Как меняется атмосфера вечера, когда желания названы честно и заранее?",
+          "consent_note": "Делиться деталями цикла или самочувствия — всегда личный добровольный выбор партнёра.",
+          "safety_note": "Ответ «сегодня хочется просто обняться и выспаться» принимается с тем же теплом, что и любой другой."
+        },
+        "en": {
+          "title": "What Kind of Touch Feels Best for Your Body Tonight?",
+          "description": "A gentle evening check-in card honoring how energy, stress, and cycle rhythms shift sensitivity from day to day.",
+          "instructions": [
+            "Ask each other calmly with zero pressure:",
+            "\"Given how your body and energy feel today, what kind of closeness sounds sweetest tonight — quiet holding and back touch, unhurried kissing, or deeper sensual connection?\"",
+            "Share any area feeling extra responsive — or extra tender — today."
+          ],
+          "optional_reflection": "Notice how openly asking removes guesswork and relaxes both partners.",
+          "consent_note": "Sharing personal cycle or health details is always voluntary.",
+          "safety_note": "Every answer — including 'just restful cuddling tonight' — is equally valid and respected."
+        }
+      }
+    },
+    {
+      "activity_id": "CHAL-003",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "activity_type": "challenges",
+      "challenge_subtype": "personal_growth_challenge",
+      "category": "Personal Wellness",
+      "duration_days": 7,
+      "daily_duration_minutes": 12,
+      "difficulty": "easy",
+      "individual_compatible": true,
+      "couple_compatible": true,
+      "is_premium": false,
+      "dual_consent_required": false,
+      "skip_safe": true,
+      "reward_badge": "Vitality & Sleep Rhythm",
+      "content_version": 1,
+      "publication_status": "Draft — Needs Medical Review",
+      "translations": {
+        "uz": {
+          "title": "Tabiiy quvvat poydevori: Uyqu, Kegel va Oziqlanishning 7 kuni",
+          "description": "Gormonal muvozanat va kichik tos qon aylanishini tabiiy qo‘llab-quvvatlovchi 7 kunlik sog‘lom odatlar dasturi.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "1–2-kunlar: 7,5–8 soatlik qorong‘i va salqin uyqu",
+              "task": "Uyqudan 45 daqiqa oldin ekranlarni o‘chirib, tungi gormonal tiklanish uchun to‘liq uyqu rejimini yarating."
+            },
+            {
+              "day": 3,
+              "title": "3–4-kunlar: Kichik tos harakati («Velosiped»)",
+              "task": "Kechqurun 2–4 daqiqa yotgan holda oldinga va teskari yo‘nalishda ravon «Velosiped» mashqini bajaring."
+            },
+            {
+              "day": 5,
+              "title": "5–6-kunlar: Chanoq tubi (Kegel) nazorati",
+              "task": "Chanoq tubi mushaklarini 5 soniya mayin qisish va 5 soniya to‘liq bo‘shashtirishni 10–12 marta takrorlang."
+            },
+            {
+              "day": 7,
+              "title": "7-kun: Tomirlar uchun foydali oziqlanish va sarhisob",
+              "task": "Ratsioningizga bir siqim yong‘oq va antioksidantga boy mevalarni (qarshi ko‘rsatma bo‘lmasa) qo‘shib, haftalik energiya o‘zgarishini baholang."
+            }
+          ],
+          "consent_note": "Har kim o‘z salomatligi va kun tartibiga mos tarzda individual bajaradi.",
+          "safety_note": "Dastur sog‘lom turmush tarzi odati bo‘lib, tibbiy davolash o‘rnini bosmaydi; allergiya, diabet yoki bel og‘rig‘ida ehtiyot choralariga amal qiling."
+        },
+        "ru": {
+          "title": "Фундамент природного тонуса: 7 дней сна, движения и питания",
+          "description": "Недельный велнес-практикум для естественной поддержки гормонального баланса и кровообращения малого таза.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "Дни 1–2: Глубокий ночной сон (7,5–8 часов)",
+              "task": "Уберите яркие экраны за 45 минут до сна и обеспечьте тихую прохладную спальню для полноценного ночного восстановления."
+            },
+            {
+              "day": 3,
+              "title": "Дни 3–4: Разминка «Велосипед»",
+              "task": "Выполняйте плавное упражнение «Велосипед» лёжа на спине по 2–4 минуты вечером."
+            },
+            {
+              "day": 5,
+              "title": "Дни 5–6: Тренировка и расслабление тазового дна",
+              "task": "Сделайте 10–12 спокойных циклов Кегеля: 5 секунд мягкого тонуса и 5 секунд полного расслабления."
+            },
+            {
+              "day": 7,
+              "title": "День 7: Питание для сосудов и итоги недели",
+              "task": "Добавьте к рациону горсть грецких орехов и полезные сухофрукты (при отсутствии противопоказаний) и отметьте изменения уровня энергии."
+            }
+          ],
+          "consent_note": "Любой шаг можно адаптировать или пропустить по самочувствию.",
+          "safety_note": "Практикум направлен на профилактику и здоровые привычки и не заменяет консультацию врача."
+        },
+        "en": {
+          "title": "Natural Vitality Foundation: 7 Days of Sleep, Pelvic Movement & Nutrition",
+          "description": "A seven-day personal wellness habit supporting hormonal recovery, vascular nitric-oxide nutrition, and pelvic floor balance.",
+          "milestones": [
+            {
+              "day": 1,
+              "title": "Days 1–2: Restorative 7.5–8 Hour Sleep Window",
+              "task": "Dim screens 45 minutes before bed and sleep in a cool, dark room to support nighttime hormonal synthesis."
+            },
+            {
+              "day": 3,
+              "title": "Days 3–4: Supine Pelvic 'Bicycle'",
+              "task": "Practice 2–4 smooth minutes of forward and reverse air-pedaling with your lower back supported."
+            },
+            {
+              "day": 5,
+              "title": "Days 5–6: Balanced Kegel Contract & Release",
+              "task": "Complete 10–12 calm cycles of 5-second pelvic floor contraction followed by full 5-second relaxation."
+            },
+            {
+              "day": 7,
+              "title": "Day 7: Vascular Nutrition & Weekly Reflection",
+              "task": "Include a small serving of walnuts and antioxidant-rich whole foods (if medically suitable) and reflect on your energy."
+            }
+          ],
+          "consent_note": "Adapt or skip any day freely according to personal health needs.",
+          "safety_note": "A general lifestyle program, not medical treatment; observe allergy, glycemic, and lower-back precautions."
+        }
+      }
+    }
+  ]
+}
