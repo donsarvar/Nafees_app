@@ -1,6 +1,11 @@
 # NAFEES — Project state / yangi chat uchun kirish
-Updated: 2026-12-15 (Asia/Tashkent).
+Updated: 2026-12-16 (Asia/Tashkent).
 Repository: donsarvar/Nafees_app. Product owner: Sarvarbek.
+
+## Dizayn yo‘nalishi yangilanishi — 2026-12-16
+- Egasi hozirgi ilova dizaynini yoqtirmasligini aytdi va har kuni qiziqib qaytishga undaydigan gamifikatsiya hissini xohladi. Ikki referens taqdim etdi: Miuu Note streak/sticker ekrani va Blinky companion Home. Ko‘rilgan vizual belgilar, NAFEESga mos talqin, privacy/consent hamda P0/P2 chegaralari [DESIGN_REFERENCE_DIRECTION.md](DESIGN_REFERENCE_DIRECTION.md) da qayd etildi.
+- Bu vizual yo‘nalish izlash uchun signal; final UI, yangi palette, maskot, streak, ball yoki feature scope tasdiqlangani emas. Hozirgi master design tokenlari avtomatik almashtirilmadi. Keyingi dizayn deliverable: yangi Home konseptlarini ushbu referenslar va mavjud UX spetsifikatsiyasi asosida ko‘rsatish.
+- GitHub’da dizayn qaydi saqlandi; Mac’dagi 2026-12-15 mahalliy UI kod o‘zgarishlari GitHub’ga push qilinmaganligi haqidagi avvalgi ogohlantirish kuchda.
 
 ## Joriy checkpoint
 - Hozirgi bosqich: **UX egasiga hozircha ma’qul; mahalliy Flutter UI va navigatsiya yangilandi; simulator’da yangi ko‘rinishni tekshirish kutilmoqda**.
