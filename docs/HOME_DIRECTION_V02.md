@@ -12,6 +12,10 @@ Date: 2026-12-16 (Asia/Tashkent). Status: owner feedback and reviewable design p
 - The app is for adult men and women. Do not force a gender-coded pink/blue UI. Personalize content by selected goal, individual/couple mode and interests; optional appearance preference may be separate from gender.
 - Preserve five approved navigation destinations: Bosh sahifa, Kashf et, Bilim, Juftlik, Profil; Cycle stays private via Home/Profile when enabled.
 
+## Owner clarification — sexual mood
+
+The owner clarified: "ilovadan seks nastroy kere" — NAFEES must visibly carry an **adult sexual/intimate mood**, not merely generic relationship-wellness warmth. Interpret as tasteful sensual tension, mutual desire and playful curiosity suitable for an 18+ app. The previous cute purple blob and bland self-help/card aesthetic fail this direction. Preserve consent, privacy and clear non-explicit UI. This is a correction to visual art direction, not authorization for new features or explicit content. Explore rich plum/ink, warm skin-toned apricot/copper, soft cream and selective low-light/satin-like texture; avoid bank-app severity, infantilized mascots and decorative leaves. A mascot, if used, should evoke two adult partners and chemistry with intentional form, not a generic plush toy, literal anatomy or an explicit act. First viewport must lead with a sensual, curiosity-led daily idea, followed by contextual learning and optional play.
+
 ## Home hierarchy to design, not yet final UI
 
 1. **Immediate hook: Bugungi g‘oya.** A short, intriguing, actionable idea visible without scroll, with one strong `G‘oyani ochish` or `Ko‘rib chiqish` action. It should be about attention, conversation or connection, with optionality and no guaranteed result. Avoid giant greetings, large generic slogans, a full-screen mascot, and invented statistics.
